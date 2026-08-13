@@ -1,0 +1,116 @@
+% GAL1897_W04 — source-faithful transcription of physical PDF pages 038–039.
+% Primary authority: JP2 leaves L0037–L0038, navigated against the 96-page 1897 PDF.
+% Substantive source-level mathematical defects are preserved verbatim and ledgered
+% separately in SOURCE_ERRORS.csv and MATHEMATICAL_ERROR_CERTIFICATES.md.
+
+\providecommand{\GalSourcePageStart}[4]{}%
+\providecommand{\GalSourcePageBoundary}[4]{\space}%
+\providecommand{\GalSourceError}[2]{#1}%
+\providecommand{\GalHistoricalFootnote}[1]{\footnote{#1}}%
+\providecommand{\GalArticleEndRule}{\par\smallskip\begin{center}\rule{0.18\linewidth}{0.4pt}\end{center}}%
+
+\GalSourcePageStart{038}{L0037}{9}{9}
+
+\begin{center}
+{\Large\bfseries NOTES\par}
+\vspace{0.35em}
+{\scriptsize\bfseries SUR\par}
+\vspace{0.35em}
+{\large\bfseries QUELQUES POINTS D'ANALYSE\textsuperscript{(*)}.\par}
+\vspace{0.75em}
+\rule{0.12\linewidth}{0.4pt}
+\end{center}
+
+\GalHistoricalFootnote{\emph{Annales de Mathématiques} de M.~Gergonne, tome XXI, page 182
+(1830-1831). C'est par suite d'une faute d'impression qu'on y lit :
+\emph{Galais, élève à l'École normale}, au lieu de \emph{Galois}.
+\textsc{(J. Liouville.)}}
+
+\begin{center}
+\textbf{§ I. — Démonstration d'un théorème d'Analyse.}
+\end{center}
+
+\noindent\textsc{Théorème.} — \emph{Soient $Fx$ et $fx$ deux fonctions quelconques
+données; on aura, quels que soient $x$ et $h$,}
+\[
+\frac{F(x+h)-Fx}{f(x+h)-fx}=\varphi(k),
+\]
+\emph{$\varphi$ étant une fonction déterminée, et $k$ une quantité intermédiaire
+entre $x$ et $x+h$.}
+
+\medskip
+\noindent\emph{Démonstration.} — Posons, en effet,
+\[
+\frac{F(x+h)-Fx}{f(x+h)-fx}=P;
+\]
+on en déduira
+\[
+F(x+h)-Pf(x+h)=Fx-Pfx;
+\]
+d'où l'on voit que la fonction $Fx-Pfx$ ne change pas quand on
+y change $x$ en $x+h$; d'où il suit qu'à moins qu'elle ne reste
+constante entre ces limites, ce qui ne pourrait avoir lieu que dans
+des cas particuliers, cette fonction aura, entre $x$ et $x+h$, un ou
+plusieurs maxima et minima. Soit $k$ la valeur de $x$ répondant à
+l'un d'eux; on aura évidemment $k=\psi(P)$, $\psi$ étant une fonction
+déterminée; donc on doit avoir aussi $P=\varphi(k)$, $\varphi$ étant une autre
+fonction également déterminée; ce qui démontre le théorème.
+
+De là on peut conclure, comme corollaire, que la quantité
+\[
+\mathop{\mathrm{lim.}}\frac{F(x+h)-Fx}{f(x+h)-fx}=\varphi(x),
+\]
+pour $h=0$, est nécessairement une fonction de $x$, ce qui
+\GalSourceError{démontre, \emph{a priori}, l'existence des fonctions dérivées.}{W04-SE002: the universal existence claim is false without hypotheses; preserve the printed claim and consult the separate certificate.}
+
+\GalSourcePageBoundary{039}{L0038}{10}{10}
+
+\begin{center}
+\textbf{§ II. — Rayon de courbure des courbes de l'espace.}
+\end{center}
+
+Le rayon de courbure d'une courbe en l'un quelconque de ses
+points $M$ est la perpendiculaire abaissée de ce point sur l'intersection
+du plan normal au point $M$ avec le plan normal consécutif,
+comme il est aisé de s'en assurer par des considérations
+géométriques.
+
+Cela posé, soit $(x,y,z)$ un point de la courbe; on sait que le
+plan normal en ce point aura pour équation
+\[
+\begin{array}{@{}r@{\qquad}l@{}}
+(N) & (X-x)\dfrac{dx}{ds}+(Y-y)\dfrac{dy}{ds}+(Z-z)\dfrac{dz}{ds}=0,
+\end{array}
+\]
+$X$, $Y$, $Z$ étant les symboles des coordonnées courantes. L'intersection
+de ce plan normal avec le plan normal consécutif sera
+donnée par le système de cette équation et de la suivante
+\[
+\begin{array}{@{}r@{\qquad}l@{}}
+(I) & (X-x)\dfrac{d.\!\left(\dfrac{dx}{ds}\right)}{ds}
+ +(Y-y)\dfrac{d.\!\left(\dfrac{dy}{ds}\right)}{ds}
+ +(Z-z)\dfrac{d.\!\left(\dfrac{dz}{ds}\right)}{ds}=1,
+\end{array}
+\]
+attendu que
+\[
+\left(\frac{dx}{ds}\right)^2+
+\left(\frac{dy}{ds}\right)^2+
+\left(\frac{dz}{ds}\right)^2=1.
+\]
+Or, il est aisé de voir que le plan (I) est perpendiculaire au
+plan (N), car on a
+\[
+\frac{dx}{ds}\,d.\!\left(\frac{dx}{ds}\right)+
+\frac{dy}{ds}\,d.\!\left(\frac{dy}{ds}\right)+
+\frac{dz}{ds}\,d.\!\left(\frac{dz}{ds}\right)=0;
+\]
+donc la perpendiculaire abaissée du point $(x,y,z)$ sur l'intersection
+des deux plans (N) et (I) n'est autre chose que la perpendiculaire
+abaissée du même point sur le plan (I). Le rayon de
+courbure est donc la perpendiculaire abaissée du point $(x,y,z)$
+sur le plan (I). Cette considération donne, très simplement, les
+théorèmes connus sur les rayons de courbure des courbes dans
+l'espace.
+
+\GalArticleEndRule

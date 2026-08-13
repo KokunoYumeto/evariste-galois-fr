@@ -1,0 +1,426 @@
+% GAL1897 W03 -- Évariste Galois, Démonstration d'un théorème sur les
+% fractions continues périodiques.
+% Assigned source: physical PDF pages 030--037 / JP2 leaves L0029--L0036,
+% printed pages 1--8. UTF-8 LaTeX fragment.
+% Primary authority: bounded 600-ppi JP2 leaves, navigated against the
+% canonical 96-page PDF. Printed errors are preserved by \GalPrintedError.
+% See PAGE_DISPOSITIONS.csv, PRINTED_ERRORS.csv, and EVIDENCE_MANIFEST.csv.
+
+\providecommand{\GalSourcePageStart}[4]{}%
+\providecommand{\GalSourcePageBoundary}[4]{\space}%
+\providecommand{\GalSourcePageBoundaryInWord}[4]{}%
+\providecommand{\GalPrintedError}[2]{#1}%
+\providecommand{\GalCopySpecificMarkImage}[4]{}%
+\providecommand{\GalPrinterSignature}[1]{}%
+\providecommand{\GalArticleEndRule}{\par\smallskip\begin{center}\rule{0.18\linewidth}{0.4pt}\end{center}}%
+\providecommand{\GalHistoricalFootnote}[1]{\footnote{#1}}%
+
+% Namespaced staircase-fraction machinery. It reproduces the left-to-right
+% descending typography of the 1897 displays without rasterizing mathematics.
+\makeatletter
+\@ifundefined{GalStrut}{\newcommand{\GalStrut}[1][16pt]{\rule{0pt}{#1}}}{}%
+\@ifundefined{GalCfrac}{\def\GalCfrac{\global\@tempdimb\z@\cfrac}}{}%
+\@ifundefined{GalHlap}{\def\GalHlap#1{{\setbox\@tempboxa\hbox{#1}%
+  \@tempdima=\wd\@tempboxa\global\advance\@tempdimb.45\@tempdima
+  \hbox to.55\@tempdima{\unhbox\@tempboxa\hss}}}}{}%
+\@ifundefined{GalCfracCorrect}{\def\GalCfracCorrect{\kern\@tempdimb\relax}}{}%
+\makeatother
+
+\GalSourcePageStart{030}{L0029}{1}{1}
+
+\begin{center}
+{\Large\bfseries ŒUVRES\par}
+\vspace{0.8em}
+{\small\bfseries MATHÉMATIQUES\par}
+\vspace{0.8em}
+{\LARGE\bfseries D'ÉVARISTE GALOIS.\par}
+\vspace{1.5em}
+\rule{0.70\linewidth}{0.4pt}\par
+\vspace{1.6em}
+{\large\bfseries I. — ARTICLES PUBLIÉS PAR GALOIS.\par}
+\vspace{1.6em}
+{\bfseries DÉMONSTRATION\par}
+\vspace{0.45em}
+{\scriptsize\bfseries D'UN\par}
+\vspace{0.45em}
+{\bfseries THÉORÈME SUR LES FRACTIONS CONTINUES PÉRIODIQUES\textsuperscript{(1)}.\par}
+\GalCopySpecificMarkImage{030}{L0029}{copy-specific non-letterpress mark beside article title}{figures/PDF030_L0029_TITLE_MARK_ENHANCED.png}%
+\vspace{0.7em}
+\rule{0.12\linewidth}{0.4pt}
+\end{center}
+
+\GalHistoricalFootnote{Tome XIX des \emph{Annales de Mathématiques} de M. Gergonne, page 294
+(1828-1829). Galois était alors élève au collège Louis-le-Grand. \textsc{(J. Liouville.)}}
+\GalPrinterSignature{E. G.}
+
+On sait que si, par la méthode de Lagrange, on développe en
+fraction continue une des racines d'une équation du second degré,
+cette fraction continue sera périodique, et qu'il en sera encore de
+même de l'une des racines d'une équation de degré quelconque,
+si cette racine est racine d'un facteur rationnel du second degré
+du premier membre de la proposée, auquel cas cette équation
+aura, tout au moins, une autre racine qui sera également périodique.
+Dans l'un et dans l'autre cas, la fraction continue pourra
+d'ailleurs être immédiatement périodique ou ne l'être pas immé%
+\GalSourcePageBoundaryInWord{031}{L0030}{2}{2}%
+dialement; mais, lorsque cette dernière circonstance aura lieu, il
+y aura du moins une des transformées dont une des racines sera
+immédiatement périodique.
+
+Or, lorsqu'une équation a deux racines périodiques répondant
+à un même facteur rationnel du second degré, et que l'une d'elles
+est immédiatement périodique, il existe entre ces deux racines
+une relation assez singulière qui paraît n'avoir pas encore été remarquée,
+et qui peut être exprimée par le théorème suivant :
+
+\medskip
+\noindent\textsc{Théorème.} — \emph{Si une des racines d'une équation de degré
+quelconque est une fraction continue immédiatement périodique,
+cette équation aura nécessairement une autre racine
+également périodique que l'on obtiendra en divisant l'unité
+négative par cette même fraction continue périodique, écrite
+dans un ordre inverse.}
+\medskip
+
+\noindent\emph{Démonstration.} — Pour fixer les idées, ne prenons que des
+périodes de quatre termes; car la marche uniforme du calcul
+prouve qu'il en serait de même si nous en admettions un plus
+grand nombre. Soit une des racines d'une équation de degré quelconque
+exprimée comme il suit :
+\[
+x = a + \GalCfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,a + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{\GalStrut
+      \,d + \raisebox{-2ex}{$\ddots$\rlap{\,;}} }$}}\;$}}\;$}}\;$}}\;$}}\;$}}\GalCfracCorrect
+\]
+l'équation du second degré, à laquelle appartiendra cette racine,
+et qui contiendra conséquemment sa corrélative, sera
+\[
+x = a + \GalCfrac{1}{
+  \,b + \GalHlap{$\cfrac{1}{
+  \,c + \GalHlap{$\cfrac{1}{
+  \,d + \GalHlap{$\cfrac{1}{\quad x \quad } \;\rlap{;}$}}\;$}}\;$}}\GalCfracCorrect
+\]
+\GalSourcePageBoundary{032}{L0031}{3}{3}%
+or, on tire de là successivement
+\begin{align*}
+&a - x = - \GalCfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{\quad x \quad } \;\rlap{,}$}}\;$}}\;$}}\GalCfracCorrect \qquad
+&&\frac{1}{a-x} =
+      - b + \GalCfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{\quad x \quad } \;\rlap{,}$}}\;$}}\GalCfracCorrect
+\\[\baselineskip]
+& b + \frac{1}{a-x} =
+          - \GalCfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{\quad x \quad } \;\rlap{,}$}}\;$}}\GalCfracCorrect
+&&\GalCfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a - x \, }\;$}}\GalCfracCorrect
+=     - c + \GalCfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{\quad x \quad } \;\rlap{,}$}}\GalCfracCorrect
+\\[\baselineskip]
+&c + \GalCfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a - x \, }\;$}}\GalCfracCorrect
+=         - \GalCfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{\quad x \quad } \;\rlap{,}$}}\GalCfracCorrect
+&&\GalCfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a - x \, }\;$}}\;$}}\GalCfracCorrect
+=     -d + \frac{1}{x} \, ,
+\\[\baselineskip]
+&       d + \GalCfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a - x \, }$}}\;$}}\GalCfracCorrect
+=         - \frac{1}{x} \,;
+&&\GalCfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a - x \, }$}}\;$}}\;$}}\GalCfracCorrect
+=     -x\, ,
+\end{align*}
+c'est-à-dire
+\[
+  x =     - \GalCfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a - x\, } \;\rlap{;}$}}\;$}}$}}\GalCfracCorrect
+\]
+c'est donc toujours là l'équation du second degré qui donne les
+deux racines dont il s'agit; mais, en mettant continuellement
+pour $x$, dans son second membre, ce même second membre, qui
+en est, en effet, la valeur, elle donne
+\[
+  x =     - \GalCfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a + \GalHlap{$\cfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a + \raisebox{-2ex}{$\ddots$\rlap{\,;}} }\;$}}\;$}}\;$}}\;$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect
+\]
+c'est donc là l'autre valeur de $x$, donnée par cette équation, valeur
+qui, comme l'on voit, est égale à $-1$ divisé par la première écrite
+dans un ordre inverse.
+
+\GalSourcePageBoundary{033}{L0032}{4}{4}%
+Dans ce qui précède, nous avons supposé que la racine proposée
+était plus grande que l'unité; mais, si l'on avait
+\[
+  x =       \GalCfrac{1}{
+      \,a + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,a + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,d + \raisebox{-2ex}{$\ddots$\rlap{\,;}} }$}}\;$}}\;$}}\;$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect
+\]
+on en conclurait, pour une des valeurs de~$\dfrac{1}{x}$,
+\[
+  \frac{1}{x} =   a + \GalCfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,a + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,d + \raisebox{-2ex}{$\ddots$\rlap{\,;}} }$}}\;$}}\;$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect
+\]
+l'autre valeur de $\dfrac{1}{x}$ serait donc, par ce qui précède,
+\[
+  \frac{1}{x} =   - \GalCfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a + \GalHlap{$\cfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a + \raisebox{-2ex}{$\ddots$\rlap{\,,}} }$}}\;$}}\;$}}\;$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect
+\]
+d'où l'on conclurait, pour l'autre valeur de $x$,
+\[
+  x = - d + \GalCfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a + \GalHlap{$\cfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a + \raisebox{-2ex}{$\ddots$} }$}}\;$}}\;$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect
+\]
+\GalSourcePageBoundary{034}{L0033}{5}{5}%
+ou
+\[
+  x = - 1 : \GalCfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a + \GalHlap{$\cfrac{1}{
+      \,d + \GalHlap{$\cfrac{1}{
+      \,c + \GalHlap{$\cfrac{1}{
+      \,b + \GalHlap{$\cfrac{1}{
+      \,a + \raisebox{-2ex}{$\ddots$\rlap{\,;}}}$}}\;$}}\;$}}\;$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect
+\]
+ce qui rentre exactement dans notre théorème.
+
+Soit $A$ une fraction continue immédiatement périodique quelconque,
+et soit $B$ la fraction continue qu'on en déduit en renversant
+la période; on voit que, si l'une des racines d'une équation
+est $x = A$, elle aura nécessairement une autre racine $x = -\dfrac{1}{B}$;
+or, si $A$ est un nombre positif plus grand que l'unité, $-\dfrac{1}{B}$ sera
+négatif et compris entre $0$ et $-1$; et, à l'inverse, si $A$ est un
+nombre négatif compris entre $0$ et $-1$, $-\dfrac{1}{B}$ sera un nombre positif
+plus grand que l'unité. Ainsi, lorsque l'une des racines d'une
+équation du second degré est une fraction continue immédiatement
+périodique, plus grande que l'unité, l'autre est nécessairement
+comprise entre $0$ et $-1$; et réciproquement, si l'une d'elles
+est comprise entre $0$ et $-1$, l'autre sera nécessairement positive
+et plus grande que l'unité.
+
+On peut prouver que, réciproquement, si l'une des deux racines
+d'une équation du second degré est positive et plus grande
+que l'unité, et que l'autre soit comprise entre $0$ et $-1$, ces racines
+seront exprimables en fractions continues immédiatement périodiques.
+En effet, soit toujours $A$ une fraction continue immédiatement
+périodique quelconque, positive et plus grande que
+l'unité, et $B$ la fraction continue immédiatement périodique qu'on
+en déduit, en renversant la période, laquelle sera aussi, comme
+elle, positive et plus grande que l'unité. La première des racines
+de la proposée ne pourra être de la forme
+\[
+  x = p + \frac{1}{A},
+\]
+\GalSourcePageBoundary{035}{L0034}{6}{6}%
+car alors, en vertu de notre théorème, la seconde devrait être
+\[
+  x = \GalPrintedError{a}{p} + \frac{1}{-\dfrac{1}{B}}
+    = \GalPrintedError{a}{p} - B ;
+\]
+or $\GalPrintedError{a}{p} - B$ ne saurait être compris entre $0$ et $\GalPrintedError{1}{-1}$ qu'autant que la
+partie entière de $B$ serait égale à $p$, auquel cas la première valeur
+serait immédiatement périodique. On ne pourrait avoir davantage,
+pour la première valeur de $x$, $x= p + \dfrac{1}{q + \dfrac{1}{A}}$, car alors l'autre
+serait
+\[
+  x = p + \frac{1}{q - B} \qquad \text{ou} \qquad
+  x = p - \frac{1}{B - q};
+\]
+or, pour que cette valeur fût comprise entre $0$ et $-1$, il faudrait
+d'abord que $\dfrac{1}{B-q}$ fût égal à $p$, plus une fraction. Il faudrait
+donc que $B-q$ fût plus petit que l'unité, ce qui exigerait que $B$
+fût égal à $q$, plus une fraction; d'où l'on voit que $q$ et $p$ devraient
+être respectivement égaux aux deux premiers termes de la période
+qui répond à $B$, ou aux deux derniers de la période qui répond à $A$;
+de sorte que, contrairement à l'hypothèse, la valeur $x = p + \dfrac{1}{q + \dfrac{1}{A}}$
+serait immédiatement périodique. On prouverait, par un raisonnement
+analogue, que les périodes ne sauraient être précédées
+d'un plus grand nombre de termes n'en faisant pas partie.
+
+Lors donc que l'on traitera une équation numérique par la méthode
+de Lagrange, on sera sûr qu'il n'y a point de racines périodiques
+à espérer tant qu'on ne rencontrera pas une transformée
+ayant au moins une racine positive plus grande que l'unité, et une
+autre comprise entre $0$ et $-1$; et si, en effet, la racine que l'on
+poursuit doit être périodique, ce sera tout au plus à cette transformée
+que les périodes commenceront.
+
+Si l'une des racines d'une équation du second degré est non
+seulement immédiatement périodique, mais encore symétrique,
+c'est-à-dire si les termes de la période sont égaux à égale distance
+des extrêmes, on aura $B = A$; de sorte que ces deux racines
+\GalSourcePageBoundary{036}{L0035}{7}{7}%
+seront $A$ et $-\dfrac{1}{A}$; l'équation sera donc
+\[
+Ax^{2} - (A^{2}-1)x - A = 0.
+\]
+Réciproquement, toute équation du second degré de la forme
+\[
+ax^{2} - bx - a = 0
+\]
+aura ses racines à la fois immédiatement périodiques et symétriques.
+En effet, en mettant tour à tour pour $x$ l'infini et $-1$, on
+obtient des résultats positifs, tandis qu'en faisant $x=1$ et $x=0$,
+on obtient des résultats négatifs; d'où l'on voit d'abord que cette
+équation a une racine positive plus grande que l'unité et une racine
+négative comprise entre $0$ et $-1$, et qu'ainsi ces racines sont
+immédiatement périodiques; de plus, cette équation ne change
+pas en y changeant $x$ en $-\dfrac{1}{x}$; d'où il suit que, si $A$ est une de ses
+racines, l'autre sera $-\dfrac{1}{A}$, et qu'ainsi, dans ce cas, $B=A$.
+
+Appliquons ces généralités à l'équation du second degré
+\[
+3x^{2} - 16x + 18 = 0;
+\]
+on lui trouve d'abord une racine positive comprise entre $3$ et $4$;
+en posant
+\[
+x = 3 + \frac{1}{y},
+\]
+on obtient la transformée
+\[
+3y^{2} - 2y - 3 = 0,
+\]
+dont la forme nous apprend que les valeurs de $y$ sont à la fois
+immédiatement périodiques et symétriques; en effet, en posant
+tour à tour
+\[
+y = 1 + \frac{1}{z}, \qquad
+z = 2 + \frac{1}{t}, \qquad
+t = 1 + \frac{1}{u},
+\]
+on obtient les transformées
+\[
+2z^{2} - 4z - 3 = 0, \qquad
+3t^{2} - 4t - 2 = 0, \qquad
+3u^{2} - 2u - 3 = 0.
+\]
+L'identité entre les équations en $u$ et en $y$ prouve que la valeur
+\GalSourcePageBoundary{037}{L0036}{8}{8}%
+positive de $y$ est
+\[
+  y =   1 + \GalCfrac{1}{
+      \,2 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,2 + \GalHlap{$\cfrac{1}{
+      \,1 + \raisebox{-2ex}{$\ddots$\rlap{\,;}} }$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect
+\]
+sa valeur négative sera donc
+\[
+  y =     - \GalCfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,2 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,2 + \GalHlap{$\cfrac{1}{
+      \,1 + \raisebox{-2ex}{$\ddots$\rlap{\,;}} }$}}\;$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect
+\]
+les deux valeurs de $x$ seront donc
+\[
+\begin{aligned}
+  x &= 3 + \GalCfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,2 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,2 + \GalHlap{$\cfrac{1}{
+      \,1 + \raisebox{-2ex}{$\ddots$\rlap{\,,}} }$}}\;$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect
+\qquad
+  x &= \GalPrintedError{3 - \GalCfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,2 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,2 + \GalHlap{$\cfrac{1}{
+      \,1 + \raisebox{-2ex}{$\ddots$\rlap{\,,}} }$}}\;$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect}{3-A}
+\end{aligned}
+\]
+dont la dernière, en vertu de la formule connue
+\[
+  p - \frac{1}{q}
+= p - 1 + \GalCfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{q-1}\, ,$}}
+\GalCfracCorrect
+\]
+devient
+\[
+  x =   1 + \GalCfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,2 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,1 + \GalHlap{$\cfrac{1}{
+      \,2 + \GalHlap{$\cfrac{1}{
+      \,1 + \raisebox{-2ex}{$\ddots$\rlap{\ .}} }$}}\;$}}\;$}}\;$}}\;$}}\;$}}\;$}}\;$}}
+\GalCfracCorrect
+\]
+\GalArticleEndRule

@@ -1,0 +1,109 @@
+% GAL1897_W05 — source-faithful transcription of physical PDF pages 040–041.
+% Primary authority: JP2 leaves L0039–L0040, navigated against the 96-page 1897 PDF.
+% Definite source-level mathematical errors are preserved verbatim and ledgered
+% separately in SOURCE_ERRORS.csv and MATHEMATICAL_ERROR_CERTIFICATES.md.
+
+\providecommand{\GalSourcePageStart}[4]{}%
+\providecommand{\GalSourcePageBoundary}[4]{\space}%
+\providecommand{\GalSourceError}[2]{#1}%
+\providecommand{\GalHistoricalFootnote}[1]{\footnote{#1}}%
+\providecommand{\GalArticleEndRule}{\par\smallskip\begin{center}\rule{0.18\linewidth}{0.4pt}\end{center}}%
+\providecommand{\GalOrdinal}[1]{#1\textsuperscript{o}}%
+
+\GalSourcePageStart{040}{L0039}{11}{11}
+
+\begin{center}
+{\Large\bfseries ANALYSE\par}
+\vspace{0.2em}
+{\scriptsize\bfseries D'UN\par}
+\vspace{0.2em}
+{\normalsize\bfseries MÉMOIRE SUR LA RÉSOLUTION ALGÉBRIQUE DES ÉQUATIONS\textsuperscript{(*)}.\par}
+\vspace{0.75em}
+\rule{0.12\linewidth}{0.4pt}
+\end{center}
+
+\GalHistoricalFootnote{\emph{Bulletin des Sciences mathématiques} de M.~Férussac, t.~XIII, p.~271
+(année 1830, cahier d'avril). \textsc{(J. Liouville.)}}
+
+On appelle équations non primitives les équations qui, étant,
+par exemple, du degré $mn$, se décomposent en $m$ facteurs du
+degré $n$, au moyen d'une seule équation du degré $m$. Ce sont les
+équations de M.~Gauss. Les équations primitives sont celles qui
+ne jouissent pas d'une pareille simplification. Je suis, à l'égard
+des équations primitives, parvenu aux résultats suivants:
+
+\medskip
+\noindent\GalOrdinal{1} Pour qu'une équation de degré premier soit résoluble par
+radicaux, il faut et il suffit que, deux quelconques de ses racines
+étant connues, les autres s'en déduisent rationnellement.
+
+\smallskip
+\noindent\GalOrdinal{2} Pour qu'une équation primitive du degré $m$ soit résoluble
+par radicaux, il faut que $m=p^{\nu}$, $p$ étant un nombre premier.
+
+\smallskip
+\noindent\GalOrdinal{3} \GalSourceError{A part les cas mentionnés ci-dessous, pour qu'une équation
+primitive du degré $p^{\nu}$ soit résoluble par radicaux, il faut que,
+deux quelconques de ses racines étant connues, les autres s'en
+déduisent rationnellement.}{W05-SE001: the printed exception condition is too restrictive; preserve the wording and consult the separate degree-8 affine-semilinear counterexample certificate.}
+
+\medskip
+A la règle précédente échappent les cas très particuliers qui
+suivent:
+
+\smallskip
+\noindent\GalOrdinal{1} Le cas de $m=p^{\nu}=9$, $=25$;
+
+\smallskip
+\noindent\GalOrdinal{2} Le cas de $m=p^{\nu}=4$ et généralement celui où, $a^{\alpha}$ étant un
+diviseur de $\dfrac{p^{\nu}-1}{p-1}$, on aurait $a$ premier, et
+\[
+\frac{p^{\nu}-1}{a^{\alpha}(p-1)}\,\nu
+  =p\quad(\mathrm{mod.}\ a^{\alpha}).
+\]
+Ces cas s'écartent toutefois fort peu de la règle générale.
+
+Quand $m=9$, $=25$, l'équation devra être du genre de celles
+qui déterminent la trisection et la quintisection des fonctions
+elliptiques.
+
+\GalSourcePageBoundary{041}{L0040}{12}{12}
+
+Dans le second cas, il faudra toujours que, deux des racines
+étant connues, les autres s'en déduisent, du moins au moyen d'un
+nombre de radicaux, du degré $p$, égal au nombre des diviseurs $a^{\alpha}$
+de $\dfrac{p^{\nu}-1}{p-1}$, qui sont tels que
+\[
+\frac{p^{\nu}-1}{a^{\alpha}(p-1)}\,\nu
+  =p\quad(\mathrm{mod.}\ a^{\alpha}),\qquad a\text{ premier}.
+\]
+
+Toutes ces propositions ont été déduites de la théorie des permutations.
+
+Voici d'autres résultats qui découlent de ma théorie.
+
+\medskip
+\noindent\GalOrdinal{1} Soit $k$ le module d'une fonction elliptique, $p$ un nombre
+premier donné $>3$; pour que l'équation du degré $p+1$, qui
+donne les divers modules des fonctions transformées relativement
+au nombre $p$, soit résoluble par radicaux, \emph{il faut} de deux choses
+l'une: ou bien qu'une des racines soit rationnellement connue,
+ou bien que toutes soient des fonctions rationnelles les unes des
+autres. Il ne s'agit ici, bien entendu, que des valeurs particulières
+du module $k$. Il est évident que la chose n'a pas lieu en général.
+Cette règle n'a pas lieu pour $p=5$.
+
+\medskip
+\noindent\GalOrdinal{2} Il est remarquable que l'équation modulaire générale du
+sixième degré, correspondant au nombre 5, peut s'abaisser à une
+du cinquième degré dont elle est la réduite. \GalSourceError{Au contraire, pour
+des degrés supérieurs, les équations modulaires ne peuvent s'abaisser}{W05-SE002: the printed impossibility is false for p=7 and p=11, as the 1897 Liouville footnote itself records; preserve the wording and consult the separate group-theoretic certificate}\textsuperscript{(*)}.
+
+\GalHistoricalFootnote{Cette assertion n'est pas tout à fait exacte, comme Galois en avertit lui-même
+dans sa Lettre à M.~Auguste Chevalier, qu'on trouve plus bas. Il dit en général,
+au sujet de l'article que nous reproduisons ici : « La condition que j'ai indiquée
+dans le \emph{Bulletin de Férussac}, pour la solubilité par radicaux, est trop
+restreinte; il y a peu d'exceptions, mais il y en a. » Quant aux équations modulaires
+en particulier, il déclare l'abaissement du degré $p+1$ au degré $p$ possible, non
+seulement pour $p=5$, mais encore pour $p=7$ et $p=11$; mais il en maintient
+l'impossibilité pour $p>11$. \textsc{(J. Liouville.)}\GalArticleEndRule}

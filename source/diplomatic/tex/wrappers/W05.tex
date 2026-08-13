@@ -1,0 +1,15 @@
+% W05 wrapper: algebraic-resolution analysis.
+\clearpage
+\newgeometry{inner=20mm,outer=26mm,top=15mm,bottom=17mm}
+\begingroup
+\fontsize{9.10}{10.85}\selectfont
+\renewcommand{\GalSourcePageStart}[4]{\clearpage\thispagestyle{empty}\GalVisibleFolio{#4}}
+\renewcommand{\GalSourcePageBoundary}[4]{\par\clearpage\thispagestyle{empty}\GalVisibleFolio{#4}\noindent}
+\renewcommand{\GalSourceError}[2]{#1}
+\renewcommand{\GalHistoricalFootnote}[1]{\begingroup\renewcommand{\thefootnote}{(*)}\footnotetext{#1}\endgroup}
+\renewcommand{\GalArticleEndRule}{\par\vspace{0.8em}\begin{center}\rule{0.18\linewidth}{0.5pt}\end{center}}
+\renewcommand{\GalOrdinal}[1]{#1\textsuperscript{o}}
+\input{tex/works/GAL1897_W05_ALGEBRAIC_RESOLUTION_ANALYSIS.tex}
+\par\clearpage
+\endgroup
+\restoregeometry

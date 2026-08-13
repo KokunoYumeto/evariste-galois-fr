@@ -1,0 +1,104 @@
+% GAL1897_W06 — source-faithful transcription of physical PDF pages 042–043.
+% Primary authority: JP2 leaves L0041–L0042, navigated against the 96-page 1897 PDF.
+% Definite source-level mathematical errors are preserved verbatim and ledgered
+% separately in SOURCE_ERRORS.csv and MATHEMATICAL_ERROR_CERTIFICATES.md.
+
+\providecommand{\GalSourcePageStart}[4]{}%
+\providecommand{\GalSourcePageBoundary}[4]{\space}%
+\providecommand{\GalSourceError}[2]{#1}%
+\providecommand{\GalHistoricalFootnote}[1]{\footnote{#1}}%
+\providecommand{\GalArticleEndRule}{\par\smallskip\begin{center}\rule{0.18\linewidth}{0.4pt}\end{center}}%
+
+\GalSourcePageStart{042}{L0041}{13}{13}
+
+\begin{center}
+{\Large\bfseries NOTE\par}
+\vspace{0.15em}
+{\scriptsize\bfseries SUR LA\par}
+\vspace{0.18em}
+{\normalsize\bfseries RÉSOLUTION DES ÉQUATIONS NUMÉRIQUES\,\textsuperscript{(*)}.\par}
+\vspace{0.7em}
+\rule{0.12\linewidth}{0.4pt}
+\end{center}
+
+\GalHistoricalFootnote{\emph{Bulletin des Sciences mathématiques} de M.~Férussac, t.~XIII, p.~413
+(année 1830, cahier de juin). \textsc{(J. Liouville.)}}
+
+M.~Legendre a le premier remarqué que, lorsqu'une équation
+algébrique était mise sous la forme
+\[
+\varphi x=x,
+\]
+où $\varphi x$ est une fonction de $x$ qui croît constamment en même
+temps que $x$, il était facile de trouver la racine de cette équation
+immédiatement plus petite qu'un nombre donné $a$, si $\varphi a<a$, et
+la racine immédiatement plus grande que $a$, si $\varphi a>a$.
+
+Pour le démontrer, on construit la courbe $y=\varphi x$ et la droite
+$y=x$. Soit prise une abscisse $=a$, et supposons, pour fixer les
+idées, $\varphi a>a$, je dis qu'il sera aisé d'obtenir la racine immédiatement
+supérieure à $a$. En effet, les racines de l'équation $\varphi x=x$
+ne sont que les abscisses des points d'intersection de la droite et
+de la courbe, et il est clair que l'on s'approchera du point le plus
+voisin d'intersection en substituant à l'abscisse $a$ l'abscisse $\varphi a$.
+On aura une valeur plus approchée encore en prenant $\varphi\varphi a$,
+puis $\varphi\varphi\varphi a$, et ainsi de suite.
+
+Soit $Fx=0$ une équation donnée du degré $n$, et $Fx=X-Y$,
+$X$ et $Y$ n'ayant que des termes positifs. Legendre met successivement
+l'équation sous ces deux formes:
+\[
+x=\varphi x=\sqrt[n]{\frac{X}{\left(\dfrac{Y}{x^n}\right)}},
+\qquad
+\GalSourceError{x=\psi x=\sqrt[n]{\frac{X}{\left(\dfrac{x^n}{Y}\right)}}}{W06-PE001: the printed second radical is not in general equivalent to F(x)=0 and need not be the opposite-side fixed-point map; preserve it and consult the separate exact certificate};
+\]
+les deux fonctions $\varphi x$ et $\psi x$ sont toujours, comme on voit, l'une
+plus grande, l'autre plus petite que $x$. Ainsi, à l'aide de ces deux
+fonctions, on pourra avoir les deux racines de l'équation les plus
+approchées d'un nombre donné $a$, l'une en plus et l'autre en
+moins.
+
+\GalSourcePageBoundary{043}{L0042}{14}{14}
+
+Mais cette méthode a l'inconvénient d'exiger, à chaque opération,
+l'extraction d'une racine $n^{\text{ième}}$. Voici deux formes plus commodes.
+Cherchons un nombre $k$ tel que la fonction
+\[
+x+\frac{Fx}{kx^n}
+\]
+croisse avec $x$, quand $x>1$. (Il suffit, en effet, de savoir trouver
+les racines d'une équation qui sont plus grandes que l'unité.)
+
+Nous aurons, pour la condition proposée,
+\[
+1+\frac{d\,\dfrac{X-Y}{kx^n}}{dx}>0,
+\qquad\text{ou bien}\qquad
+1-\frac{nX-xX'}{kx^{n+1}}+\frac{nY-xY'}{kx^{n+1}}>0;
+\]
+or on a identiquement
+\[
+\GalSourceError{nX-xX'>0,\qquad nY-xY'>0}{W06-SE001: strict positivity is false for admissible positive-term decompositions, and the prescribed value k=(nX-xX')|_{x=1} can therefore be zero};
+\]
+il suffit donc de poser
+\[
+\frac{nX-xX'}{kx^{n+1}}<1\qquad\text{pour}\qquad x>1,
+\]
+et il suffit, pour cela, de prendre pour $k$ la valeur de la fonction
+$\GalSourceError{nX-xX'}{W06-SE001}$, relative à $x=1$.
+
+On trouvera de même un nombre $h$ tel que la fonction
+\[
+x-\frac{Fx}{hx^n}
+\]
+croîtra avec $x$, quand $x$ sera $>1$, en changeant $Y$ en $X$.
+
+Ainsi, l'équation donnée pourra se mettre sous l'une des formes
+\[
+x=x+\frac{Fx}{kx^n},
+\qquad
+x=x-\frac{Fx}{hx^n},
+\]
+qui sont toutes deux rationnelles et donnent pour la résolution
+une méthode facile.
+
+\GalArticleEndRule

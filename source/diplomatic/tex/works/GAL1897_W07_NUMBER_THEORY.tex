@@ -1,0 +1,469 @@
+% GAL1897_W07 — source-faithful transcription of physical PDF pages 044–053.
+% Primary authority: JP2 leaves L0043–L0052, navigated against the canonical
+% 96-page 1897 PDF and inspected with immediate-neighbor JP2 leaves L0042/L0053.
+% Definite source-level mathematical defects remain unchanged in the French
+% layer and are marked only by no-op macros; consult SOURCE_ERRORS.csv and
+% MATHEMATICAL_ERROR_CERTIFICATES.md. PDF 053 / printed page 24 is an inspected
+% blank-topology leaf and is represented by \GalSourceBlankPage.
+
+\providecommand{\GalSourcePageStart}[4]{}%
+\providecommand{\GalSourcePageBoundary}[4]{\space}%
+\providecommand{\GalSourceBlankPage}[4]{}%
+\providecommand{\GalSourceError}[2]{#1}%
+\providecommand{\GalPrintedError}[2]{#1}%
+\providecommand{\GalHistoricalFootnoteText}[2]{\footnotetext{#2}}%
+\providecommand{\GalHistoricalFootnote}[2]{\footnote{#2}}%
+\providecommand{\GalSourceImage}[5]{}%
+\providecommand{\GalArticleEndOrnament}[1]{\par\smallskip\begin{center}\rule{0.18\linewidth}{0.4pt}\end{center}}%
+
+\GalSourcePageStart{044}{L0043}{15}{15}
+
+\begin{center}
+{\scriptsize\bfseries SUR\par}
+\vspace{0.25em}
+{\large\bfseries LA THÉORIE DES NOMBRES\textsuperscript{(*)}.\par}
+\vspace{0.55em}
+\rule{0.12\linewidth}{0.4pt}
+\end{center}
+
+\GalHistoricalFootnoteText{*}{\emph{Bulletin des Sciences mathématiques} de M.~Férussac, t.~XIII, p.~438
+(année 1830, cahier de juin); avec la note suivante: «Ce Mémoire fait partie
+des recherches de M.~Galois sur la théorie des permutations et des équations
+algébriques.» \textsc{(J. Liouville.)}}
+
+Quand on convient de regarder comme nulles toutes les quantités
+qui, dans les calculs algébriques, se trouvent multipliées par
+un nombre premier donné $p$, et qu'on cherche, dans cette convention,
+les solutions d'une équation algébrique $Fx=0$, ce que
+M.~Gauss désigne par la notation $Fx\equiv0$, on n'a coutume de
+considérer que les solutions entières de ces sortes de questions.
+Ayant été conduit par des recherches particulières à considérer
+les solutions incommensurables, je suis parvenu à quelques résultats
+que je crois nouveaux.
+
+Soit une pareille équation ou congruence, $Fx=0$, et $p$ le module.
+Supposons d'abord, pour plus de simplicité, que la congruence
+en question n'admette aucun facteur commensurable,
+c'est-à-dire qu'on ne puisse pas trouver trois fonctions $\varphi x$, $\psi x$,
+$\chi x$ telles que
+\[
+\varphi x\mathbin{\cdot}\psi x=Fx+p\mathbin{\cdot}\chi x.
+\]
+Dans ce cas, la congruence n'admettra donc aucune racine entière,
+ni même aucune racine incommensurable de degré inférieur.
+Il faut donc regarder les racines de cette congruence comme
+des espèces de symboles imaginaires, puisqu'elles ne satisfont pas
+aux questions des nombres entiers, symboles dont l'emploi, dans
+le calcul, sera souvent aussi utile que celui de l'imaginaire $\sqrt{-1}$
+dans l'analyse ordinaire.
+
+C'est la classification de ces imaginaires, et leur réduction au
+plus petit nombre possible, qui va nous occuper.
+
+Appelons $i$ l'une des racines de la congruence $Fx=0$, que
+nous supposerons du degré $\nu$.
+
+Considérons l'expression générale
+\[
+\tag{A}
+a+a_1i+a_2i^2+\cdots+a_{\nu-1}i^{\nu-1},
+\]
+
+\GalSourcePageBoundary{045}{L0044}{16}{16}
+
+où $a$, $a_1$, $a_2$, \ldots, $a_{\nu-1}$ représentent des nombres entiers. En donnant
+à ces nombres toutes les valeurs, l'expression (A) en
+acquiert $p^\nu$, qui jouissent, ainsi que je vais le faire voir, des
+mêmes propriétés que les nombres naturels dans la \emph{théorie des
+résidus des puissances}.
+
+Ne prenons des expressions (A) que les $p^\nu-1$ valeurs où $a$,
+$a_1$, $a_2$, \ldots, $a_{\nu-1}$ ne sont pas toutes nulles: soit $\alpha$ l'une de ces
+expressions.
+
+Si l'on élève successivement $\alpha$ aux puissances $2^{\mathrm e}$, $3^{\mathrm e}$, \ldots, on
+aura une suite de quantités de même forme [parce que toute
+fonction de $i$ peut se réduire au $(\nu-1)^{\text{ième}}$ degré]. Donc on devra
+avoir $\alpha^n=1$, $n$ étant un certain nombre; soit $n$ le plus petit
+nombre qui soit tel que l'on ait $\alpha^n=1$. On aura un ensemble
+de $n$ expressions, toutes différentes entre elles,
+\[
+1,\ \alpha,\ \alpha^2,\ \alpha^3,\ \ldots,\ \alpha^{n-1}.
+\]
+Multiplions ces $n$ quantités par une autre expression $\beta$ de la même
+forme. Nous obtiendrons encore un nouveau groupe de quantités
+toutes différentes des premières et différentes entre elles. Si les
+quantités (A) ne sont pas épuisées, on multipliera encore les
+puissances de $\alpha$ par une nouvelle expression $\gamma$, et ainsi de suite.
+On voit donc que le nombre $n$ divisera nécessairement le nombre
+total des quantités (A). Ce nombre étant $p^\nu-1$, on voit que $n$
+divise $p^\nu-1$. De là suit encore que l'on aura
+\[
+\alpha^{p^\nu-1}=1,\qquad\text{ou bien}\qquad \alpha^{p^\nu}=\alpha.
+\]
+
+Ensuite on prouvera, comme dans la théorie des nombres, qu'il
+y a des racines primitives $\alpha$ pour lesquelles on ait précisément
+$p^\nu-1=n$, et qui reproduisent par conséquent, par l'élévation
+aux puissances, toute la suite des autres racines.
+
+Et l'une quelconque de ces racines primitives ne dépendra que
+d'une congruence du degré $\nu$, congruence \emph{irréductible}, sans quoi
+l'équation en $i$ ne le serait pas non plus, parce que les racines de
+la congruence en $i$ sont toutes des puissances de la racine primitive.
+
+On voit ici cette conséquence remarquable que toutes les quantités
+algébriques qui peuvent se présenter dans la théorie sont
+racines d'équations de la forme
+\[
+x^{p^\nu}=x.
+\]
+
+\GalSourcePageBoundary{046}{L0045}{17}{17}
+
+Cette proposition, énoncée algébriquement, est celle-ci: Étant
+donnés une fonction $Fx$ et un nombre premier $p$, on peut poser
+\[
+fx\mathbin{\cdot}Fx=x^{p^\nu}-x+p\varphi x,
+\]
+$fx$ et $\varphi x$ étant des fonctions entières, toutes les fois que la congruence
+$Fx=0\pmod p$ sera irréductible.
+
+Si l'on veut avoir toutes les racines d'une pareille congruence
+au moyen d'une seule, il suffit d'observer que l'on a généralement
+\[
+(Fx)^{p^n}=F\bigl(x^{p^n}\bigr)
+\]
+et que, par conséquent, l'une des racines étant $x$, les autres
+seront
+\[
+x^p,\ x^{p^2},\ \ldots,\ x^{p^{\nu-1}}
+\GalHistoricalFootnote{1}{De ce que les racines de la congruence irréductible de degré $\nu$
+\[
+Fx=0
+\]
+sont exprimées par la suite
+\[
+x,\ x^p,\ x^{p^2},\ \ldots,\ x^{p^{\nu-1}},
+\]
+\GalSourceError{on aurait tort de conclure que ces racines soient toujours des quantités exprimables
+par radicaux. Voici un exemple du contraire:}{W07-SE001: the displayed example does not establish non-radical expressibility; its roots are nontrivial cube roots of unity in F_4.}
+
+La congruence irréductible
+\[
+x^2+x+1=0\pmod 2
+\]
+donne
+\[
+x=\frac{-1+\sqrt{-3}}{2},
+\]
+qui se réduit à
+\[
+\frac{0}{0}\pmod 2,
+\]
+formule qui n'apprend rien.}.
+\]
+
+Il s'agit maintenant de faire voir que, réciproquement à ce que
+nous venons de dire, les racines de l'équation ou de la congruence
+$x^{p^\nu}=x$ dépendront toutes d'une seule congruence du degré $\nu$.
+
+Soit en effet $i$ une racine d'une congruence irréductible et telle
+que toutes les racines de la congruence $x^{p^\nu}=x$ soient fonctions
+rationnelles de $i$ (Il est clair qu'ici, comme dans les équations
+ordinaires, cette propriété a lieu)\GalHistoricalFootnote{2}{La proposition générale dont il s'agit ici peut s'énoncer ainsi: Étant donnée
+une équation algébrique, on pourra trouver une fonction rationnelle $\theta$ de
+toutes ses racines, de telle sorte que, réciproquement, chacune des racines s'exprime
+rationnellement en $\theta$. Ce théorème était connu d'Abel, ainsi qu'on peut le
+voir par la première Partie du Mémoire que ce célèbre géomètre a laissé sur les
+fonctions elliptiques.
+
+\hfill E. G.}.
+
+\GalSourcePageBoundary{047}{L0046}{18}{18}
+
+Il est d'abord évident que le degré $\mu$ de la congruence en $i$ ne
+saurait être plus petit que $\nu$, sans quoi la congruence
+\[
+\tag{$\nu$}
+x^{p^\nu-1}-1=0
+\]
+aurait toutes ses racines communes avec la congruence
+\[
+x^{p^\mu-1}-1=0,
+\]
+ce qui est absurde, puisque la congruence $(\nu)$ n'a pas de racines
+égales, comme on le voit en prenant la dérivée du premier
+membre. Je dis maintenant que $\mu$ ne peut non plus être $>\nu$.
+
+En effet, s'il en était ainsi, toutes les racines de la congruence
+\[
+x^{p^\mu}=x
+\]
+devraient dépendre rationnellement de celles de la congruence
+\[
+x^{p^\nu}=x.
+\]
+Mais il est aisé de voir que, si l'on a
+\[
+i^{p^\nu}=i,
+\]
+toute fonction rationnelle $h=fi$ donnera encore
+\[
+(fi)^{p^\nu}=f\bigl(i^{p^\nu}\bigr)=fi,\qquad\text{d'où}\qquad h^{p^\nu}=h.
+\]
+
+Donc toutes les racines de la congruence $x^{p^\mu}=x$ lui seraient
+communes avec l'équation $x^{p^\nu}=x$, ce qui est absurde.
+
+Nous savons donc enfin que toutes les racines de l'équation ou
+congruence $x^{p^\nu}=x$ dépendent nécessairement d'une \emph{seule} congruence
+\emph{irréductible} de degré $\nu$.
+
+Maintenant, pour avoir cette congruence irréductible d'où
+dépendent les racines de la congruence $x^{p^\nu}=x$, la méthode la
+plus générale sera de délivrer d'abord cette congruence de tous
+les facteurs communs qu'elle pourrait avoir avec des congruences
+de degré inférieur et de la forme
+\[
+x^{p^\mu}=x.
+\]
+
+On obtiendra ainsi une congruence qui devra se partager en
+congruences irréductibles de degré $\nu$. Et, comme on sait exprimer
+toutes les racines de chacune de ces congruences irréductibles au
+
+\GalSourcePageBoundary{048}{L0047}{19}{19}
+
+moyen d'une seule, il sera aisé de les obtenir toutes par la méthode
+de M.~Gauss.
+
+Le plus souvent, cependant, il sera aisé de trouver par le tâtonnement
+une congruence irréductible d'un degré donné $\nu$, et l'on
+doit en déduire toutes les autres.
+
+Soient, pour exemple, $p=7$, $\nu=3$. Cherchons les racines de
+la congruence
+\[
+\tag{1}
+x^{7^3}=x\pmod 7.
+\]
+J'observe que la congruence
+\[
+\tag{2}
+i^3=2\pmod 7
+\]
+étant irréductible, et du degré $3$, toutes les racines de la congruence (1)
+dépendent rationnellement de celles de la congruence (2),
+en sorte que toutes les racines de (1) sont de la
+forme
+\[
+\tag{3}
+a+a_1i+a_2i^2\qquad\text{ou bien}\qquad
+a+a_1\sqrt[3]{2}+a_2\sqrt[3]{4}.
+\]
+
+Il faut maintenant trouver une racine primitive, c'est-à-dire une
+forme de l'expression (3) qui, élevée à toutes les puissances,
+donne toutes les racines de la congruence
+\[
+x^{7^3-1}=1,\qquad\text{savoir}\qquad
+x^{2^1\mathbin{\cdot}3^2\mathbin{\cdot}19}=1\pmod 7,
+\]
+et nous n'avons besoin pour cela, que d'avoir une racine primitive
+de chaque congruence
+\[
+x^2=1,\qquad x^{3^2}=1,\qquad x^{19}=1.
+\]
+
+La racine primitive de la première est $-1$; celles de $x^{3^2}-1=0$
+sont données par les équations
+\[
+x^3=2,\qquad x^3=4,
+\]
+en sorte que $i$ est une racine primitive de $x^{3^2}=1$.
+
+Il ne reste qu'à trouver une racine de $x^{19}-1=0$, ou plutôt de
+\[
+\frac{x^{19}-1}{x-1}=0,
+\]
+et essayons pour cela si l'on ne peut pas satisfaire à la question
+
+\GalSourcePageBoundary{049}{L0048}{20}{20}
+
+en posant simplement $x=a+a_1i$, au lieu de $a+a_1i+a_2i^2$;
+nous devrons avoir
+\[
+(a+a_1i)^{19}=1,
+\]
+ce qui, en développant par la formule de Newton, et réduisant les
+puissances de $a$, de $a_1$ et de $i$, par les formules
+\[
+\GalSourceError{a^{m(p-1)}=1,\qquad a_1^{m(p-1)}=1}{W07-SE002: these Fermat reductions require a and a_1 to be nonzero modulo p; that restriction is not printed},
+\qquad i^3=2,
+\]
+se réduit à
+\[
+3\bigl[a-a^4a_1^3+(a^5a_1^2+a^2a_1^5)i^2\bigr]=1,
+\]
+d'où, en séparant,
+\[
+3a-3a^4a_1^3=1,\qquad a^5a_1^2+a^2a_1^5=0.
+\]
+
+Ces deux dernières équations sont satisfaites en posant $a=-1$,
+$a_1=1$. Donc
+\[
+-1+i
+\]
+est une racine primitive de $x^{19}=1$. Nous avons trouvé plus haut,
+pour racines primitives de $x^2=1$ et de $x^{3^2}=1$, les valeurs $-1$
+et $i$; il ne reste plus qu'à multiplier entre elles les trois quantités
+\[
+-1,\qquad i,\qquad -1+i,
+\]
+et le produit $i-i^2$ sera une racine primitive de la congruence
+\[
+x^{7^3-1}=1.
+\]
+
+Donc ici l'expression $i-i^2$ jouit de la propriété que, en l'élevant
+à toutes les puissances, on obtiendra $7^3-1$ expressions différentes
+et de la forme
+\[
+a+a_1i+a_2i^2.
+\]
+
+Si nous voulons avoir la congruence de moindre degré d'où
+dépend notre racine primitive, il faut éliminer $i$ entre les deux
+équations
+\[
+i^3=2,\qquad \alpha=i-i^2.
+\]
+On obtient ainsi
+\[
+\alpha^3-\alpha+2=0.
+\]
+
+Il sera convenable de prendre pour base des imaginaires et de
+représenter par $i$ la racine de cette équation, en sorte que
+\[
+\tag{$i$}
+i^3-i+2=0,
+\]
+
+\GalSourcePageBoundary{050}{L0049}{21}{21}
+
+et l'on aura toutes les imaginaires de la forme
+\[
+a+a_1i+a_2i^2,
+\]
+en élevant $i$ à toutes les puissances et réduisant par l'équation $(i)$.
+
+Le principal avantage de la nouvelle théorie que nous venons
+d'exposer est de ramener les congruences à la propriété (si utile
+dans les équations ordinaires), d'admettre précisément autant de
+racines qu'il y a d'unités dans l'ordre de leur degré.
+
+La méthode pour avoir toutes ces racines sera très simple. Premièrement,
+\GalSourceError{on pourra toujours préparer la congruence donnée
+$Fx=0$ de manière qu'elle n'ait plus de racines égales, ou,
+en d'autres termes, qu'elle n'ait plus de facteur commun avec
+$F'x=0$, et le moyen de le faire est évidemment le même que
+pour les équations ordinaires}{W07-SE003: in characteristic p the derivative can vanish identically, so derivative-gcd reduction alone does not always produce the squarefree part}.
+
+Ensuite, pour avoir les solutions entières, il suffira, ainsi que
+M.~Libri paraît en avoir fait le premier la remarque, de chercher
+le plus grand facteur commun à $Fx=0$ et à
+\GalSourceError{$x^{p-1}=1$}{W07-SE004: this polynomial detects only nonzero residues and omits a possible root x=0}.
+
+Si maintenant on veut avoir les solutions imaginaires du second
+degré, on cherchera le plus grand facteur commun à $Fx=0$
+et à \GalSourceError{$x^{p^2-1}=1$}{W07-SE005: this gcd contains proper-subfield roots and therefore does not isolate roots of exact degree two}, et, en général, les solutions de l'ordre $\nu$ seront
+données par le plus grand commun diviseur à $Fx=0$ et à
+\GalSourceError{$x^{p^\nu-1}=1$}{W07-SE005: this gcd contains every nonzero proper-subfield element whose degree divides nu, rather than isolating exact degree nu}.
+
+C'est surtout dans la théorie des permutations, où l'on a sans
+cesse besoin de varier la forme des indices, que la considération
+des racines imaginaires des congruences paraît indispensable.
+Elle donne un moyen simple et facile de reconnaître dans quel
+cas une équation primitive est soluble par radicaux, comme je
+vais essayer d'en donner en deux mots une idée.
+
+Soit une équation algébrique $fx=0$, de degré $p^\nu$; supposons
+que les $p^\nu$ racines soient désignées par $x_k$, en donnant à l'indice $k$
+les $p^\nu$ valeurs déterminées par la congruence $k^{p^\nu}=k\pmod p$.
+
+Prenons une fonction quelconque rationnelle $V$ des $p^\nu$ racines $x_k$.
+Transformons cette fonction en substituant partout à l'indice $k$
+l'indice $(ak+b)^{p^r}$, $a$, $b$, $r$ étant des constantes arbitraires satisfaisant
+aux conditions de $a^{p^\nu-1}=1$, $b^{p^\nu}=b\pmod p$ et de $r$ entier.
+
+En donnant aux constantes $a$, $b$, $r$ toutes les valeurs dont elles
+sont susceptibles, on obtiendra en tout $p^\nu(p^\nu-1)\nu$ manières de
+
+\GalSourcePageBoundary{051}{L0050}{22}{22}
+
+permuter les racines entre elles par des substitutions de la forme
+$[x_k,x_{(ak+b)^{p^r}}]$, et la fonction $V$ admettra en général par ces substitutions
+$p^\nu(p^\nu-1)\nu$ formes différentes.
+
+Admettons maintenant que l'équation proposée $fx=0$ soit
+telle que toute fonction des racines, invariable par les $p^\nu(p^\nu-1)\nu$
+permutations que nous venons de construire, ait pour cela même
+une valeur numérique rationnelle.
+
+On remarque que, dans ces circonstances, l'équation $fx=0$
+sera soluble par radicaux, et, pour parvenir à cette conséquence,
+il suffit d'observer que la valeur substituée à $k$, dans chaque
+indice, peut se mettre sous les trois formes
+\[
+(ak+b)^{p^r}
+=\bigl[a(k+b^{1})\bigr]^{p^r}
+=a'k^{p^r}+b''
+=a'(k+b')^{p^r}.
+\]
+
+Les personnes habituées à la théorie des équations le verront
+sans peine.
+
+Cette remarque aurait peu d'importance si je n'étais parvenu à
+démontrer que, réciproquement, une équation primitive ne saurait
+être soluble par radicaux, à moins de satisfaire aux conditions
+que je viens d'énoncer. (J'excepte les équations du neuvième et
+du vingt-cinquième degré.)
+
+Ainsi, pour chaque nombre de la forme $p^\nu$, on pourra former
+un groupe de permutations tel, que toute fonction des racines
+invariable par ces permutations devra admettre une valeur rationnelle
+quand l'équation de degré $p^\nu$ sera primitive et soluble par
+radicaux.
+
+D'ailleurs, il n'y a que les équations d'un pareil degré $p^\nu$ qui
+soient à la fois primitives et solubles par radicaux.
+
+Le théorème général que je viens d'énoncer précise et développe
+les conditions que j'avais données dans le \emph{Bulletin} du mois
+d'avril. Il indique le moyen de former une fonction des racines
+dont la valeur sera rationnelle, toutes les fois que l'équation primitive
+de degré $p^\nu$ sera soluble par radicaux, et mène, par conséquent,
+aux caractères de résolubilité de ces équations, par
+des calculs sinon praticables, du moins qui sont possibles en
+théorie.
+
+Il est à remarquer que, dans le cas où $\nu=1$, les diverses valeurs
+de $k$ ne sont autre chose que la suite des nombres entiers. Les
+
+\GalSourcePageBoundary{052}{L0051}{23}{23}
+
+substitutions de la forme $(x_k,x_{ak+b})$ seront au nombre de $p(p-1)$.
+
+La fonction qui, dans le cas des équations solubles par radicaux,
+doit avoir une valeur rationnelle, dépendra, en général,
+d'une équation de degré $1\mathbin{\cdot}2\mathbin{\cdot}3\cdots(p-2)$, à laquelle il faudra,
+par conséquent, appliquer la méthode des racines rationnelles.
+
+\GalArticleEndOrnament{figures/PDF052_L0051_TERMINAL_ORNAMENT_ENHANCED.png}
+\GalSourceImage{052}{L0051}{terminal printer ornament; raw and conservatively enhanced crops retained}{figures/PDF052_L0051_TERMINAL_ORNAMENT_RAW.png}{figures/PDF052_L0051_TERMINAL_ORNAMENT_ENHANCED.png}
+
+\GalSourceBlankPage{053}{L0052}{24}{not visibly printed}

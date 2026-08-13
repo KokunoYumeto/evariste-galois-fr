@@ -1,0 +1,69 @@
+% GAL1897 P12 candidate integration -- source-faithful French layer.
+% Status: staged_isolated. This file is not a verified release or publication.
+% Every printed/source error renders the 1897 form; corrections exist only in external ledgers.
+\documentclass[10pt,twoside,openany]{book}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=15
+\pdftrailerid{}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,array}
+\usepackage{graphicx}
+\usepackage[paperwidth=180mm,paperheight=260mm,inner=20mm,outer=24mm,top=15mm,bottom=17mm,marginparwidth=18mm,marginparsep=3mm]{geometry}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[0]
+\pagestyle{empty}
+
+% Integration defaults. Work wrappers locally redefine these where the worker harness differed.
+\providecommand{\GalVisibleFolio}[1]{\begin{center}\small\textemdash\ #1\ \textemdash\end{center}\vspace{0.45em}}
+\providecommand{\GalExcludedSourcePage}[4]{}
+\providecommand{\GalBlankTopologyPage}[4]{}
+\providecommand{\GalSourcePageBegin}[2]{\clearpage\thispagestyle{empty}}
+\providecommand{\GalSourcePageEnd}{\par}
+\providecommand{\GalWitnessNote}[1]{\par\begingroup\footnotesize\itshape\noindent [Witness note: #1]\par\endgroup}
+\providecommand{\GalUnresolvedSourcePage}[4]{#4}
+\providecommand{\GalSourcePageStart}[4]{\clearpage\thispagestyle{empty}}
+\providecommand{\GalSourcePageBoundary}[4]{\par\clearpage\thispagestyle{empty}\noindent}
+\providecommand{\GalSourcePageBoundaryInWord}[4]{-\par\clearpage\thispagestyle{empty}\noindent}
+\providecommand{\GalSourceBlankPage}[4]{\par\clearpage\thispagestyle{empty}\null\clearpage}
+\providecommand{\GalPrintedError}[2]{#1}
+\providecommand{\GalPrintedOmission}[1]{}
+\providecommand{\GalSourceError}[2]{#1}
+\providecommand{\GalWitnessVariant}[2]{#1}
+\providecommand{\GalControlReading}[2]{#1}
+\providecommand{\GalControlDefect}[2]{#1}
+\providecommand{\GalSourceErrorMark}[1]{}
+\providecommand{\GalProofGapMark}[1]{}
+\providecommand{\GalNotationAnomaly}[2]{#1}
+\providecommand{\GalCopySpecificMarks}[4]{}
+\providecommand{\GalCopySpecificMarkImage}[4]{}
+\providecommand{\GalSourceDerivedOrnament}[1]{\includegraphics{#1}}
+\providecommand{\GalSourceImage}[5]{}
+\providecommand{\GalUnresolvedImageReading}[4]{\includegraphics[width=0.38in]{#4}}
+\providecommand{\GalPrinterSignature}[1]{}
+\providecommand{\GalArticleEndRule}{\par\smallskip\begin{center}\rule{0.18\linewidth}{0.4pt}\end{center}}
+\providecommand{\GalArticleEndOrnament}[1]{\par\smallskip\begin{center}\includegraphics[width=0.23\linewidth]{#1}\end{center}}
+\providecommand{\GalHistoricalFootnote}[2]{\footnote{#2}}
+\providecommand{\GalHistoricalFootnoteText}[2]{\footnotetext{#2}}
+\providecommand{\GalHistoricalFootnoteMark}[1]{\textsuperscript{(#1)}}
+\providecommand{\GalHistoricalNote}[1]{\par\smallskip{\footnotesize #1\par}}
+\providecommand{\GalOrdinal}[1]{#1\textsuperscript{o}}
+
+\begin{document}
+\input{tex/wrappers/W01.tex}
+\input{tex/wrappers/W02.tex}
+\input{tex/wrappers/W03.tex}
+\input{tex/wrappers/W04.tex}
+\input{tex/wrappers/W05.tex}
+\input{tex/wrappers/W06.tex}
+\input{tex/wrappers/W07.tex}
+\input{tex/wrappers/W08.tex}
+\input{tex/wrappers/W09.tex}
+\input{tex/wrappers/W10.tex}
+\input{tex/wrappers/W11.tex}
+\end{document}

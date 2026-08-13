@@ -1,0 +1,47 @@
+{
+  "creators": [
+    {"name": "Galois, Évariste"},
+    {"name": "Manuscript Typesetting Project", "affiliation": "Independent"}
+  ],
+  "contributors": [
+    {"name": "OpenAI Codex", "type": "Editor"}
+  ],
+  "title": "Évariste Galois — Œuvres mathématiques (1897) : transcription diplomatique et supplément critique GPT / Mathematical Works (1897): Diplomatic Transcription and GPT Critical Supplement",
+  "version": "2026-08-13 r1 (P13R)",
+  "publication_date": "2026-08-13",
+  "access_right": "open",
+  "description": "<p><strong>Édition française complète et directement lisible des Œuvres mathématiques d'Évariste Galois (Paris, 1897).</strong> Le lecteur de 100 pages contient quatre pages d'identité et de portée, la transcription diplomatique auditée de 78 pages, puis un supplément critique GPT distinct de 18 pages.</p><p>La ré-audit indépendante P13R a réussi 74 contrôles sur 74. Les 78 pages diplomatiques sont inchangées. Le supplément publie 36 erreurs d'impression ou mathématiques prouvées, quatre lectures/topologies non résolues, quinze variantes de témoins et vingt-et-une tâches de réparation ou de provenance différées. Les corrections ne sont jamais substituées silencieusement au témoin de 1897.</p><p>DOI conceptuel stable : <a href=\"https://doi.org/10.5281/zenodo.21923856\">10.5281/zenodo.21923856</a>. DOI exact : <a href=\"https://doi.org/10.5281/zenodo.21923857\">10.5281/zenodo.21923857</a>. Dépôt : <a href=\"https://github.com/KokunoYumeto/evariste-galois-fr\">github.com/KokunoYumeto/evariste-galois-fr</a>.</p><p>Les contributions propres au projet sont placées sous CC0 dans la mesure des droits détenus; cette dédicace ne modifie pas les droits de témoins ou métadonnées tiers.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20393488",
+      "relation": "isPartOf",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://github.com/KokunoYumeto/evariste-galois-fr",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://archive.org/details/uvresmathmatiqu00frangoog",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-book"
+    }
+  ],
+  "keywords": [
+    "Évariste Galois",
+    "Œuvres mathématiques",
+    "French mathematics",
+    "diplomatic transcription",
+    "critical apparatus",
+    "GPT critical edition",
+    "Galois theory",
+    "LaTeX",
+    "provenance"
+  ],
+  "license": "cc-zero",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "language": "fra"
+}
+
