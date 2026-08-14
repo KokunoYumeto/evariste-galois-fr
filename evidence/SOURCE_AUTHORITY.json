@@ -1,43 +1,57 @@
 {
-  "schema_version": 1,
-  "family_mode": "fixed_work_with_maintainable_critical_apparatus",
-  "declared_object_scope": "Complete transcription of the 1897 Gauthier-Villars Oeuvres mathematiques, physical source-PDF pages 001-096, plus a separate GPT critical supplement",
-  "original_or_source_title": "Oeuvres mathematiques d'Evariste Galois",
-  "original_or_source_edition": "Paris: Gauthier-Villars et fils, 1897; published under the auspices of the Societe mathematique de France, with an introduction by Emile Picard",
-  "original_or_source_identifier": "https://archive.org/details/uvresmathmatiqu00frangoog",
-  "catalogue_identifiers": {
-    "internet_archive": "uvresmathmatiqu00frangoog",
-    "open_library": "OL6975080M",
-    "lccn": "06034399",
-    "oclc": "823403"
-  },
-  "source_artifacts": [
-    {
-      "file": "galois_1897_oeuvres_ia_600ppi_jp2.zip",
-      "bytes": 64578674,
-      "sha256": "00F76B2C04AF1846938E74410FA2A8B5B5AFD124E9AF96851BB3C253B00BF67A",
-      "role": "primary image authority for the 1897 printed edition",
-      "resolution": "Internet Archive metadata reports 600 PPI; sampled JP2 is 5100 x 6600 pixels but does not embed DPI"
-    },
-    {
-      "file": "galois_manuscripts_umich_600ppi_tif.zip",
-      "bytes": 3548479,
-      "sha256": "989F929E24C192173AA60001599B7600817EBB79696167CAAAE8AC795246B96B",
-      "role": "supplementary manuscript witness packet",
-      "resolution": "600 x 600 pixels per inch embedded in sampled TIFF"
-    }
-  ],
-  "coverage_and_topology": "Physical PDF pages 001-096 exactly once; 78-page diplomatic reader; eleven bounded worker components W01-W11",
-  "component_coverage_ledger": "evidence/COMPONENT_COVERAGE.tsv",
   "authority_hierarchy": [
     "600-ppi primary image masters",
     "audited diplomatic TeX and P13R render",
     "derivative PDFs as locators only",
     "OCR as prose locator only"
   ],
+  "catalogue_identifiers": {
+    "internet_archive": "uvresmathmatiqu00frangoog",
+    "lccn": "06034399",
+    "oclc": "823403",
+    "open_library": "OL6975080M"
+  },
+  "component_coverage_ledger": "evidence/COMPONENT_COVERAGE.tsv",
+  "coverage_and_topology": "Physical PDF pages 001-096 exactly once; 78-page diplomatic reader; eleven bounded worker components W01-W11",
+  "declared_object_scope": "Complete transcription of the 1897 Gauthier-Villars Oeuvres mathematiques, physical source-PDF pages 001-096, plus a separate GPT critical supplement",
   "excluded_scope": [
     "No claim that the University of Michigan manuscript packet is a complete manuscript corpus",
     "No claim that the 21 deferred post-P13 historical/proof-propagation tasks are complete"
-  ]
+  ],
+  "family_mode": "fixed_work_with_maintainable_critical_apparatus",
+  "original_or_source_edition": "Paris: Gauthier-Villars et fils, 1897; published under the auspices of the Societe mathematique de France, with an introduction by Emile Picard",
+  "original_or_source_identifier": "https://archive.org/details/uvresmathmatiqu00frangoog",
+  "original_or_source_title": "Oeuvres mathematiques d'Evariste Galois",
+  "release_overlay": {
+    "diplomatic_content_changed": false,
+    "french_concept_doi": "10.5281/zenodo.21923856",
+    "french_exact_version_doi": "10.5281/zenodo.21925876",
+    "predecessor_exact_version_doi": "10.5281/zenodo.21923857",
+    "release_change": "reader-facing critical notes and corrections, reciprocal English relation, sibling-language package, and r2 identity metadata",
+    "version": "2026-08-14 r2"
+  },
+  "schema_version": 1,
+  "source_artifacts": [
+    {
+      "bytes": 64578674,
+      "file": "galois_1897_oeuvres_ia_600ppi_jp2.zip",
+      "resolution": "Internet Archive metadata reports 600 PPI; sampled JP2 is 5100 x 6600 pixels but does not embed DPI",
+      "role": "primary image authority for the 1897 printed edition",
+      "sha256": "00F76B2C04AF1846938E74410FA2A8B5B5AFD124E9AF96851BB3C253B00BF67A"
+    },
+    {
+      "bytes": 3548479,
+      "file": "galois_manuscripts_umich_600ppi_tif.zip",
+      "resolution": "600 x 600 pixels per inch embedded in sampled TIFF",
+      "role": "supplementary manuscript witness packet",
+      "sha256": "989F929E24C192173AA60001599B7600817EBB79696167CAAAE8AC795246B96B"
+    }
+  ],
+  "translation_relations": {
+    "english_concept_doi": "10.5281/zenodo.21924301",
+    "english_exact_version_doi": "10.5281/zenodo.21926209",
+    "english_relation_to_source": "IsTranslationOf",
+    "source_relation_to_english": "HasTranslation",
+    "zenodo_fallback_from_source": "isSourceOf"
+  }
 }
-

@@ -1,20 +1,56 @@
 {
-  "schema_version": 1,
-  "version": "2026-08-13 r1 (P13R)",
-  "component_coverage_ledger": "evidence/COMPONENT_COVERAGE.tsv",
-  "coverage_claim_verified": "PASS: source-PDF pages 001-096 owned exactly once by W01-W11",
-  "source_replay": "PASS: P13R independent cold re-audit 74/74; 40 source/PDF/candidate samples; 95 transitions; 10 worker boundaries",
-  "model_or_agent_checks": "PASS: three P13 defects closed and independently replayed",
-  "deterministic_build": "PASS: two clean diplomatic builds byte-identical; publication reader rebuild is deterministic from frozen inputs",
-  "reader_structural_qa": "PASS: 100 pages; all 78 diplomatic content streams, extracted text, and page boxes identical to audited predecessor",
-  "rendered_inspection": "PASS: all 100 pages rendered at 120 DPI; all 78 diplomatic PNGs pixel-identical; zero unexpected blank or black pages; contact-sheet and full-size seam review passed",
-  "reader_sha256": "F62D37396E04C2FC04680125E8600206FD82FA82ACE9689FF439BF30E786895A",
-  "reader_structural_qa_sha256": "B050AF78E87116E1975D7BB349DE8524B0E37DF647CE36D0899034A6400881FE",
-  "reader_render_qa_sha256": "91F01C36A88CAD945DD0542F50453A846F1A3C78DDEFFEF1E6E9D1989444F055",
-  "artifact_manifest": "evidence/ARTIFACT_SHA256.tsv",
-  "unresolved_items": "evidence/UNRESOLVED_ITEMS.tsv",
+  "closure_reason": "Local package artifacts do not assert Git, remote upload, DOI resolution, or publication closure; those operations remain outside this builder.",
+  "deterministic_build": "Public files are comparison-invariant; the external build receipt records the required retained second-build byte comparison.",
+  "diplomatic_predecessor": {
+    "bytes": 3510046,
+    "relative_path": "source/diplomatic/GAL1897_1897_SOURCE_FAITHFUL_CANDIDATE_P13R_AUDIT_BUILD.pdf",
+    "sha256": "8E6071A2E4A0D38CC89232553CE0CC0314C7EF4BD0A084240C41D60B0AEBBFC5"
+  },
+  "english_concept_doi": "10.5281/zenodo.21924301",
+  "english_exact_version_doi": "10.5281/zenodo.21926209",
+  "english_sibling_qa": "PASS_COMPLETE_FIVE_FILE_SURFACE_AND_METADATA",
+  "french_concept_doi": "10.5281/zenodo.21923856",
+  "french_exact_version_doi": "10.5281/zenodo.21925876",
   "human_review_required": false,
+  "other_translations_archive": {
+    "bytes": 324533386,
+    "name": "OTHER_TRANSLATIONS.zip",
+    "sha256": "0A7D55F58B7C241F2EE1DDD3B259EA9D293083E4923A79790E6B0E4D54C8AB5F"
+  },
+  "predecessor_exact_version_doi": "10.5281/zenodo.21923857",
+  "reader": {
+    "bytes": 3854787,
+    "name": "00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf",
+    "sha256": "D89BAC7D8D69FDE394519517D6F8D62B24674791E5A998CCF34388C6F253359C"
+  },
+  "reader_identity_qa": {
+    "diplomatic_content_streams_identical": 78,
+    "diplomatic_extracted_text_pages_identical": 78,
+    "diplomatic_page_boxes_identical": 78,
+    "diplomatic_pages": 78,
+    "exact_doi_and_version_present": true,
+    "front_pages": 4,
+    "not_encrypted": true,
+    "page_count": 94,
+    "r1_exact_doi_absent": true,
+    "reader": {
+      "bytes": 3854787,
+      "name": "00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf",
+      "sha256": "D89BAC7D8D69FDE394519517D6F8D62B24674791E5A998CCF34388C6F253359C"
+    },
+    "result": "PASS",
+    "supplement_pages": 12
+  },
+  "reciprocal_relation_qa": "PASS_HAS_TRANSLATION_WITH_ISSOURCEOF_FALLBACK",
   "release_closed": false,
-  "closure_reason": "Reader is evidence-closed; release packaging, GitHub publication, and Zenodo remote verification remain to be completed before external publication closure."
+  "release_tag": "v2026.08.14-r2",
+  "render_qa": "PASS_ALL_78_DIPLOMATIC_PAGES_PIXEL_IDENTICAL",
+  "schema_version": 2,
+  "source_archive": {
+    "bytes": 19290719,
+    "name": "01_GALOIS_1897_FR_EDITABLE_SOURCES.zip",
+    "sha256": "3575A988462B8A26D9E8F994D35D45200B4E3EA6A601C68301DDCF1A1F258A2D"
+  },
+  "structural_qa": "PASS",
+  "version": "2026-08-14 r2"
 }
-

@@ -1,0 +1,2 @@
+# The returned R2 evidence is hash-pinned and must remain byte-exact.
+evidence/post_p13/** -text

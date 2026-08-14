@@ -1,6 +1,4 @@
-item_id	location	type	current_reading	alternatives	evidence	impact	status
-W01-U001	PDF019/L0018	reading	Faint plate signature or credit is not reliably legible	None adopted	Primary 600-ppi image and retained portrait crop	Do not invent an artist or engraver name	unresolved_nonblocking
-W01-U002	PDF021/L0020	topology	Relation to the legible portrait on PDF019 is unresolved	Second impression; duplicate plate; digitization duplication	Primary page topology and both retained images	Do not delete, merge, or deduplicate PDF021	unresolved_nonblocking
-W01-U003	PDF007/L0006	reading_preserved_graphically	Ribbon legend is retained graphically but not expanded	None adopted	Primary 600-ppi publisher-device crop	Do not conjecturally normalize or supplement the legend	unresolved_nonblocking
-W11-U001	PDF093/L0092	reading_preserved_graphically	Four digit bodies are fused in the bitonal primary image	Independent copy or printer record required	Primary crop retained in diplomatic source	Do not guess digits or import OCR without witness comparison	unresolved_nonblocking
-
+record_id	status	missing_evidence
+W01-U001	carried_forward_unresolved_outside_21_task_scope	A character-resolved independent image or documented portrait-plate source sufficient to read the faint lower-left signature on PDF019.
+W01-U002	carried_forward_unresolved_outside_21_task_scope	Independent provenance evidence sufficient to adjudicate the relation between the degraded PDF021 portrait and PDF019 without silently deduplicating witnesses.
+W01-U003	carried_forward_unresolved_outside_21_task_scope	A higher-fidelity device image or printer-source record sufficient to expand the publisher-device ribbon legend character by character.

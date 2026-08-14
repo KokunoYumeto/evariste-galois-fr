@@ -1,0 +1,2212 @@
+{
+  "all_link_annotation_count": 4,
+  "assertions": {
+    "all_diplomatic_content_streams_identical": true,
+    "all_diplomatic_extracted_text_identical": true,
+    "all_diplomatic_page_boxes_identical": true,
+    "all_links_preserved": true,
+    "contents_page_has_four_internal_links": true,
+    "derived_supplement_present": true,
+    "diplomatic_page_count_78": true,
+    "front_contains_concept_doi": true,
+    "front_contains_exact_doi": true,
+    "front_contains_human_validation_banner": true,
+    "frozen_ledgers_exact": true,
+    "internal_task_codes_not_used_as_headings": true,
+    "language_metadata_is_fr": true,
+    "metadata_contains_concept_doi": true,
+    "metadata_contains_exact_doi": true,
+    "metadata_is_human_facing": true,
+    "no_unexpected_structurally_blank_pages": true,
+    "not_encrypted": true,
+    "outline_has_required_sections": true,
+    "page_count_is_dynamic_sum": true,
+    "r1_exact_doi_absent": true,
+    "stale_deferred_and_fixed_page_claims_absent": true,
+    "supplement_contains_exact_doi": true,
+    "supplement_contains_human_scope": true,
+    "supplement_contains_three_human_open_titles": true
+  },
+  "blank_candidates": [
+    39,
+    77,
+    80,
+    81,
+    82
+  ],
+  "contents_internal_link_count": 4,
+  "diplomatic_identity_checks": [
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "05715E2D4A2759746285EA883315E9F394F867D9A408247056099D8A669B0FF9",
+      "diplomatic_page": 1,
+      "extracted_text_identical": true,
+      "final_page": 5,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "06BF98B2EE26BA458B13EB51514A4BDF8F1E9E29AA24B5A4570C12678C9CBB32",
+      "diplomatic_page": 2,
+      "extracted_text_identical": true,
+      "final_page": 6,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "D2FBB1FE4A962B34D2902F9F19D3E1C3B5312404D10B0890A04321F48325EBAB",
+      "diplomatic_page": 3,
+      "extracted_text_identical": true,
+      "final_page": 7,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "C89B04DDD8E3E7ECE4C1D764BC2F8CDE101285FB4CDACD7A71A56940F98B9DD5",
+      "diplomatic_page": 4,
+      "extracted_text_identical": true,
+      "final_page": 8,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "A9BDAD682E30B89B5BD89303BB5011125EC536662E9583E5E03497C78D21E35A",
+      "diplomatic_page": 5,
+      "extracted_text_identical": true,
+      "final_page": 9,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "726E98949347A74478DECDB7A18598A38FBC137C236855881C72EBDF17645157",
+      "diplomatic_page": 6,
+      "extracted_text_identical": true,
+      "final_page": 10,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "E3664AB3D2969225155EA5DB2F7E11748A9649616F9550F8BCC2D3CE3D3549F8",
+      "diplomatic_page": 7,
+      "extracted_text_identical": true,
+      "final_page": 11,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "6FA4744D6B2614C0BF065A59A45B97051BB7DE7FB6850FCB40DD50950C3FCC4F",
+      "diplomatic_page": 8,
+      "extracted_text_identical": true,
+      "final_page": 12,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "2DC17D025767BA3FF75CD8E61C528AE7411CA9DFF73EA44BBCC07BB6E33DA590",
+      "diplomatic_page": 9,
+      "extracted_text_identical": true,
+      "final_page": 13,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "F18E2B5A999A28D1A5F8E3BD25DE0E578CF060E3C0E3DB234970CD28C94E06B5",
+      "diplomatic_page": 10,
+      "extracted_text_identical": true,
+      "final_page": 14,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "86957323955B09BEC80CF8D702A0A620634E3BFDD645350E597647E40BD84BF7",
+      "diplomatic_page": 11,
+      "extracted_text_identical": true,
+      "final_page": 15,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "25025E9A7C88132A09871B18127F6B3088B2703BD0723B052AC8BAB33711EA95",
+      "diplomatic_page": 12,
+      "extracted_text_identical": true,
+      "final_page": 16,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "C419CEBA14FB82987F8070E15E0B8FE46BA1968BEC1C1EE2E6A871606E2B7307",
+      "diplomatic_page": 13,
+      "extracted_text_identical": true,
+      "final_page": 17,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "EAA960ADECD95343D1E79148CC9CC18D949418A3C1BC369A3D4559A50090FDE4",
+      "diplomatic_page": 14,
+      "extracted_text_identical": true,
+      "final_page": 18,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "C0E4E0FC832059A1D76D927FE6BF38845D61609295BF0CF2E2C3A4E5D494C2E1",
+      "diplomatic_page": 15,
+      "extracted_text_identical": true,
+      "final_page": 19,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "B649CDAAEFB9D91D1977BC74891036BA57207B560B95F03FBDC8D672981A4880",
+      "diplomatic_page": 16,
+      "extracted_text_identical": true,
+      "final_page": 20,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "EA988A21D9A62E13FEB9DBF7499F337C79B0673BE898ABCE6B9B6F5E1CAA998A",
+      "diplomatic_page": 17,
+      "extracted_text_identical": true,
+      "final_page": 21,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "E62E7E6B1177702FA512B10127FCEEB03822EFFAD49BD64AE79B2FE066FD7F1D",
+      "diplomatic_page": 18,
+      "extracted_text_identical": true,
+      "final_page": 22,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "206574B8459C0171505A31B0443E455946681BC6B53EE7F85E3AFA25E66111A0",
+      "diplomatic_page": 19,
+      "extracted_text_identical": true,
+      "final_page": 23,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "D9383D837B81D455C33F8576C2014067CF10AA39EF8F46F73BBBC31321736BEF",
+      "diplomatic_page": 20,
+      "extracted_text_identical": true,
+      "final_page": 24,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "9065F00BFBC1B58C35128C1BC05ED1FFF05680A2EB2376432D9EF8954F2D3BB9",
+      "diplomatic_page": 21,
+      "extracted_text_identical": true,
+      "final_page": 25,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "D8D8917064A8E8B18D12E7DA753429F8C669ABD22CC3E590F196B50F4F21929C",
+      "diplomatic_page": 22,
+      "extracted_text_identical": true,
+      "final_page": 26,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "141F04EB5920DFE88BD4E93E94A56B99A6FEAD248169D27305C93C609D9AF389",
+      "diplomatic_page": 23,
+      "extracted_text_identical": true,
+      "final_page": 27,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "D227DD634372ECE0A1E5C69C5B1D3AFA856FBC446FFE5CF498242F25B45A40B5",
+      "diplomatic_page": 24,
+      "extracted_text_identical": true,
+      "final_page": 28,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "F52E0995EA77ED9ACDD7C2BFF91F604FEA3AA6DD1B35DC73A34CDAE30DEB828E",
+      "diplomatic_page": 25,
+      "extracted_text_identical": true,
+      "final_page": 29,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "CAE5A9F3964315C55CE3D4719F415BAB6F34CB72F4D3F1171DB34410039561C2",
+      "diplomatic_page": 26,
+      "extracted_text_identical": true,
+      "final_page": 30,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "F7CAA244927B77AF30DED0FCF418E2E119CC52C1C7D43661E75FEA12279FC71E",
+      "diplomatic_page": 27,
+      "extracted_text_identical": true,
+      "final_page": 31,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "E359AA3EBF14DB70C17E7A27FD0455D047D505A3B0DCCBDB0B5F0CA728EF445B",
+      "diplomatic_page": 28,
+      "extracted_text_identical": true,
+      "final_page": 32,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "6978059318B637C77146F78F116BE0CAACD35E4674D1F175EBE57D13203AF04E",
+      "diplomatic_page": 29,
+      "extracted_text_identical": true,
+      "final_page": 33,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "36D865B6AA7081E2130E3169933B1D7E9F6527761A208AAAF197807E2812AEE3",
+      "diplomatic_page": 30,
+      "extracted_text_identical": true,
+      "final_page": 34,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "963F1D43FF2F07013939DAE5F6DAD275AB26F5A0681A40D4D36314418CA9AA2C",
+      "diplomatic_page": 31,
+      "extracted_text_identical": true,
+      "final_page": 35,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "94F21BDEA4447B0FA31DAB60455699369DA389E2853DE8C02DB40475C6D0D672",
+      "diplomatic_page": 32,
+      "extracted_text_identical": true,
+      "final_page": 36,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "AE59AF14BBE279CE9003D834BA8908529A33085D0A7AC1A84ED137DD643E17DC",
+      "diplomatic_page": 33,
+      "extracted_text_identical": true,
+      "final_page": 37,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "0F7E4BEB635F378210CC91F100F502CE6CD64FA3EEF615FB0AA298ABA2AA8FF9",
+      "diplomatic_page": 34,
+      "extracted_text_identical": true,
+      "final_page": 38,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "diplomatic_page": 35,
+      "extracted_text_identical": true,
+      "final_page": 39,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "A203D06CDC6A2A312B4577F4B3A7DA0F24D54E65C6C17E3B0293C6407D98C6F6",
+      "diplomatic_page": 36,
+      "extracted_text_identical": true,
+      "final_page": 40,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "44B3680BA35966790D4BB2FB380A780B7946402A55275D9B7023375AA577D674",
+      "diplomatic_page": 37,
+      "extracted_text_identical": true,
+      "final_page": 41,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "8997575EB878DC05C54F858384B66627C8B705BE093F2386FD12E61FE68DA21D",
+      "diplomatic_page": 38,
+      "extracted_text_identical": true,
+      "final_page": 42,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "119AA4F9EF636780EDEA0562EB53537F4E8D8FDB4380698CD0C1DAD2463BCD72",
+      "diplomatic_page": 39,
+      "extracted_text_identical": true,
+      "final_page": 43,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "FA307DABC0B55471B5EDB770BF60B58E5BD97B1C7CA973D2436EFC82F461325E",
+      "diplomatic_page": 40,
+      "extracted_text_identical": true,
+      "final_page": 44,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "9C6C5DC92ACC3EAC55AD48C5C82C9254F616695BEFF1917C10B94762D348870F",
+      "diplomatic_page": 41,
+      "extracted_text_identical": true,
+      "final_page": 45,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "0FC4A46793C900EC6A75A8D5B9255A41B88538F325B5A31987B5C7D33C0F3E10",
+      "diplomatic_page": 42,
+      "extracted_text_identical": true,
+      "final_page": 46,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "5C598F12C0A0F7F7E0DB17E91C56FE73A0613A0A871F98EACDE25C37E7072165",
+      "diplomatic_page": 43,
+      "extracted_text_identical": true,
+      "final_page": 47,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "B6351D1AA39765D01255683340BEB7EFAF607CBC46D092CB61A3B991B9EC22D9",
+      "diplomatic_page": 44,
+      "extracted_text_identical": true,
+      "final_page": 48,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "633499D47CB90B6CCF58D4B8B08C143F006F3C66C4D97674D6E4B4565A0D393F",
+      "diplomatic_page": 45,
+      "extracted_text_identical": true,
+      "final_page": 49,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "38486D8CA11A0DA74C23E94725DC71044858624717F27835F20267D1FBFE1F5F",
+      "diplomatic_page": 46,
+      "extracted_text_identical": true,
+      "final_page": 50,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "95E300748D0BB4613B820F04D30429CC2486A4540A0C5EF0CD5FC55ABEC7E782",
+      "diplomatic_page": 47,
+      "extracted_text_identical": true,
+      "final_page": 51,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "EC0611E348980EAF0C4C6A0D82525CE2D7F42275B59335C8D3F5805A1020894C",
+      "diplomatic_page": 48,
+      "extracted_text_identical": true,
+      "final_page": 52,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "012AA50AE9A5CAC0928975310E329A63D14E8D05F6302BDE65332A7C11F4CE68",
+      "diplomatic_page": 49,
+      "extracted_text_identical": true,
+      "final_page": 53,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "2E6BFDC2760F649D026C32696BAAE2B9A189477099CBA9FF05DF57AE786AB90B",
+      "diplomatic_page": 50,
+      "extracted_text_identical": true,
+      "final_page": 54,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "DECF08064E5460C24481390F24F1613480F17FB9623EF3AEADA96FE7A2604CC7",
+      "diplomatic_page": 51,
+      "extracted_text_identical": true,
+      "final_page": 55,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "AD1F4FBC3BBDFCA8A8D4BEE218520EE7C3E57556173693D9A606C61038B5AF3A",
+      "diplomatic_page": 52,
+      "extracted_text_identical": true,
+      "final_page": 56,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "1DD688B1CA8616DFFC9099E8EA51C156288FE0DCAF2BB242C85F3408702E204E",
+      "diplomatic_page": 53,
+      "extracted_text_identical": true,
+      "final_page": 57,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "3EE28FCE6D3448F0FD6A460C3976651A01826E59A63A8D335A971894AC0A6EE9",
+      "diplomatic_page": 54,
+      "extracted_text_identical": true,
+      "final_page": 58,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "2E40AEBC90B35EB7076CB1233DF346E62DDDDC807565FCCCF5C268752806BC41",
+      "diplomatic_page": 55,
+      "extracted_text_identical": true,
+      "final_page": 59,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "81D8AABE5812B17F6C77617CF7D952FD32577ADB02C2E0BD9D949C5B977155EE",
+      "diplomatic_page": 56,
+      "extracted_text_identical": true,
+      "final_page": 60,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "DE0B97A92A7FF34C4F069E69FF4A43F8336CBD4F97F5E4B168EF6A22620FAD78",
+      "diplomatic_page": 57,
+      "extracted_text_identical": true,
+      "final_page": 61,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "9CE184AD33ADA1798A11429EC24E47AF75CB2FB663796039683670EE01DD2A11",
+      "diplomatic_page": 58,
+      "extracted_text_identical": true,
+      "final_page": 62,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "3DDA665B41E36CC796E6AB9790B815241DB4A7088F49337A3FD929738D9A777E",
+      "diplomatic_page": 59,
+      "extracted_text_identical": true,
+      "final_page": 63,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "A717B8F877E4C9E28DE7FB9571023DED0B63D0C141BC0FA33C64C37F3CB168EA",
+      "diplomatic_page": 60,
+      "extracted_text_identical": true,
+      "final_page": 64,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "0E697B672873E74EFCC273A2DDB133895B62C65B9749963A47B2C3844A1B115D",
+      "diplomatic_page": 61,
+      "extracted_text_identical": true,
+      "final_page": 65,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "A8396CCB9192E456D653399CDFD4C1535AF3D1FC18B2B698A484D4DD63FC5E70",
+      "diplomatic_page": 62,
+      "extracted_text_identical": true,
+      "final_page": 66,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "DF80C92A3E20F55EA7F1CEC34081BA636FCCA3CAD73B32805211ECDBE6D89C07",
+      "diplomatic_page": 63,
+      "extracted_text_identical": true,
+      "final_page": 67,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "B535B113246D826FE67CD553942B8D5086F7D6B4577B67D6B7D22FC9DCD2BDCF",
+      "diplomatic_page": 64,
+      "extracted_text_identical": true,
+      "final_page": 68,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "643F90F007D9A2748AFAB3A382CFD416246EB612F3CE87233DE2B644E97370FD",
+      "diplomatic_page": 65,
+      "extracted_text_identical": true,
+      "final_page": 69,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "399FCB9FF8E2B79957C6D016C9A39221243436BB4B360D7AA1E46488A79131EE",
+      "diplomatic_page": 66,
+      "extracted_text_identical": true,
+      "final_page": 70,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "E50B0D334DB91C633018B4749C8C3C798E5B2E3D594CFA6E906B0CB8280A28B3",
+      "diplomatic_page": 67,
+      "extracted_text_identical": true,
+      "final_page": 71,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "D64362D1F4D75A5B34F4F024E39A89F1CB9279562F37E94CA4D5AE7132EB1517",
+      "diplomatic_page": 68,
+      "extracted_text_identical": true,
+      "final_page": 72,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "C4C6C1F66DC09741AA5E08C9D5431ADED9B76E31D3D43A1E5ACBB2A10AFB0F9E",
+      "diplomatic_page": 69,
+      "extracted_text_identical": true,
+      "final_page": 73,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "A894F9033E34F14CFDE44B1214E171D09FF3E2F39B2207E2EBAE5BE071608166",
+      "diplomatic_page": 70,
+      "extracted_text_identical": true,
+      "final_page": 74,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "375373BB8C70FEB2D1AC9313771557BABE0C0655E07ABDCD0E82FC5CBA5598BD",
+      "diplomatic_page": 71,
+      "extracted_text_identical": true,
+      "final_page": 75,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "44FE8D15DE9A6289AECD22BE5D814A1D9E5FE1DE0D2FEB71130D83A4852C0E37",
+      "diplomatic_page": 72,
+      "extracted_text_identical": true,
+      "final_page": 76,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "diplomatic_page": 73,
+      "extracted_text_identical": true,
+      "final_page": 77,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "F6B538CA9E19827D873A8113C67A28A515469D8381D101205716074C44D963EC",
+      "diplomatic_page": 74,
+      "extracted_text_identical": true,
+      "final_page": 78,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "CD06B15C010F4BEBF49ACFC8B1169618478A0C4B69CF62E2D2E2172374C534CC",
+      "diplomatic_page": 75,
+      "extracted_text_identical": true,
+      "final_page": 79,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "diplomatic_page": 76,
+      "extracted_text_identical": true,
+      "final_page": 80,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "diplomatic_page": 77,
+      "extracted_text_identical": true,
+      "final_page": 81,
+      "page_boxes_identical": true
+    },
+    {
+      "content_stream_identical": true,
+      "content_stream_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+      "diplomatic_page": 78,
+      "extracted_text_identical": true,
+      "final_page": 82,
+      "page_boxes_identical": true
+    }
+  ],
+  "diplomatic_pages": 78,
+  "final_reader": "reader/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf",
+  "front_pages": 4,
+  "metadata": {
+    "/Author": "Galois, Évariste; Manuscript Typesetting Project with OpenAI Codex",
+    "/ConceptDOI": "10.5281/zenodo.21923856",
+    "/DOI": "10.5281/zenodo.21925876",
+    "/Keywords": "Évariste Galois, Œuvres mathématiques, transcription diplomatique, notes critiques, édition critique, théorie de Galois",
+    "/Producer": "pypdf",
+    "/Subject": "Transcription diplomatique française fidèle à la source, accompagnée de corrections et de notes critiques distinctes",
+    "/Title": "Évariste Galois — Œuvres mathématiques (1897) : transcription diplomatique, corrections et notes critiques"
+  },
+  "outline_titles": [
+    "Identité de la publication",
+    "Sommaire",
+    "Portée de la publication",
+    "Vérification de l’édition",
+    "Transcription diplomatique de 1897",
+    "Notes critiques et corrections",
+    "Comment lire ces notes",
+    "Corrections et précisions",
+    "Résultats de l’examen approfondi",
+    "Ce que nous ne savons pas",
+    "Préparation de l’édition"
+  ],
+  "page_boxes": [
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      510.236,
+      737.008
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ],
+    [
+      0.0,
+      0.0,
+      595.276,
+      841.89
+    ]
+  ],
+  "page_content_stream_lengths": [
+    1826,
+    2804,
+    2931,
+    4952,
+    1775,
+    192,
+    338,
+    608,
+    899,
+    4136,
+    5036,
+    4835,
+    5066,
+    5102,
+    1054,
+    2974,
+    5538,
+    11117,
+    7599,
+    8305,
+    8911,
+    8420,
+    7258,
+    9730,
+    9606,
+    7652,
+    7847,
+    8692,
+    6910,
+    7121,
+    10509,
+    8805,
+    7648,
+    7310,
+    10226,
+    10563,
+    8744,
+    1975,
+    0,
+    4476,
+    6360,
+    8463,
+    7685,
+    7401,
+    7267,
+    7983,
+    4500,
+    6519,
+    4865,
+    5491,
+    6977,
+    10010,
+    7395,
+    11567,
+    8468,
+    9132,
+    5918,
+    6497,
+    6925,
+    2527,
+    9349,
+    6624,
+    9330,
+    6024,
+    953,
+    5866,
+    10141,
+    8926,
+    12351,
+    10163,
+    8941,
+    9584,
+    10809,
+    8143,
+    7862,
+    3187,
+    0,
+    5028,
+    528,
+    0,
+    0,
+    0,
+    2712,
+    1846,
+    8536,
+    8990,
+    8815,
+    8847,
+    8588,
+    2937,
+    8289,
+    4875,
+    2516,
+    2103
+  ],
+  "page_count": 94,
+  "page_fonts": [
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPS-BoldMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPS-BoldMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPS-BoldMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPS-BoldMT",
+      "/Helvetica"
+    ],
+    [
+      "/BRFATH+LMRoman8-Bold",
+      "/FTXDMG+LMRoman12-Bold",
+      "/PLSXFL+LMRoman8-Italic",
+      "/SSBONG+LMRoman9-Bold"
+    ],
+    [
+      "/FTXDMG+LMRoman12-Bold"
+    ],
+    [
+      "/PBWIET+LMRoman10-Bold"
+    ],
+    [
+      "/PLSXFL+LMRoman8-Italic",
+      "/RIWSNJ+LMRoman12-Regular"
+    ],
+    [
+      "/PLSXFL+LMRoman8-Italic",
+      "/RIWSNJ+LMRoman12-Regular"
+    ],
+    [
+      "/FTXDMG+LMRoman12-Bold",
+      "/RCWMRL+LMRoman10-Italic",
+      "/UKBPII+LMRoman10-Regular"
+    ],
+    [
+      "/MDBCYR+LMRoman9-Regular",
+      "/RCWMRL+LMRoman10-Italic",
+      "/UKBPII+LMRoman10-Regular"
+    ],
+    [
+      "/MDBCYR+LMRoman9-Regular",
+      "/UKBPII+LMRoman10-Regular"
+    ],
+    [
+      "/MDBCYR+LMRoman9-Regular",
+      "/RCWMRL+LMRoman10-Italic",
+      "/UKBPII+LMRoman10-Regular"
+    ],
+    [
+      "/BXWBRP+LMMathItalic10-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/UKBPII+LMRoman10-Regular"
+    ],
+    [
+      "/MDBCYR+LMRoman9-Regular",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/SSBONG+LMRoman9-Bold",
+      "/UKBPII+LMRoman10-Regular"
+    ],
+    [
+      "/BLUDAT+LMRoman6-Bold",
+      "/FTXDMG+LMRoman12-Bold",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PCALLR+LMRoman7-Bold",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/SSBONG+LMRoman9-Bold"
+    ],
+    [
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular"
+    ],
+    [
+      "/MDBCYR+LMRoman9-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/MDBCYR+LMRoman9-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/MDBCYR+LMRoman9-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/MDBCYR+LMRoman9-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/MDBCYR+LMRoman9-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/BRFATH+LMRoman8-Bold",
+      "/FTXDMG+LMRoman12-Bold",
+      "/HMMVPT+LMRoman8-Regular",
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PCALLR+LMRoman7-Bold",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/SSBONG+LMRoman9-Bold",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/SSBONG+LMRoman9-Bold",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/FTXDMG+LMRoman12-Bold",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PBWIET+LMRoman10-Bold",
+      "/PCALLR+LMRoman7-Bold",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/FTXDMG+LMRoman12-Bold",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PBWIET+LMRoman10-Bold",
+      "/PCALLR+LMRoman7-Bold",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/WLGWNK+LMMathItalic5-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/BRFATH+LMRoman8-Bold",
+      "/EYJFKZ+LMRoman7-Italic",
+      "/FTXDMG+LMRoman12-Bold",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQZJTM+LMRoman7-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PCALLR+LMRoman7-Bold",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/WLGWNK+LMMathItalic5-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/GQZJTM+LMRoman7-Regular",
+      "/KDIPQH+LMMathItalic7-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/NOOPCP+LMMathSymbols5-Regular",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/PPBGDM+LMMathSymbols7-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/WLGWNK+LMMathItalic5-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/WLGWNK+LMMathItalic5-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/WLGWNK+LMMathItalic5-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/WLGWNK+LMMathItalic5-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/BRFATH+LMRoman8-Bold",
+      "/EYJFKZ+LMRoman7-Italic",
+      "/FTXDMG+LMRoman12-Bold",
+      "/GQZJTM+LMRoman7-Regular",
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/UKGAFY+LMMathItalic9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/GQZJTM+LMRoman7-Regular",
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/NOOPCP+LMMathSymbols5-Regular",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/WLGWNK+LMMathItalic5-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/WLGWNK+LMMathItalic5-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/NOOPCP+LMMathSymbols5-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/WLGWNK+LMMathItalic5-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular",
+      "/YZSMIV+LMMathSymbols9-Regular"
+    ],
+    [
+      "/KPPMUU+LMRoman9-Italic",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/UKGAFY+LMMathItalic9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/BRFATH+LMRoman8-Bold",
+      "/EYJFKZ+LMRoman7-Italic",
+      "/FTXDMG+LMRoman12-Bold",
+      "/GQUQRE+LMRoman5-Regular",
+      "/GQZJTM+LMRoman7-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/SSBONG+LMRoman9-Bold"
+    ],
+    [
+      "/BRFATH+LMRoman8-Bold",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular"
+    ],
+    [
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic"
+    ],
+    [
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/GQZJTM+LMRoman7-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/KDIPQH+LMMathItalic7-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular"
+    ],
+    [
+      "/BRFATH+LMRoman8-Bold",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/EYJFKZ+LMRoman7-Italic",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/GQZJTM+LMRoman7-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/KDIPQH+LMMathItalic7-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PLSXFL+LMRoman8-Italic"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/BRFATH+LMRoman8-Bold",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/EYJFKZ+LMRoman7-Italic",
+      "/GQUQRE+LMRoman5-Regular",
+      "/GQZJTM+LMRoman7-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/KDIPQH+LMMathItalic7-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/NOOPCP+LMMathSymbols5-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/BRFATH+LMRoman8-Bold",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/EYJFKZ+LMRoman7-Italic",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/GQZJTM+LMRoman7-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular"
+    ],
+    [
+      "/BRFATH+LMRoman8-Bold",
+      "/GQUQRE+LMRoman5-Regular",
+      "/GQZJTM+LMRoman7-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/KDIPQH+LMMathItalic7-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular",
+      "/WLGWNK+LMMathItalic5-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PMQMSB+LMMathExtension10-Regular"
+    ],
+    [
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/BRFATH+LMRoman8-Bold",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/FTXDMG+LMRoman12-Bold",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/PQKHYR+LMRomanCaps10-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PLSXFL+LMRoman8-Italic"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/BRFATH+LMRoman8-Bold",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular"
+    ],
+    [
+      "/BRFATH+LMRoman8-Bold",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular"
+    ],
+    [
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/LQXVVN+LMRoman5-Bold",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PCALLR+LMRoman7-Bold",
+      "/PLSXFL+LMRoman8-Italic"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/BRFATH+LMRoman8-Bold",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/WLGWNK+LMMathItalic5-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PLSXFL+LMRoman8-Italic"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PLSXFL+LMRoman8-Italic"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/GQUQRE+LMRoman5-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/MPNMLY+LMMathSymbols6-Regular",
+      "/PMQMSB+LMMathExtension10-Regular",
+      "/WLGWNK+LMMathItalic5-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/GEAXKG+LMMathItalic6-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PMQMSB+LMMathExtension10-Regular"
+    ],
+    [
+      "/AJLIPC+LMRoman6-Regular",
+      "/BRFATH+LMRoman8-Bold",
+      "/EICZFZ+LMMathItalic8-Regular",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MAOLBF+LMMathSymbols8-Regular",
+      "/MDBCYR+LMRoman9-Regular"
+    ],
+    [],
+    [
+      "/BRFATH+LMRoman8-Bold",
+      "/FTXDMG+LMRoman12-Bold",
+      "/HMMVPT+LMRoman8-Regular",
+      "/MDBCYR+LMRoman9-Regular",
+      "/PLSXFL+LMRoman8-Italic",
+      "/PQKHYR+LMRomanCaps10-Regular"
+    ],
+    [
+      "/SSBONG+LMRoman9-Bold",
+      "/UKBPII+LMRoman10-Regular"
+    ],
+    [],
+    [],
+    [],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ],
+    [
+      "/AAAAAA+Arial-BoldMT",
+      "/AAAAAA+ArialMT",
+      "/AAAAAA+TimesNewRomanPSMT",
+      "/Helvetica"
+    ]
+  ],
+  "page_text_lengths": [
+    374,
+    254,
+    1205,
+    1041,
+    528,
+    39,
+    76,
+    183,
+    290,
+    1410,
+    1905,
+    1894,
+    1972,
+    1891,
+    341,
+    869,
+    1273,
+    763,
+    495,
+    1512,
+    1686,
+    1219,
+    417,
+    1302,
+    1316,
+    1505,
+    1800,
+    1514,
+    900,
+    1764,
+    1961,
+    1727,
+    1397,
+    1256,
+    1199,
+    2060,
+    1983,
+    315,
+    0,
+    1461,
+    1850,
+    1658,
+    1227,
+    1290,
+    1776,
+    1702,
+    1601,
+    2120,
+    1680,
+    2008,
+    1534,
+    2103,
+    1746,
+    1785,
+    2014,
+    1463,
+    1978,
+    2155,
+    1914,
+    919,
+    1481,
+    1218,
+    1282,
+    1426,
+    192,
+    1789,
+    1583,
+    1571,
+    1316,
+    1934,
+    1723,
+    1827,
+    1532,
+    1450,
+    1178,
+    737,
+    0,
+    1506,
+    78,
+    0,
+    0,
+    0,
+    1224,
+    979,
+    2787,
+    3323,
+    2898,
+    3215,
+    2480,
+    1041,
+    2792,
+    1595,
+    862,
+    1063
+  ],
+  "post_p13_counts": {
+    "errata_closed": 36,
+    "open_records": [
+      "W01-U001",
+      "W01-U002",
+      "W01-U003"
+    ],
+    "prior_notice_records": 52,
+    "task_dispositions": {
+      "proved": 9,
+      "rejected": 2,
+      "repaired": 10
+    },
+    "tasks": 21
+  },
+  "qa_role": "structural and semantic-release assertions; visual inspection is separate",
+  "result": "PASS",
+  "schema_version": 2,
+  "source_diplomatic_pdf": "source/diplomatic/GAL1897_1897_SOURCE_FAITHFUL_CANDIDATE_P13R_AUDIT_BUILD.pdf",
+  "supplement_pages": 12,
+  "unexpected_blank_candidates": []
+}

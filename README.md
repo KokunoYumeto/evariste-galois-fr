@@ -1,43 +1,41 @@
 # Évariste Galois — Œuvres mathématiques (1897)
 
-[Open the current linked reader](reader/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf)
+[Ouvrir le lecteur français actuel](reader/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf) · [aperçu Zenodo](https://zenodo.org/records/21925876/preview/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf) · [téléchargement direct](https://zenodo.org/records/21925876/files/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf?download=1)
 
-- Stable concept DOI: [`10.5281/zenodo.21923856`](https://doi.org/10.5281/zenodo.21923856)
-- Exact release DOI: [`10.5281/zenodo.21923857`](https://doi.org/10.5281/zenodo.21923857)
-- Declared scope: the complete 1897 Gauthier-Villars edition, physical source-PDF pages 001-096
-- Family mode: fixed French work with a separately maintained critical apparatus
-- Current reader: 100 pages (4 publication pages + 78 diplomatic pages + 18 GPT-critical pages)
-- Language: French (`fr`; Zenodo `fra`)
-- Source authority: [Internet Archive item `uvresmathmatiqu00frangoog`](https://archive.org/details/uvresmathmatiqu00frangoog), controlled locally by the 600-ppi JP2 master and its SHA-256 manifest
-- Global project record: [`10.5281/zenodo.20393488`](https://doi.org/10.5281/zenodo.20393488)
-- Release: `2026-08-13 r1 (P13R)`; Git tag `v2026.08.13-r1`
+- DOI conceptuel français stable : [`10.5281/zenodo.21923856`](https://doi.org/10.5281/zenodo.21923856)
+- DOI exact de cette version : [`10.5281/zenodo.21925876`](https://doi.org/10.5281/zenodo.21925876)
+- DOI conceptuel de la traduction anglaise : [`10.5281/zenodo.21924301`](https://doi.org/10.5281/zenodo.21924301)
+- Version anglaise exacte incluse : [`10.5281/zenodo.21926209`](https://doi.org/10.5281/zenodo.21926209)
+- Projet global : [`10.5281/zenodo.20393488`](https://doi.org/10.5281/zenodo.20393488)
+- Version : `2026-08-14 r2`; date de publication : `2026-08-14`; tag : `v2026.08.14-r2`
+- Langue : français (`fr`; Zenodo `fra`)
+- Portée : édition Gauthier-Villars de 1897 complète, pages physiques PDF001–PDF096
 
-## What the web session completed
+## Contenu et fidélité diplomatique
 
-The bounded web-session pipeline split the 1897 volume into eleven source ranges, transcribed and checked them, integrated the ranges, cold-audited the candidate, repaired three blocking package/source-fidelity defects, and reran the audit. The final P13R result is **PASS 74/74**. All 78 diplomatic pages in this reader are content-stream and render identical to that audited P13R artifact.
+Le lecteur contient quatre pages d'identité et de portée, les 78 pages exactes de la transcription diplomatique, puis des notes critiques rédigées pour la lecture. Elles expliquent les corrections, les preuves complétées, les comparaisons avec d'autres témoins et les questions encore ouvertes. Les 78 pages diplomatiques sont comparées au prédécesseur audité par flux de contenu, texte extrait, boîtes PDF et rendu pixel à pixel. Aucune correction critique n'est substituée silencieusement au témoin de 1897.
 
-The session also produced a critical ledger. This release publishes it as a separate supplement containing:
+## Relation avec la traduction anglaise
 
-- 36 proved printed or mathematical source-error records;
-- 4 unresolved readings or topology records;
-- 15 witness/editorial variants;
-- 21 explicitly deferred proof-repair or historical-provenance tasks.
+L'intention DataCite 4.7 est conceptuelle et réciproque :
 
-The diplomatic text preserves the 1897 witness exactly. Corrections, counterexamples, missing hypotheses, and repairs appear only in the separate GPT critical supplement with stable identifiers and evidence pointers. The deferred program is disclosed scope, not a human-review gate.
+- le concept français `10.5281/zenodo.21923856` **HasTranslation** le concept anglais `10.5281/zenodo.21924301`;
+- le concept anglais `10.5281/zenodo.21924301` **IsTranslationOf** le concept français `10.5281/zenodo.21923856`.
 
-## Repository structure
+Zenodo ne proposant pas actuellement ces deux valeurs, le record français utilise le repli machine lisible **isSourceOf** vers le concept anglais. L'anglais n'est ni une version du français ni une partie du record français. `OTHER_TRANSLATIONS.zip` est uniquement un miroir de commodité contenant les cinq fichiers publics de la version anglaise actuelle, avec leurs métadonnées publiques de dépôt.
 
-- `reader/`: the one-click public reader.
-- `source/diplomatic/`: the audited French LaTeX source, figures, and exact 78-page predecessor PDF.
-- `source/critical/`: the frozen critical, unresolved, witness-variant, and deferred-task ledgers.
-- `evidence/`: source authority, component coverage, QA state, unresolved items, relations, and artifact hashes.
-- `build/`: deterministic reader assembly and structural/render QA scripts.
+## Fichiers publics
 
-Run `build/BUILD.ps1` from PowerShell with Python 3, `reportlab`, `pypdf`, `Pillow`, and Poppler's `pdftoppm` available. The build does not alter the diplomatic PDF; it wraps that exact artifact with publication front matter and the ledger-derived critical supplement.
+1. `00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf` — lecteur français lié et signeté.
+2. `01_GALOIS_1897_FR_EDITABLE_SOURCES.zip` — sources françaises éditables, métadonnées r2 et scripts reproductibles.
+3. `02_GALOIS_1897_FR_EVIDENCE_AND_PROVENANCE.zip` — QA r2, relations, provenance et preuve r1 héritée.
+4. `03_GALOIS_1897_FR_SHA256_MANIFEST.txt` — octets et SHA-256 des quatre charges utiles; il ne se hache pas lui-même.
+5. `OTHER_TRANSLATIONS.zip` — paquet anglais actuel complet et byte-exact, sous un répertoire étiqueté par DOI.
 
-## Rights
+## Construction
 
-The 1897 work is public-domain source material. The Manuscript Typesetting Project dedicates its own typesetting, critical apparatus, metadata, scripts, and evidence to CC0 1.0 to the extent it owns those rights. This does not relicense third-party scans, catalogue metadata, or witness material. See [LICENSE](LICENSE).
+Voir `BUILD_INSTRUCTIONS.md`. La construction de publication n'écrit que dans de nouveaux répertoires, ne supprime rien, refuse tout chemin de sortie déjà existant et conserve la totalité des constructions de comparaison.
 
-Release closure is based on source replay, model/agent checks, deterministic builds, rendered inspection, hashes, evidence ledgers, and honest unresolved disclosure. Human review or waiting is not required.
+## Droits
 
+L'œuvre historique de 1897 relève du domaine public. Les contributions propres au projet sont dédiées au domaine public sous CC0 1.0 dans la mesure des droits détenus. Cette dédicace ne requalifie ni les scans, ni les métadonnées de catalogue, ni les témoins tiers. Voir `LICENSE`.

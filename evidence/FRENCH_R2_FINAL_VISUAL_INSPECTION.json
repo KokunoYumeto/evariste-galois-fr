@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "inspected_at": "2026-08-14T03:16:53.3505060+02:00",
+  "result": "PASS",
+  "reader": {
+    "path": "outputs/fr-r2-humanmeta-verified-20260814T032200000/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf",
+    "bytes": 3854787,
+    "sha256": "D89BAC7D8D69FDE394519517D6F8D62B24674791E5A998CCF34388C6F253359C",
+    "pages": 94
+  },
+  "render": {
+    "directory": "builds/fr-r2-humanmeta-build-verified-20260814T032200000/repository/work_build/render_final",
+    "rendered_pages": 94,
+    "all_pages_inspected_in_contact_sheets": true,
+    "full_resolution_pages_inspected": [
+      1,
+      2,
+      3,
+      4,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ],
+    "visual_equivalence_check": {
+      "compared_to_render": "builds/fr-r2-publication-build-verified-20260814T031200000/repository/work_build/render_final",
+      "old_page_count": 94,
+      "new_page_count": 94,
+      "sha256_differences": 0,
+      "meaning": "The final metadata/bookmark-only rebuild has exactly the same rendered page images as the inspected reader."
+    }
+  },
+  "contact_sheets": {
+    "directory": "qa/fr-r2-publication-final-contact-sheets-20260814T031500000",
+    "files": {
+      "contact-01.png": "5C8B93A34BA53FBCE675D6AE888E208E8510ED0FFD58F7C00A6FD12328D90C7A",
+      "contact-02.png": "92203ACE9FEA5D8DF3A63532C7F45F0468854BC40605783C3EEA1C9CE9784C66",
+      "contact-03.png": "72AC68FE7D6527D6F0EC9EC0A478F6781E76BCA4B2A2F59CCB44D5705539E22A",
+      "contact-04.png": "DFF57B64C1CBE0618D195D061BE1D1F0868A18E4A96CA2505B24F763327A3412",
+      "contact-05.png": "A06F69A9ABA98D99A6B3A7223E48F7A9E968CAC76F694444F199EB1106288505",
+      "contact-06.png": "AD8CF9C4AEBD64FFADC618F0FBBC475419E7F4108B6CFCCBFD123EEA96D7662A"
+    }
+  },
+  "checks": {
+    "clipped_text": 0,
+    "overlapping_text_or_graphics": 0,
+    "broken_or_missing_glyphs": 0,
+    "unexpected_blank_pages": 0,
+    "unexpected_black_pages": 0,
+    "unreadable_tables_or_formulas": 0,
+    "prominent_internal_task_or_ledger_headings": 0,
+    "front_matter_and_section_transitions_polished": true,
+    "three_open_questions_are_plainly_and_honestly_stated": true
+  },
+  "scope_note": "This is direct model visual inspection, separate from the structural and mechanical receipts. It is not a human-review gate."
+}

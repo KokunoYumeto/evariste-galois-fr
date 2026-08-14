@@ -1,24 +1,82 @@
 {
-  "schema_version": "DataCite-4.7-intent",
-  "family_mode": "fixed_source_language_work_with_maintainable_critical_apparatus",
-  "language_concept_doi": "10.5281/zenodo.21923856",
-  "exact_version_doi": "10.5281/zenodo.21923857",
-  "global_collection_concept_doi": "10.5281/zenodo.20393488",
-  "resource_type_general": "Book",
-  "relations": [
-    {"from": "language_concept", "relationType": "IsPartOf", "to": "global_collection"},
-    {"from": "exact_version", "relationType": "IsVersionOf", "to": "language_concept"},
-    {"from": "exact_version", "relationType": "IsDerivedFrom", "to": "https://archive.org/details/uvresmathmatiqu00frangoog"}
+  "canonical_datacite_relations": [
+    {
+      "from": "french_concept",
+      "relationType": "HasTranslation",
+      "to": "english_concept"
+    },
+    {
+      "from": "english_concept",
+      "relationType": "IsTranslationOf",
+      "to": "french_concept"
+    },
+    {
+      "from": "french_concept",
+      "relationType": "IsPartOf",
+      "to": "global_collection"
+    },
+    {
+      "from": "global_collection",
+      "relationType": "HasPart",
+      "to": "french_concept"
+    },
+    {
+      "from": "french_exact_version",
+      "relationType": "IsVersionOf",
+      "to": "french_concept"
+    },
+    {
+      "from": "french_concept",
+      "relationType": "HasVersion",
+      "to": "french_exact_version"
+    },
+    {
+      "from": "french_exact_version",
+      "relationType": "IsDerivedFrom",
+      "to": "https://archive.org/details/uvresmathmatiqu00frangoog"
+    }
   ],
-  "reciprocals": [
-    {"from": "global_collection", "relationType": "HasPart", "to": "language_concept"},
-    {"from": "language_concept", "relationType": "HasVersion", "to": "exact_version"}
-  ],
-  "translation_relation": {
-    "enabled": false,
-    "reason": "This is a French source-language diplomatic edition, not a translation."
+  "current_zenodo_implementation": {
+    "french_record_relations": [
+      {
+        "from": "french_concept",
+        "reason": "honest fallback for the unsupported HasTranslation relation",
+        "relation": "isSourceOf",
+        "to": "english_concept"
+      },
+      {
+        "from": "french_concept",
+        "reason": "supported collection relation; not a translation substitute",
+        "relation": "isPartOf",
+        "to": "global_collection"
+      },
+      {
+        "from": "french_record",
+        "reason": "living source, build, QA, and release implementation",
+        "relation": "isSupplementedBy",
+        "to": "repository"
+      }
+    ],
+    "translation_values_available": false,
+    "version_lineage": "Zenodo supplies the same-language exact-version/concept relationship; do not add a cross-language version relation"
   },
-  "component_source_mapping": "evidence/COMPONENT_COVERAGE.tsv",
-  "component_dois_required": false
+  "family_mode": "fixed_source_language_work_with_maintainable_critical_apparatus",
+  "identifiers": {
+    "english_concept": "10.5281/zenodo.21924301",
+    "english_exact_version": "10.5281/zenodo.21926209",
+    "french_concept": "10.5281/zenodo.21923856",
+    "french_exact_version": "10.5281/zenodo.21925876",
+    "french_predecessor_exact_version": "10.5281/zenodo.21923857",
+    "global_collection": "10.5281/zenodo.20393488",
+    "release_tag": "v2026.08.14-r2",
+    "repository": "https://github.com/KokunoYumeto/evariste-galois-fr"
+  },
+  "prohibited_misrepresentations": [
+    "Do not use IsPartOf to mean HasTranslation",
+    "Do not describe English as a version of French",
+    "Do not describe OTHER_TRANSLATIONS.zip as making the French record multilingual",
+    "Do not reverse IsTranslationOf and HasTranslation"
+  ],
+  "resource_type_general": "Book",
+  "schema_version": "DataCite-4.7-intent"
 }
-

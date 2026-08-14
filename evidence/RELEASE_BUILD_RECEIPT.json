@@ -1,0 +1,641 @@
+{
+  "archive_checks": {
+    "01_GALOIS_1897_FR_EDITABLE_SOURCES.zip": {
+      "casefold_collisions": 0,
+      "compressions": [
+        8
+      ],
+      "content_scan_findings": 0,
+      "crc_failure": null,
+      "duplicate_names": 0,
+      "encrypted_members": 0,
+      "entries": 114,
+      "member_set_sha256": "73C08666DBBBDC55F27AE088E95184CBC7497905F1B39018C230E8BCAEB64763",
+      "pass": true,
+      "payload_bytes": 20113721,
+      "timestamps": [
+        [
+          2026,
+          8,
+          14,
+          0,
+          0,
+          0
+        ]
+      ],
+      "unsafe_member_names": 0
+    },
+    "02_GALOIS_1897_FR_EVIDENCE_AND_PROVENANCE.zip": {
+      "casefold_collisions": 0,
+      "compressions": [
+        0,
+        8
+      ],
+      "content_scan_findings": 0,
+      "crc_failure": null,
+      "duplicate_names": 0,
+      "encrypted_members": 0,
+      "entries": 54,
+      "member_set_sha256": "A620F61377FE3E5E36E9B4608611789BED9E7DDFC1E64C4294A6F643AD71164E",
+      "pass": true,
+      "payload_bytes": 297146344,
+      "timestamps": [
+        [
+          2026,
+          8,
+          14,
+          0,
+          0,
+          0
+        ]
+      ],
+      "unsafe_member_names": 0
+    },
+    "OTHER_TRANSLATIONS.zip": {
+      "casefold_collisions": 0,
+      "compressions": [
+        0,
+        8
+      ],
+      "content_scan_findings": 0,
+      "crc_failure": null,
+      "duplicate_names": 0,
+      "encrypted_members": 0,
+      "entries": 14,
+      "member_set_sha256": "8944F7ADFE08BD1435D056A18211AFDA19A12EF8BC2A8F5DB9718722E09C2751",
+      "pass": true,
+      "payload_bytes": 324687452,
+      "timestamps": [
+        [
+          2026,
+          8,
+          14,
+          0,
+          0,
+          0
+        ]
+      ],
+      "unsafe_member_names": 0
+    }
+  },
+  "build_directory": "fr-r2-humanmeta-build-verified-20260814T032200000",
+  "english_r2_sibling": {
+    "archive_checks": {
+      "01_GALOIS_1897_EN_EDITABLE_SOURCES.zip": {
+        "casefold_collisions": 0,
+        "compressions": [
+          8
+        ],
+        "content_scan_findings": 0,
+        "crc_failure": null,
+        "duplicate_names": 0,
+        "encrypted_members": 0,
+        "entries": 78,
+        "member_set_sha256": "CB9239B012CE5CA9273766BDA4203C9050927AA06E2749915A0C54411CA24295",
+        "pass": true,
+        "payload_bytes": 3255411,
+        "timestamps": [
+          [
+            2026,
+            8,
+            14,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unsafe_member_names": 0
+      },
+      "02_GALOIS_1897_EN_EVIDENCE_AND_PROVENANCE.zip": {
+        "casefold_collisions": 0,
+        "compressions": [
+          8
+        ],
+        "content_scan_findings": 0,
+        "crc_failure": null,
+        "duplicate_names": 0,
+        "encrypted_members": 0,
+        "entries": 120,
+        "member_set_sha256": "E53FB6AAD03D3EA86002A029861C4F2FB58396F7924C8032E2487BBC1BD826FA",
+        "pass": true,
+        "payload_bytes": 25693971,
+        "timestamps": [
+          [
+            2026,
+            8,
+            14,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unsafe_member_names": 0
+      },
+      "OTHER_TRANSLATIONS.zip": {
+        "casefold_collisions": 0,
+        "compressions": [
+          8
+        ],
+        "content_scan_findings": 0,
+        "crc_failure": null,
+        "duplicate_names": 0,
+        "encrypted_members": 0,
+        "entries": 8,
+        "member_set_sha256": "1E8297DB6340E40F70D120A52EA20FB23ACBC37183A4F565D1B53E873A9CA468",
+        "pass": true,
+        "payload_bytes": 293812515,
+        "timestamps": [
+          [
+            2026,
+            8,
+            14,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unsafe_member_names": 0
+      }
+    },
+    "complete_five_file_surface": true,
+    "concept_doi": "10.5281/zenodo.21924301",
+    "exact_doi": "10.5281/zenodo.21926209",
+    "manifest": {
+      "canonical": true,
+      "records": {
+        "00_GALOIS_1897_EN_CURRENT_LINKED_READER.pdf": [
+          3734236,
+          "2AF04298A1184307C2F94B82FAE55E6AA0BDA4560C2E95461537924AB814E6D5"
+        ],
+        "01_GALOIS_1897_EN_EDITABLE_SOURCES.zip": [
+          2958034,
+          "0575FE98EE8C8C3BB450C3FF1D433A5C98E7A6A4A7FD9CEA70552072CE878F0C"
+        ],
+        "02_GALOIS_1897_EN_EVIDENCE_AND_PROVENANCE.zip": [
+          24174693,
+          "A16FA574C3F713894A1E53EE77C79A3BE662DB569CF572A748379FC05AA0F031"
+        ],
+        "OTHER_TRANSLATIONS.zip": [
+          293784456,
+          "E397EDA6C022D2754A228FE1B4FB6453245AE75B7D4B54B6BB86BEB8578D72AD"
+        ]
+      }
+    },
+    "public_files": [
+      {
+        "bytes": 3734236,
+        "name": "00_GALOIS_1897_EN_CURRENT_LINKED_READER.pdf",
+        "sha256": "2AF04298A1184307C2F94B82FAE55E6AA0BDA4560C2E95461537924AB814E6D5"
+      },
+      {
+        "bytes": 2958034,
+        "name": "01_GALOIS_1897_EN_EDITABLE_SOURCES.zip",
+        "sha256": "0575FE98EE8C8C3BB450C3FF1D433A5C98E7A6A4A7FD9CEA70552072CE878F0C"
+      },
+      {
+        "bytes": 24174693,
+        "name": "02_GALOIS_1897_EN_EVIDENCE_AND_PROVENANCE.zip",
+        "sha256": "A16FA574C3F713894A1E53EE77C79A3BE662DB569CF572A748379FC05AA0F031"
+      },
+      {
+        "bytes": 551,
+        "name": "03_GALOIS_1897_EN_SHA256_MANIFEST.txt",
+        "sha256": "60EF5DF9C2C8EC89BF8AF33B5B1393F6F76A34B160355381C8190E547453F610"
+      },
+      {
+        "bytes": 293784456,
+        "name": "OTHER_TRANSLATIONS.zip",
+        "sha256": "E397EDA6C022D2754A228FE1B4FB6453245AE75B7D4B54B6BB86BEB8578D72AD"
+      }
+    ],
+    "public_repo_metadata": [
+      "README.md",
+      "LICENSE",
+      "CITATION.cff",
+      ".zenodo.json",
+      "BUILD_INSTRUCTIONS.md",
+      "evidence/DATACITE_RELATIONS.json",
+      "evidence/RELEASE_SURFACE.md",
+      "evidence/SOURCE_AUTHORITY.json",
+      "evidence/QA_STATE.json"
+    ],
+    "public_repo_metadata_matches_release_archives": true,
+    "public_safety_scanned_members": 11,
+    "release_receipt_result": "PASS",
+    "result": "PASS",
+    "two_build_byte_identity": true
+  },
+  "french_r1_inheritance": {
+    "all_public_pins_match": true,
+    "archive_checks": {
+      "01_GALOIS_1897_FR_EDITABLE_SOURCES.zip": {
+        "casefold_collisions": 0,
+        "compressions": [
+          8
+        ],
+        "content_scan_findings": 0,
+        "crc_failure": null,
+        "duplicate_names": 0,
+        "encrypted_members": 0,
+        "entries": 94,
+        "member_set_sha256": "3CD5302B26D4D20363FE4D9A79FD665F31CBE12E1BF0668F13F2D46C82C37B5D",
+        "pass": true,
+        "payload_bytes": 6813160,
+        "timestamps": [
+          [
+            1980,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unsafe_member_names": 0
+      },
+      "02_GALOIS_1897_FR_EVIDENCE_AND_PROVENANCE.zip": {
+        "casefold_collisions": 0,
+        "compressions": [
+          0,
+          8
+        ],
+        "content_scan_findings": 0,
+        "crc_failure": null,
+        "duplicate_names": 0,
+        "encrypted_members": 0,
+        "entries": 28,
+        "member_set_sha256": "36B5A1BB605ECAF82BBBBA6CDB43BBB10F9E47A54A6ABAD2F901E6289E5EC15C",
+        "pass": true,
+        "payload_bytes": 283790624,
+        "timestamps": [
+          [
+            1980,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unsafe_member_names": 0
+      }
+    },
+    "concept_doi": "10.5281/zenodo.21923856",
+    "diplomatic_predecessor_pin_match": true,
+    "exact_doi": "10.5281/zenodo.21923857",
+    "public_files": [
+      {
+        "bytes": 3859917,
+        "name": "00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf",
+        "sha256": "F62D37396E04C2FC04680125E8600206FD82FA82ACE9689FF439BF30E786895A"
+      },
+      {
+        "bytes": 6452408,
+        "name": "01_GALOIS_1897_FR_EDITABLE_SOURCES.zip",
+        "sha256": "E990DA8591F64FF01891F6ED0CC36FB9FCBFEA6B25995C19E526492D7EC066A8"
+      },
+      {
+        "bytes": 283491687,
+        "name": "02_GALOIS_1897_FR_EVIDENCE_AND_PROVENANCE.zip",
+        "sha256": "A0BDEFDBD8757561286B0C43EA3597DE0B2DD90FE66B54A6CF5F9BEE92404CD9"
+      },
+      {
+        "bytes": 463,
+        "name": "03_GALOIS_1897_FR_SHA256_MANIFEST.txt",
+        "sha256": "E1F334DE24DC6B9E57C1334B9FAA82470CA3D737E0A9A642C7A9CF1573971114"
+      }
+    ],
+    "result": "PASS"
+  },
+  "manifest_check": {
+    "canonical_bytes_match": true,
+    "concept_doi": "10.5281/zenodo.21923856",
+    "exact_doi": "10.5281/zenodo.21925876",
+    "payload_order": [
+      "00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf",
+      "01_GALOIS_1897_FR_EDITABLE_SOURCES.zip",
+      "02_GALOIS_1897_FR_EVIDENCE_AND_PROVENANCE.zip",
+      "OTHER_TRANSLATIONS.zip"
+    ],
+    "payload_records": 4,
+    "result": "PASS",
+    "self_hashing": false
+  },
+  "non_destructive_policy": {
+    "existing_directories_reused": false,
+    "files_overwritten": false,
+    "french_r1_mutated": false,
+    "git_or_remote_operations": false,
+    "new_build_directory_claimed": true,
+    "new_output_directory_claimed": true,
+    "recursive_cleanup_performed": false
+  },
+  "output_directory": "fr-r2-humanmeta-verified-20260814T032200000",
+  "post_p13_inputs": {
+    "cold_audit": "PASS 242/242",
+    "dependency_edges": 48,
+    "diplomatic_rows_mutated": 0,
+    "errata_closed": 36,
+    "open_records": [
+      "W01-U001",
+      "W01-U002",
+      "W01-U003"
+    ],
+    "prior_notice_breakdown": {
+      "proved_source_error": 36,
+      "resolved_image_reading": 1,
+      "witness_or_editorial_variant": 15
+    },
+    "prior_notice_records": 52,
+    "r2_package_manifest_records": 142,
+    "r2_split_archive_present": true,
+    "r2_split_manifest_replayed": "164/164",
+    "resolved_after_r2": [
+      "W08-WV001",
+      "W11-U001"
+    ],
+    "result": "PASS",
+    "search_queries": 22,
+    "source_archive": {
+      "bytes": 24174693,
+      "name": "02_GALOIS_1897_EN_EVIDENCE_AND_PROVENANCE.zip",
+      "sha256": "A16FA574C3F713894A1E53EE77C79A3BE662DB569CF572A748379FC05AA0F031"
+    },
+    "staged_member_count": 26,
+    "staged_members": [
+      {
+        "bytes": 2903,
+        "sha256": "36E0AF26E50573DA63429A59C0982B6F09C13D659C75FC49E504671EC46BCF86",
+        "source_member": "evidence/R2_AUTHORITY_VALIDATION.json",
+        "staged_relative_path": "evidence/post_p13/R2_AUTHORITY_VALIDATION.json"
+      },
+      {
+        "bytes": 2933,
+        "sha256": "7D29B174E30344530E1E0F758C480FE0CA747F600A4970B6482A72488F62161E",
+        "source_member": "evidence/web_r2_authority/README.md",
+        "staged_relative_path": "evidence/post_p13/r2_authority/README.md"
+      },
+      {
+        "bytes": 20208,
+        "sha256": "D383554B49A0FAF445ABA276EDD7D07C4743E556F5D78A5D562AB6E1B61164B9",
+        "source_member": "evidence/web_r2_authority/PACKAGE_MANIFEST.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/PACKAGE_MANIFEST.csv"
+      },
+      {
+        "bytes": 2360,
+        "sha256": "3B572E08E24D44EFE016F33F6630979E9F631BD7A71E2F60CF031B1B6D84845E",
+        "source_member": "evidence/web_r2_authority/PACKAGE_RECEIPT.json",
+        "staged_relative_path": "evidence/post_p13/r2_authority/PACKAGE_RECEIPT.json"
+      },
+      {
+        "bytes": 1113,
+        "sha256": "0E0CCB43831D759ECEF8A8B14568186FD1B169FB168428711F709DC33354E5E3",
+        "source_member": "evidence/web_r2_authority/SPLIT_COVERAGE_REPORT.json",
+        "staged_relative_path": "evidence/post_p13/r2_authority/SPLIT_COVERAGE_REPORT.json"
+      },
+      {
+        "bytes": 952,
+        "sha256": "E68914456DBBF945FE2AF97BEABC726ED435B33D68F1A094620BC077D7EA22AE",
+        "source_member": "evidence/web_r2_authority/SPLIT_PACKAGE_INDEX.md",
+        "staged_relative_path": "evidence/post_p13/r2_authority/SPLIT_PACKAGE_INDEX.md"
+      },
+      {
+        "bytes": 54998,
+        "sha256": "2DEBE00E7C622267F35691DCD0C6FE90B89D3B37A920DA89554AE914065DD142",
+        "source_member": "evidence/web_r2_authority/SPLIT_SOURCE_CONTENT_MANIFEST.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/SPLIT_SOURCE_CONTENT_MANIFEST.csv"
+      },
+      {
+        "bytes": 65822,
+        "sha256": "F84E1C52236007938936B47DAD4A1033359CB9DF8630FDBAA1F25EC04B46933C",
+        "source_member": "evidence/web_r2_authority/critical_edition/GAL1897_GPT_CRITICAL_EDITION.md",
+        "staged_relative_path": "evidence/post_p13/r2_authority/critical_edition/GAL1897_GPT_CRITICAL_EDITION.md"
+      },
+      {
+        "bytes": 734820,
+        "sha256": "BC152B109F592C159FB5267C69D01AF82B0F8152B7315D88CCC343953CDCE34E",
+        "source_member": "evidence/web_r2_authority/critical_edition/GAL1897_GPT_CRITICAL_EDITION.pdf",
+        "staged_relative_path": "evidence/post_p13/r2_authority/critical_edition/GAL1897_GPT_CRITICAL_EDITION.pdf"
+      },
+      {
+        "bytes": 40436,
+        "sha256": "EDA4C0B4D6B9DABCFD0958580FAC5A9CA9702ECB9780A37D6C40544E959A4D1A",
+        "source_member": "evidence/web_r2_authority/ledgers/BIBLIOGRAPHIC_PRIOR_NOTICE_MATRIX.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/ledgers/BIBLIOGRAPHIC_PRIOR_NOTICE_MATRIX.csv"
+      },
+      {
+        "bytes": 21421,
+        "sha256": "8918133BCCF7E54E446E5589BB78E49F80907B68B6634CEB3E18428E57A3DD83",
+        "source_member": "evidence/web_r2_authority/ledgers/CRITICAL_ERRATA_CATALOGUE.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/ledgers/CRITICAL_ERRATA_CATALOGUE.csv"
+      },
+      {
+        "bytes": 8521,
+        "sha256": "7BC97F3D0B634103738C11F10D2C4C475E85715612C77DDB6599DC8C15EC6FEB",
+        "source_member": "evidence/web_r2_authority/ledgers/DEPENDENCY_PROPAGATION_EDGES.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/ledgers/DEPENDENCY_PROPAGATION_EDGES.csv"
+      },
+      {
+        "bytes": 8268,
+        "sha256": "4B759020CD56BD66BE5C914DA99EE59EE57AE117317A5C976015421631C48F32",
+        "source_member": "evidence/web_r2_authority/ledgers/MASTER_21_TASK_LEDGER.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/ledgers/MASTER_21_TASK_LEDGER.csv"
+      },
+      {
+        "bytes": 640,
+        "sha256": "7C1EE05A43CC0C18D74C9E96EB8EB313DB9DA4E1F592BB147FE14EE09EBA37BB",
+        "source_member": "evidence/web_r2_authority/ledgers/OPEN_AFTER_21_TASKS.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/ledgers/OPEN_AFTER_21_TASKS.csv"
+      },
+      {
+        "bytes": 475,
+        "sha256": "152E8F0E026763660CECF579DF14AF26DE741E146BC5A658355BF24B2F3776E5",
+        "source_member": "evidence/web_r2_authority/ledgers/R2_WITNESS_VARIANT_ADJUDICATIONS.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/ledgers/R2_WITNESS_VARIANT_ADJUDICATIONS.csv"
+      },
+      {
+        "bytes": 523,
+        "sha256": "60F369FC01FDE02149F8014E0AD14367B496A9D52E092F1A2D5EF85DAD5AD4C3",
+        "source_member": "evidence/web_r2_authority/ledgers/RESOLVED_AFTER_R2_DEEP_REPLAY.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/ledgers/RESOLVED_AFTER_R2_DEEP_REPLAY.csv"
+      },
+      {
+        "bytes": 7892,
+        "sha256": "5D66195E449209A464E466891E2DBFFFF8541B917764B7AB233B229844849830",
+        "source_member": "evidence/web_r2_authority/ledgers/SEARCH_QUERY_LEDGER.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/ledgers/SEARCH_QUERY_LEDGER.csv"
+      },
+      {
+        "bytes": 3790,
+        "sha256": "1995F8BDD47CA2B8B86DEBE5F995BF5F9454CAE76DCF901DF921D4ED67CC00FA",
+        "source_member": "evidence/web_r2_authority/evidence/WEB_RESEARCH_PROVENANCE.md",
+        "staged_relative_path": "evidence/post_p13/r2_authority/evidence/WEB_RESEARCH_PROVENANCE.md"
+      },
+      {
+        "bytes": 5227,
+        "sha256": "8DA57A24D4259B63FD2CB3E76C7FD85C4B54D1869EE33174A04D583AFDF73E8F",
+        "source_member": "evidence/web_r2_authority/evidence/WEB_SOURCE_EVIDENCE.csv",
+        "staged_relative_path": "evidence/post_p13/r2_authority/evidence/WEB_SOURCE_EVIDENCE.csv"
+      },
+      {
+        "bytes": 219555,
+        "sha256": "EE8F87570B8815818544445B41681041FB397C37C9C7736AFAE9FBCE6D65ADEF",
+        "source_member": "evidence/web_r2_authority/evidence/figures/POST_P13_A008_TANNERY_READING.png",
+        "staged_relative_path": "evidence/post_p13/r2_authority/evidence/figures/POST_P13_A008_TANNERY_READING.png"
+      },
+      {
+        "bytes": 402529,
+        "sha256": "561183728A6248FDE3ACFD606B10B4024661F3D4D3AC36ADC3A7320B5D43237D",
+        "source_member": "evidence/web_r2_authority/evidence/figures/W11_DA002_JOB_NUMBER_COMPARISON.png",
+        "staged_relative_path": "evidence/post_p13/r2_authority/evidence/figures/W11_DA002_JOB_NUMBER_COMPARISON.png"
+      },
+      {
+        "bytes": 11594126,
+        "sha256": "30313C4A4C8966E548FD065A3FE220B0F36984617CD0FF3C210CD7971007F732",
+        "source_member": "evidence/web_r2_authority/evidence/source_replay/ETH_Rar4575_Galois1897.pdf",
+        "staged_relative_path": "evidence/post_p13/r2_authority/evidence/source_replay/ETH_Rar4575_Galois1897.pdf"
+      },
+      {
+        "bytes": 104668,
+        "sha256": "5BD69EE3B9758EE50C7E04C123D60148500C4BFF918F02B85EAB0EE32FDE1BD0",
+        "source_member": "evidence/web_r2_authority/evidence/source_replay/ETH_Rar4575_Galois1897_OCR.txt",
+        "staged_relative_path": "evidence/post_p13/r2_authority/evidence/source_replay/ETH_Rar4575_Galois1897_OCR.txt"
+      },
+      {
+        "bytes": 12883,
+        "sha256": "FD481A2847D01665E4D340EB105C5D0AE6B9F8E6DDD7E99C361AD993A5FF16F2",
+        "source_member": "evidence/web_r2_authority/evidence/source_replay/TANNERY_1908_FORMULAS_600PPI.png",
+        "staged_relative_path": "evidence/post_p13/r2_authority/evidence/source_replay/TANNERY_1908_FORMULAS_600PPI.png"
+      },
+      {
+        "bytes": 62453,
+        "sha256": "B82DAFEC745E093A354EC0F71B7A1A08A3735A3ED8B144253AFF29E2B58CF505",
+        "source_member": "evidence/web_r2_authority/qa/COLD_AUDIT_CHECKS_PUBLIC.json",
+        "staged_relative_path": "evidence/post_p13/r2_authority/qa/COLD_AUDIT_CHECKS_PUBLIC.json"
+      },
+      {
+        "bytes": 1711,
+        "sha256": "C39E74CB579A3AA4C98189BA9BBAF8AFEB142C13E8C4722230143139B8C6D49D",
+        "source_member": "evidence/web_r2_authority/qa/MATHEMATICAL_CHECKS.json",
+        "staged_relative_path": "evidence/post_p13/r2_authority/qa/MATHEMATICAL_CHECKS.json"
+      }
+    ],
+    "task_dispositions": {
+      "proved": 9,
+      "rejected": 2,
+      "repaired": 10
+    },
+    "tasks": 21
+  },
+  "public_files": [
+    {
+      "bytes": 3854787,
+      "name": "00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf",
+      "sha256": "D89BAC7D8D69FDE394519517D6F8D62B24674791E5A998CCF34388C6F253359C"
+    },
+    {
+      "bytes": 19290719,
+      "name": "01_GALOIS_1897_FR_EDITABLE_SOURCES.zip",
+      "sha256": "3575A988462B8A26D9E8F994D35D45200B4E3EA6A601C68301DDCF1A1F258A2D"
+    },
+    {
+      "bytes": 296419927,
+      "name": "02_GALOIS_1897_FR_EVIDENCE_AND_PROVENANCE.zip",
+      "sha256": "9782E30A373FEA1E376B1668230C36742A4FC5F3493F63919957FB8AA69D4334"
+    },
+    {
+      "bytes": 562,
+      "name": "03_GALOIS_1897_FR_SHA256_MANIFEST.txt",
+      "sha256": "995B9FBC5BDDDE19217B492A678E01C61764F579F36E3CE48DE5171AD722B4E2"
+    },
+    {
+      "bytes": 324533386,
+      "name": "OTHER_TRANSLATIONS.zip",
+      "sha256": "0A7D55F58B7C241F2EE1DDD3B259EA9D293083E4923A79790E6B0E4D54C8AB5F"
+    }
+  ],
+  "public_safety": {
+    "absolute_private_path_findings": 0,
+    "evidence_members_scanned": 53,
+    "result": "PASS",
+    "secret_findings": 0,
+    "source_members_scanned": 114,
+    "unsafe_zip_names": 0
+  },
+  "reader_qa": {
+    "diplomatic_content_streams_identical": 78,
+    "diplomatic_extracted_text_pages_identical": 78,
+    "diplomatic_page_boxes_identical": 78,
+    "diplomatic_pages": 78,
+    "exact_doi_and_version_present": true,
+    "front_pages": 4,
+    "not_encrypted": true,
+    "page_count": 94,
+    "r1_exact_doi_absent": true,
+    "reader": {
+      "bytes": 3854787,
+      "name": "00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf",
+      "sha256": "D89BAC7D8D69FDE394519517D6F8D62B24674791E5A998CCF34388C6F253359C"
+    },
+    "result": "PASS",
+    "supplement_pages": 12
+  },
+  "relation_implementation": {
+    "canonical_english_to_french": "IsTranslationOf",
+    "canonical_french_to_english": "HasTranslation",
+    "cross_language_containment_relation_used": false,
+    "cross_language_version_relation_used": false,
+    "zenodo_french_fallback": "isSourceOf"
+  },
+  "release_identity": {
+    "english_concept_doi": "10.5281/zenodo.21924301",
+    "english_exact_version_doi": "10.5281/zenodo.21926209",
+    "french_concept_doi": "10.5281/zenodo.21923856",
+    "french_exact_version_doi": "10.5281/zenodo.21925876",
+    "publication_date": "2026-08-14",
+    "release_tag": "v2026.08.14-r2",
+    "version": "2026-08-14 r2"
+  },
+  "render_qa_result": "PASS_MECHANICAL_ONLY",
+  "result": "PASS",
+  "schema_version": 1,
+  "structural_qa_result": "PASS",
+  "two_build_byte_identity": {
+    "all_five_byte_identical": true,
+    "compared_files": 5,
+    "files": [
+      {
+        "byte_identical": true,
+        "bytes": 3854787,
+        "name": "00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf",
+        "sha256": "D89BAC7D8D69FDE394519517D6F8D62B24674791E5A998CCF34388C6F253359C"
+      },
+      {
+        "byte_identical": true,
+        "bytes": 19290719,
+        "name": "01_GALOIS_1897_FR_EDITABLE_SOURCES.zip",
+        "sha256": "3575A988462B8A26D9E8F994D35D45200B4E3EA6A601C68301DDCF1A1F258A2D"
+      },
+      {
+        "byte_identical": true,
+        "bytes": 296419927,
+        "name": "02_GALOIS_1897_FR_EVIDENCE_AND_PROVENANCE.zip",
+        "sha256": "9782E30A373FEA1E376B1668230C36742A4FC5F3493F63919957FB8AA69D4334"
+      },
+      {
+        "byte_identical": true,
+        "bytes": 562,
+        "name": "03_GALOIS_1897_FR_SHA256_MANIFEST.txt",
+        "sha256": "995B9FBC5BDDDE19217B492A678E01C61764F579F36E3CE48DE5171AD722B4E2"
+      },
+      {
+        "byte_identical": true,
+        "bytes": 324533386,
+        "name": "OTHER_TRANSLATIONS.zip",
+        "sha256": "0A7D55F58B7C241F2EE1DDD3B259EA9D293083E4923A79790E6B0E4D54C8AB5F"
+      }
+    ],
+    "reference_output_directory": "fr-r2-humanmeta-baseline-20260814T032000000",
+    "status": "PASS"
+  }
+}

@@ -5,9 +5,17 @@ import json
 from pathlib import Path
 
 from PIL import Image, ImageStat
+from pypdf import PdfReader
 
 
 ROOT = Path(__file__).resolve().parents[1]
+FINAL_PDF = ROOT / "reader" / "00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf"
+ORIGINAL_PDF = (
+    ROOT
+    / "source"
+    / "diplomatic"
+    / "GAL1897_1897_SOURCE_FAITHFUL_CANDIDATE_P13R_AUDIT_BUILD.pdf"
+)
 FINAL_RENDER = ROOT / "work_build" / "render_final"
 ORIGINAL_RENDER = ROOT / "work_build" / "render_original"
 REPORT = ROOT / "evidence" / "READER_RENDER_QA.json"
@@ -22,16 +30,14 @@ def sha256(path: Path) -> str:
 
 
 def page_path(root: Path, number: int) -> Path:
-    three = root / f"page-{number:03d}.png"
-    if three.exists():
-        return three
-    two = root / f"page-{number:02d}.png"
-    if two.exists():
-        return two
+    for digits in (3, 2, 1):
+        candidate = root / f"page-{number:0{digits}d}.png"
+        if candidate.exists():
+            return candidate
     raise FileNotFoundError(number)
 
 
-def metrics(path: Path) -> dict:
+def metrics(path: Path) -> dict[str, object]:
     with Image.open(path) as image:
         gray = image.convert("L")
         stats = ImageStat.Stat(gray)
@@ -54,13 +60,22 @@ def metrics(path: Path) -> dict:
 
 
 def main() -> None:
-    final_pages = sorted(FINAL_RENDER.glob("page-*.png"))
-    final_pages = [path for path in final_pages if path.stem[5:].isdigit()]
-    original_pages = sorted(ORIGINAL_RENDER.glob("page-*.png"))
-    if len(final_pages) != 100 or len(original_pages) != 78:
+    final_pdf_pages = len(PdfReader(str(FINAL_PDF)).pages)
+    original_pdf_pages = len(PdfReader(str(ORIGINAL_PDF)).pages)
+    final_pages = sorted(
+        path for path in FINAL_RENDER.glob("page-*.png") if path.stem[5:].isdigit()
+    )
+    original_pages = sorted(
+        path for path in ORIGINAL_RENDER.glob("page-*.png") if path.stem[5:].isdigit()
+    )
+    if len(final_pages) != final_pdf_pages or len(original_pages) != original_pdf_pages:
         raise RuntimeError(
-            f"Unexpected render counts: final={len(final_pages)} original={len(original_pages)}"
+            "Unexpected render counts: "
+            f"final={len(final_pages)}/{final_pdf_pages} "
+            f"original={len(original_pages)}/{original_pdf_pages}"
         )
+    if original_pdf_pages != 78 or final_pdf_pages <= 82:
+        raise RuntimeError("Unexpected diplomatic/final PDF page counts")
 
     diplomatic_identity = []
     for original_number in range(1, 79):
@@ -81,9 +96,8 @@ def main() -> None:
     inherited_blank_pages = []
     unexpected_blank_pages = []
     all_black_pages = []
-    for number in range(1, 101):
-        path = page_path(FINAL_RENDER, number)
-        item = metrics(path)
+    for number in range(1, final_pdf_pages + 1):
+        item = metrics(page_path(FINAL_RENDER, number))
         item["page"] = number
         page_metrics.append(item)
         if item["stddev"] == 0 and item["mean"] >= 254.99:
@@ -99,16 +113,16 @@ def main() -> None:
         if item["mean"] < 5:
             all_black_pages.append(number)
 
+    page_sizes = {tuple(item["size"]) for item in page_metrics}
     assertions = {
-        "rendered_all_100_pages": len(final_pages) == 100,
+        "rendered_every_final_page": len(final_pages) == final_pdf_pages,
         "rendered_original_78_pages": len(original_pages) == 78,
         "all_78_diplomatic_pages_pixel_identical": all(
             item["pixel_identical"] for item in diplomatic_identity
         ),
         "no_unexpected_blank_pages": not unexpected_blank_pages,
         "no_all_black_pages": not all_black_pages,
-        "expected_page_sizes_only": set(tuple(item["size"]) for item in page_metrics)
-        == {(993, 1404), (851, 1229)},
+        "expected_two_page_geometries_only": page_sizes == {(993, 1404), (851, 1229)},
     }
     if not all(assertions.values()):
         raise RuntimeError(
@@ -117,8 +131,13 @@ def main() -> None:
         )
 
     report = {
-        "schema_version": 1,
+        "schema_version": 2,
+        "qa_role": "mechanical all-page raster checks; model visual inspection is separate",
         "render_resolution_dpi": 120,
+        "final_pdf_pages": final_pdf_pages,
+        "front_pages": 4,
+        "diplomatic_pages": 78,
+        "supplement_pages": final_pdf_pages - 82,
         "assertions": assertions,
         "inherited_intentional_blank_final_pages": inherited_blank_pages,
         "unexpected_blank_pages": unexpected_blank_pages,
@@ -126,37 +145,13 @@ def main() -> None:
         "diplomatic_pixel_identity": diplomatic_identity,
         "page_metrics": page_metrics,
         "visual_review": {
-            "contact_sheet_all_pages": "work/galois_reader_render/contact_all_100.png",
-            "contact_sheet_selected_pages": "work/galois_reader_render/contact_selected_20.png",
-            "full_size_pages_reviewed": [1, 2, 4, 83, 84, 100],
-            "representative_pages_in_selected_sheet": [
-                1,
-                2,
-                3,
-                4,
-                5,
-                6,
-                8,
-                20,
-                35,
-                58,
-                65,
-                78,
-                82,
-                83,
-                84,
-                85,
-                86,
-                90,
-                95,
-                100,
-            ],
-            "finding": "PASS: no clipping, overlap, broken glyphs, black pages, unexpected blanks, or seam defects observed; front matter and critical supplement are legible and consistent.",
+            "state": "NOT_PERFORMED_BY_THIS_MECHANICAL_SCRIPT",
+            "required_external_receipt": "evidence/READER_VISUAL_INSPECTION.json",
         },
-        "result": "PASS",
+        "result": "PASS_MECHANICAL_ONLY",
     }
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({"result": "PASS", "assertions": assertions}, indent=2))
+    print(json.dumps({"result": "PASS_MECHANICAL_ONLY", "assertions": assertions}, indent=2))
 
 
 if __name__ == "__main__":

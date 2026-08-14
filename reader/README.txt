@@ -1,7 +1,9 @@
-00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf is the public one-click reader.
+00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf is the public one-click French reader.
 
-It contains four publication identity/scope pages, the exact audited 78-page
-French diplomatic edition, and an 18-page GPT critical supplement. The reader
-is 100 pages and carries concept DOI 10.5281/zenodo.21923856 and exact release
-DOI 10.5281/zenodo.21923857 on its opening pages and in PDF metadata.
+It contains four r2 publication identity/scope pages, the exact audited 78-page
+French diplomatic edition, and a dynamically paginated set of reader-facing
+critical notes and corrections. It carries concept DOI 10.5281/zenodo.21923856, exact release
+DOI 10.5281/zenodo.21925876, and version '2026-08-14 r2' on its opening pages and in PDF metadata.
 
+The diplomatic 78-page body is byte-content, text, page-box, and render
+identical to the frozen P13R predecessor.

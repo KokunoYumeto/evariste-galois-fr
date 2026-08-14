@@ -1,26 +1,25 @@
 cff-version: 1.2.0
 message: "Please cite the exact release DOI for reproducibility, or the concept DOI for the maintained edition family."
-title: "Évariste Galois — Œuvres mathématiques (1897): diplomatic transcription and GPT critical supplement"
+title: "Évariste Galois — Œuvres mathématiques (1897) : transcription diplomatique, corrections et notes critiques"
 type: book
 authors:
   - family-names: "Galois"
     given-names: "Évariste"
   - name: "Manuscript Typesetting Project"
-doi: "10.5281/zenodo.21923857"
-url: "https://doi.org/10.5281/zenodo.21923857"
+doi: "10.5281/zenodo.21925876"
+url: "https://doi.org/10.5281/zenodo.21925876"
 repository-code: "https://github.com/KokunoYumeto/evariste-galois-fr"
-version: "2026-08-13 r1 (P13R)"
-date-released: 2026-08-13
+version: "2026-08-14 r2"
+date-released: "2026-08-14"
 license: CC0-1.0
 preferred-citation:
   type: book
-  title: "Évariste Galois — Œuvres mathématiques (1897): transcription diplomatique et supplément critique GPT"
+  title: "Évariste Galois — Œuvres mathématiques (1897) : transcription diplomatique, corrections et notes critiques"
   authors:
     - family-names: "Galois"
       given-names: "Évariste"
     - name: "Manuscript Typesetting Project"
-  doi: "10.5281/zenodo.21923857"
-  version: "2026-08-13 r1 (P13R)"
+  doi: "10.5281/zenodo.21925876"
+  version: "2026-08-14 r2"
   year: 2026
-  url: "https://doi.org/10.5281/zenodo.21923857"
-
+  url: "https://doi.org/10.5281/zenodo.21925876"
