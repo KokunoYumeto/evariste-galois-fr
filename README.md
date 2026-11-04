@@ -1,41 +1,52 @@
-# Évariste Galois — Œuvres mathématiques (1897)
+# Évariste Galois, *Œuvres mathématiques* (1897) : transcription diplomatique et notes critiques
 
-[Ouvrir le lecteur français actuel](reader/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf) · [aperçu Zenodo](https://zenodo.org/records/21925876/preview/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf) · [téléchargement direct](https://zenodo.org/records/21925876/files/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf?download=1)
+Une transcription diplomatique en LaTeX des *Œuvres mathématiques* d'Évariste Galois dans l'édition de 1897 (Paris,
+Gauthier-Villars, avec une introduction d'Émile Picard), complète : pages de titre et portraits, introduction,
+mémoires, notes, lettre à Auguste Chevalier et fragment « Des équations primitives qui sont solubles par radicaux ». Elle est accompagnée de notes critiques qui expliquent les erreurs du
+texte imprimé, complètent des démonstrations et comparent d'autres témoins.
 
-- DOI conceptuel français stable : [`10.5281/zenodo.21923856`](https://doi.org/10.5281/zenodo.21923856)
-- DOI exact de cette version : [`10.5281/zenodo.21925876`](https://doi.org/10.5281/zenodo.21925876)
-- DOI conceptuel de la traduction anglaise : [`10.5281/zenodo.21924301`](https://doi.org/10.5281/zenodo.21924301)
-- Version anglaise exacte incluse : [`10.5281/zenodo.21926209`](https://doi.org/10.5281/zenodo.21926209)
-- Projet global : [`10.5281/zenodo.20393488`](https://doi.org/10.5281/zenodo.20393488)
-- Version : `2026-08-14 r2`; date de publication : `2026-08-14`; tag : `v2026.08.14-r2`
-- Langue : français (`fr`; Zenodo `fra`)
-- Portée : édition Gauthier-Villars de 1897 complète, pages physiques PDF001–PDF096
+## Réalisation
 
-## Contenu et fidélité diplomatique
+La transcription et l'édition sont produites par IA (OpenAI Codex) d'après l'exemplaire numérisé de l'Internet Archive
+(`uvresmathmatiqu00frangoog`) ; le texte diplomatique reproduit l'édition de 1897 sans corrections silencieuses. Les
+notes critiques sont séparées : la recherche critique et le dossier documentaire sont d'OpenAI GPT-5.6 Sol Pro ;
+l'intégration dans les lecteurs français et anglais et le contrôle qualité sont d'OpenAI GPT-5.6 Sol Ultra. Les
+78 pages diplomatiques du lecteur ont été comparées avec la version contrôlée précédente (flux de contenu, texte
+extrait, boîtes de page et rendu pixel par pixel).
 
-Le lecteur contient quatre pages d'identité et de portée, les 78 pages exactes de la transcription diplomatique, puis des notes critiques rédigées pour la lecture. Elles expliquent les corrections, les preuves complétées, les comparaisons avec d'autres témoins et les questions encore ouvertes. Les 78 pages diplomatiques sont comparées au prédécesseur audité par flux de contenu, texte extrait, boîtes PDF et rendu pixel à pixel. Aucune correction critique n'est substituée silencieusement au témoin de 1897.
+## État
 
-## Relation avec la traduction anglaise
+La transcription est complète. Des erreurs peuvent subsister ; trois lectures d'images de la page de titre et des
+portraits restent ouvertes ([evidence/UNRESOLVED_ITEMS.tsv](evidence/UNRESOLVED_ITEMS.tsv)).
 
-L'intention DataCite 4.7 est conceptuelle et réciproque :
+## Traduction anglaise
 
-- le concept français `10.5281/zenodo.21923856` **HasTranslation** le concept anglais `10.5281/zenodo.21924301`;
-- le concept anglais `10.5281/zenodo.21924301` **IsTranslationOf** le concept français `10.5281/zenodo.21923856`.
+[evariste-galois-en](https://github.com/KokunoYumeto/evariste-galois-en) : traduction anglaise de la même édition,
+avec les mêmes notes critiques.
 
-Zenodo ne proposant pas actuellement ces deux valeurs, le record français utilise le repli machine lisible **isSourceOf** vers le concept anglais. L'anglais n'est ni une version du français ni une partie du record français. `OTHER_TRANSLATIONS.zip` est uniquement un miroir de commodité contenant les cinq fichiers publics de la version anglaise actuelle, avec leurs métadonnées publiques de dépôt.
+## Contenu
 
-## Fichiers publics
+- [Lecteur PDF](reader/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf) : quatre pages de présentation, la transcription
+  diplomatique de 78 pages, puis les notes critiques.
+- [source/diplomatic](source/diplomatic/README.md) : les sources LaTeX de la transcription, page par page, avec les
+  figures.
+- [source/critical](source/critical) : le relevé des erreurs de l'imprimé et des points non résolus, les variantes des
+  témoins et le rapport critique.
+- [evidence](evidence) : l'identité des sources, la couverture par pièce
+  ([COMPONENT_COVERAGE.tsv](evidence/COMPONENT_COVERAGE.tsv)) et les contrôles du lecteur.
+- [build](build) et [BUILD_INSTRUCTIONS.md](BUILD_INSTRUCTIONS.md) : la construction reproductible du lecteur
+  (Python 3 avec `reportlab`, `pypdf` et `Pillow`, et `pdftoppm`).
 
-1. `00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf` — lecteur français lié et signeté.
-2. `01_GALOIS_1897_FR_EDITABLE_SOURCES.zip` — sources françaises éditables, métadonnées r2 et scripts reproductibles.
-3. `02_GALOIS_1897_FR_EVIDENCE_AND_PROVENANCE.zip` — QA r2, relations, provenance et preuve r1 héritée.
-4. `03_GALOIS_1897_FR_SHA256_MANIFEST.txt` — octets et SHA-256 des quatre charges utiles; il ne se hache pas lui-même.
-5. `OTHER_TRANSLATIONS.zip` — paquet anglais actuel complet et byte-exact, sous un répertoire étiqueté par DOI.
+## Sources
 
-## Construction
-
-Voir `BUILD_INSTRUCTIONS.md`. La construction de publication n'écrit que dans de nouveaux répertoires, ne supprime rien, refuse tout chemin de sortie déjà existant et conserve la totalité des constructions de comparaison.
+- Évariste Galois, *Œuvres mathématiques*, publiées sous les auspices de la Société mathématique de France, avec une
+  introduction d'Émile Picard, Paris, Gauthier-Villars, 1897. Exemplaire numérisé :
+  [Internet Archive](https://archive.org/details/uvresmathmatiqu00frangoog) ; les autres témoins sont identifiés dans
+  [evidence/SOURCE_AUTHORITY.json](evidence/SOURCE_AUTHORITY.json).
 
 ## Droits
 
-L'œuvre historique de 1897 relève du domaine public. Les contributions propres au projet sont dédiées au domaine public sous CC0 1.0 dans la mesure des droits détenus. Cette dédicace ne requalifie ni les scans, ni les métadonnées de catalogue, ni les témoins tiers. Voir `LICENSE`.
+L'œuvre de 1897 est dans le domaine public. Dans la mesure où le projet détient des droits sur la composition
+moderne, l'apparat critique, les métadonnées, les scripts et les pièces justificatives, ils sont dédiés au domaine
+public sous [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.fr) ; les numérisations et notices de
+catalogue de tiers gardent leur propre statut. Voir [LICENSE](LICENSE).
