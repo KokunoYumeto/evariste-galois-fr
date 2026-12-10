@@ -7,10 +7,10 @@ texte imprimé, complètent des démonstrations et comparent d'autres témoins.
 
 ## Réalisation
 
-La transcription et l'édition sont produites par IA (OpenAI Codex) d'après l'exemplaire numérisé de l'Internet Archive
+La transcription et l'édition sont produites par IA (OpenAI Codex, reasoning effort ultra) d'après l'exemplaire numérisé de l'Internet Archive
 (`uvresmathmatiqu00frangoog`) ; le texte diplomatique reproduit l'édition de 1897 sans corrections silencieuses. Les
-notes critiques sont séparées : la recherche critique et le dossier documentaire sont d'OpenAI GPT-5.6 Sol Pro ;
-l'intégration dans les lecteurs français et anglais et le contrôle qualité sont d'OpenAI GPT-5.6 Sol Ultra. Les
+notes critiques sont séparées : la recherche critique et le dossier documentaire sont d'OpenAI GPT-5.6 Sol en mode Pro ;
+l'intégration dans les lecteurs français et anglais et le contrôle qualité sont d'OpenAI GPT-5.6 Sol avec reasoning effort ultra. Les
 78 pages diplomatiques du lecteur ont été comparées avec la version contrôlée précédente (flux de contenu, texte
 extrait, boîtes de page et rendu pixel par pixel).
 

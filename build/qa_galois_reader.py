@@ -18,9 +18,6 @@ ORIGINAL = (
 )
 POST_P13 = ROOT / "evidence" / "post_p13" / "r2_authority" / "ledgers"
 REPORT = ROOT / "evidence" / "READER_STRUCTURAL_QA.json"
-EXACT_DOI = "10.5281/zenodo.21925876"
-CONCEPT_DOI = "10.5281/zenodo.21923856"
-R1_EXACT_DOI = "10.5281/zenodo.21923857"
 
 
 def rows(name: str) -> list[dict[str, str]]:
@@ -193,10 +190,9 @@ def main() -> None:
         "all_diplomatic_page_boxes_identical": all(
             row["page_boxes_identical"] for row in diplomatic_checks
         ),
-        "front_contains_exact_doi": EXACT_DOI in front_text,
-        "front_contains_concept_doi": CONCEPT_DOI in front_text,
+        "front_has_no_doi": "10.5281" not in front_text and "zenodo" not in front_text.lower(),
         "front_contains_human_validation_banner": "TRANSCRIPTION ET NOTES CRITIQUES : VÉRIFIÉES" in front_text,
-        "supplement_contains_exact_doi": EXACT_DOI in supplement_text,
+        "supplement_has_no_doi": "10.5281" not in supplement_text and "zenodo" not in supplement_text.lower(),
         "supplement_contains_human_scope": all(
             token in supplement_text
             for token in (
@@ -235,9 +231,8 @@ def main() -> None:
             f"GPT Critical Note [{task_id}]" in all_text
             for task_id in (row["task_id"] for row in tasks)
         ),
-        "r1_exact_doi_absent": R1_EXACT_DOI not in all_text,
-        "metadata_contains_exact_doi": metadata.get("/DOI") == EXACT_DOI,
-        "metadata_contains_concept_doi": metadata.get("/ConceptDOI") == CONCEPT_DOI,
+        "no_doi_in_reader_text": "10.5281" not in all_text and "zenodo" not in all_text.lower(),
+        "metadata_has_no_doi": "/DOI" not in metadata and "/ConceptDOI" not in metadata,
         "metadata_is_human_facing": (
             metadata.get("/Title")
             == "Évariste Galois — Œuvres mathématiques (1897) : transcription diplomatique, corrections et notes critiques"

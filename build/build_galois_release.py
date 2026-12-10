@@ -29,8 +29,6 @@ from reportlab.platypus import (
 
 
 ROOT = Path(__file__).resolve().parents[1]
-EXACT_DOI = "10.5281/zenodo.21925876"
-CONCEPT_DOI = "10.5281/zenodo.21923856"
 VERSION = '2026-08-14 r2'
 
 DIPLOMATIC_PDF = (
@@ -170,7 +168,7 @@ def supplement_page(canvas_obj: canvas.Canvas, doc: BaseDocTemplate) -> None:
     canvas_obj.setFillColor(colors.HexColor("#52677D"))
     canvas_obj.drawString(20 * mm, 10 * mm, "Évariste Galois — notes critiques")
     canvas_obj.drawRightString(
-        width - 20 * mm, 10 * mm, f"Notes critiques · page {doc.page} · {EXACT_DOI}"
+        width - 20 * mm, 10 * mm, f"Notes critiques · page {doc.page} · {VERSION}"
     )
     canvas_obj.restoreState()
 
@@ -499,7 +497,7 @@ def build_supplement(
         pagesize=A4,
         invariant=1,
         title="Évariste Galois — Notes critiques et corrections",
-        author="Manuscript Typesetting Project; OpenAI GPT-5.6 Sol Pro; OpenAI GPT-5.6 Sol Ultra",
+        author="Manuscript Typesetting Project; OpenAI GPT-5.6 Sol (mode Pro); OpenAI GPT-5.6 Sol (reasoning effort ultra)",
         subject="Notes critiques accompagnant la transcription diplomatique française de 1897",
         leftMargin=20 * mm,
         rightMargin=20 * mm,
@@ -518,8 +516,6 @@ def build_supplement(
         HRFlowable(width="70%", thickness=0.8, color=colors.HexColor("#7C93AA")),
         Spacer(1, 7 * mm),
         Paragraph(
-            f"DOI exact de la version : <b>{EXACT_DOI}</b><br/>"
-            f"DOI conceptuel stable : <b>{CONCEPT_DOI}</b><br/>"
             f"Version : <b>{VERSION}</b>",
             styles["SupplementSubtitle"],
         ),
@@ -663,9 +659,9 @@ def build_supplement(
             Paragraph("5. Qui a préparé cette édition", styles["Section"]),
             Paragraph(
                 "La recherche critique et le dossier documentaire ont été produits par OpenAI "
-                "GPT-5.6 Sol Pro. L’intégration dans les lecteurs français et anglais, la mise en "
-                "relation des DOI, l’ingénierie de publication et la QA indépendante ont été "
-                "effectuées par OpenAI GPT-5.6 Sol Ultra pour le Manuscript Typesetting Project.",
+                "GPT-5.6 Sol en mode Pro. L’intégration dans les lecteurs français et anglais, "
+                "l’ingénierie de publication et la QA indépendante ont été "
+                "effectuées par OpenAI GPT-5.6 Sol avec reasoning effort ultra pour le Manuscript Typesetting Project.",
                 styles["BodyUnicode"],
             ),
             Paragraph(
@@ -733,7 +729,7 @@ def front_header(c: canvas.Canvas, label: str) -> None:
     c.line(18 * mm, 16 * mm, width - 18 * mm, 16 * mm)
     c.setFont("Arial", 7.5)
     c.setFillColor(colors.HexColor("#52677D"))
-    c.drawString(18 * mm, 10 * mm, f"{VERSION} · {EXACT_DOI}")
+    c.drawString(18 * mm, 10 * mm, f"{VERSION}")
 
 
 def build_front_matter(diplomatic_pages: int, supplement_pages: int) -> None:
@@ -745,7 +741,7 @@ def build_front_matter(diplomatic_pages: int, supplement_pages: int) -> None:
         invariant=1,
     )
     c.setTitle("Évariste Galois — Œuvres mathématiques (1897): linked reader")
-    c.setAuthor("Manuscript Typesetting Project with OpenAI Codex")
+    c.setAuthor("Manuscript Typesetting Project with OpenAI Codex (reasoning effort ultra)")
 
     # Page 1: title and publication identity.
     c.setFillColor(colors.HexColor("#17365D"))
@@ -767,20 +763,12 @@ def build_front_matter(diplomatic_pages: int, supplement_pages: int) -> None:
     c.setFont("Arial", 10.5)
     c.drawCentredString(width / 2, height - 116 * mm, "Diplomatic transcription with critical notes")
     c.setFillColor(colors.HexColor("#EFF5FA"))
-    c.roundRect(32 * mm, height - 186 * mm, width - 64 * mm, 46 * mm, 4 * mm, fill=1, stroke=0)
+    c.roundRect(32 * mm, height - 170 * mm, width - 64 * mm, 22 * mm, 4 * mm, fill=1, stroke=0)
     c.setFillColor(colors.HexColor("#17365D"))
     c.setFont("Arial-Bold", 10.5)
-    c.drawString(40 * mm, height - 153 * mm, "DOI conceptuel stable")
+    c.drawString(40 * mm, height - 161 * mm, "Version")
     c.setFont("Arial", 10.5)
-    c.drawString(89 * mm, height - 153 * mm, CONCEPT_DOI)
-    c.setFont("Arial-Bold", 10.5)
-    c.drawString(40 * mm, height - 165 * mm, "DOI exact de cette version")
-    c.setFont("Arial", 10.5)
-    c.drawString(89 * mm, height - 165 * mm, EXACT_DOI)
-    c.setFont("Arial-Bold", 10.5)
-    c.drawString(40 * mm, height - 177 * mm, "Version")
-    c.setFont("Arial", 10.5)
-    c.drawString(89 * mm, height - 177 * mm, VERSION)
+    c.drawString(89 * mm, height - 161 * mm, VERSION)
     c.setFillColor(colors.HexColor("#DCE8F3"))
     c.setFont("Arial", 9.5)
     c.drawCentredString(
@@ -890,11 +878,9 @@ def merge_reader(front_pages: int, diplomatic_pages: int, supplement_pages: int)
     writer.add_metadata(
         {
             "/Title": "Évariste Galois — Œuvres mathématiques (1897) : transcription diplomatique, corrections et notes critiques",
-            "/Author": "Galois, Évariste; Manuscript Typesetting Project with OpenAI Codex",
+            "/Author": "Galois, Évariste; Manuscript Typesetting Project with OpenAI Codex (reasoning effort ultra)",
             "/Subject": "Transcription diplomatique française fidèle à la source, accompagnée de corrections et de notes critiques distinctes",
             "/Keywords": "Évariste Galois, Œuvres mathématiques, transcription diplomatique, notes critiques, édition critique, théorie de Galois",
-            "/DOI": EXACT_DOI,
-            "/ConceptDOI": CONCEPT_DOI,
         }
     )
     writer.add_outline_item("Identité de la publication", 0)
@@ -946,7 +932,7 @@ def merge_reader(front_pages: int, diplomatic_pages: int, supplement_pages: int)
             ),
         )
 
-    # Language and DOI metadata are useful even for offline copies.
+    # Language metadata is useful even for offline copies.
     root = writer._root_object
     root[NameObject("/Lang")] = TextStringObject("fr")
     with FINAL_PDF.open("wb") as handle:
