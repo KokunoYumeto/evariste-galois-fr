@@ -16,8 +16,7 @@ extrait, boîtes de page et rendu pixel par pixel).
 
 ## État
 
-La transcription est complète. Des erreurs peuvent subsister ; trois lectures d'images de la page de titre et des
-portraits restent ouvertes ([evidence/UNRESOLVED_ITEMS.tsv](evidence/UNRESOLVED_ITEMS.tsv)).
+Les [mentions du portrait et la devise de l’éditeur](evidence/PORTRAIT_ET_DEVISE.md) se lisent grâce à deux autres exemplaires de 1897. L’origine de la seconde image du portrait, à la vue 21, demeure incertaine. Les deux vues sont conservées.
 
 ## Traduction anglaise
 
