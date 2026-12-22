@@ -1,0 +1,2522 @@
+% Évariste Galois, Œuvres mathématiques, Paris 1897. English translation.
+% AI translation by OpenAI GPT-5.6 Sol at reasoning effort ultra, August 2026. The formulas follow the French text (see french.tex for its makers).
+% Read whole against the French and corrected by Claude Opus 5.6 at effort max, 22 December 2026.
+\selectlanguage{english}\frenchspacing
+\PaperStart{1}{1}{Title and portrait}
+\NFolio{G}{i}\HalfTitle{MATHEMATICAL}{WORKS}{OF ÉVARISTE GALOIS.}
+\NFolio{G}{ii}\PrinterLine{}{Paris. --- Printing House of GAUTHIER-VILLARS ET FILS,}{55, quai des Grands-Augustins.}
+\Portrait{Photogravure by Dujardin}{Printed by Ch.~Wittmann}{E. GALOIS}
+\NFolio{G}{iii}\TitlePage
+{MATHEMATICAL}
+{WORKS}
+{OF ÉVARISTE GALOIS,}
+{PUBLISHED\\ UNDER THE AUSPICES OF THE MATHEMATICAL SOCIETY OF FRANCE,}
+{WITH AN INTRODUCTION}
+{BY}
+{\textsc{M.~Émile} PICARD,\\ {\small MEMBER OF THE INSTITUTE.}}
+{PARIS,\\ {\small GAUTHIER-VILLARS ET FILS, PRINTERS AND BOOKSELLERS\\ TO THE BUREAU DES LONGITUDES AND THE ÉCOLE POLYTECHNIQUE,\\ 55, Quai des Grands-Augustins.}}
+{1897\\ {\small (All rights reserved.)}}
+
+\PaperStart{2}{1}{Introduction}
+\NFolio{G}{v}\PTitle{Introduction.}{}{}
+
+The works of Galois were, as is well known, published in 1846 by Liouville in the \emph{Journal de Mathématiques}. It was regrettable
+that the works of the great geometer could not be obtained as a separate volume;
+the Mathematical Society therefore decided to have Galois's memoirs reprinted.
+This edition conforms to the preceding one; only the notice placed by Liouville
+at the beginning of the publication has been omitted.
+
+A study of Galois's life, apparently definitive, has just been published by
+M.~Paul Dupuy in the \emph{Annales de l'École Normale supérieure} (1896).
+Among the earlier documents concerning Galois's life, mention must be made of
+the obituary notice devoted to him by his friend Auguste Chevalier in the
+\emph{Revue encyclopédique} (September 1832), and of an article published in
+the \emph{Magasin pittoresque} in 1848. Évariste Galois was born at
+Bourg-la-Reine, near Paris, on 25 October 1811; he left his father's home in
+1823 to enter the fourth class at the Collège Louis-le-Grand. From the age of
+fifteen his extraordinary aptitude for the mathematical sciences began to
+show itself. Elementary algebra books did not satisfy him, and he acquired
+his algebraic education from Lagrange's classic works. It appears that by the
+age of seventeen Galois had already obtained results of the highest importance
+concerning the theory of algebraic equations. We can do no more than
+\NFolio{G}{vi}conjecture about the course of his ideas, since the two memoirs he submitted
+to the Academy of Sciences were lost. One thing, however, is certain: at the
+beginning of 1830 he possessed his general principles, as is shown by the
+summary of a memoir on the algebraic solution of equations in the
+\emph{Bulletin de Férussac}. It states a series of results that are plainly
+nothing but applications of a general theory. This short article is the most important
+one published by Galois himself, for the fundamental memoir on algebra found
+among his papers was not printed until 1846.
+
+M.~Dupuy's article contains information of great interest about Galois's life.
+It is unlikely that new documents will now be added to those we possess. After
+twice failing the entrance examination for the École Polytechnique, Galois
+entered the École Normale in 1829 and was compelled to leave it the following
+year. During the last year of his life he devoted himself entirely to politics,
+spent several months behind the bars of Sainte-Pélagie, and, mortally wounded
+in a duel, died on 31 May 1832. Confronted with a life so short and so troubled,
+our admiration redoubles for the prodigious genius who left so deep a mark on
+science. Precocious achievement is not rare among great geometers, but Galois's
+case is remarkable above all others. Alas, the unhappy young man seems to have
+paid a bitter price for his genius. As his brilliant mathematical faculties
+develop, his formerly cheerful and open character
+darkens, and the consciousness of his immense superiority gives rise to
+excessive pride. This caused the disappointments that so strongly affected his
+career, the first being his failure at the École Polytechnique. His examination
+at that
+\NFolio{G}{vii}school has left memories behind. Without going as far as legend would have us go,
+let us say only that Galois refused to answer a question, which he considered
+ridiculous, about the arithmetic theory of logarithms. Nor can there be any
+doubt that he was unwilling to provide the explanations of his work requested
+by the mathematicians with whom he came into contact---explanations made
+necessary by the hurried composition of his memoirs. It is therefore easy to
+understand why his merit was not recognized by his contemporaries. Liouville
+did not succeed without difficulty in grasping the sequence of Galois's ideas,
+and numerous commentators were still needed to fill gaps remaining in more
+than one proof and to bring the great geometer's theories to the degree of
+simplicity they are capable of assuming today.
+
+The theory of equations owes considerable advances to Lagrange, Gauss, and
+Abel, but none of them succeeded in bringing to light the fundamental element
+on which all the properties of an equation depend. That glory was reserved for
+Galois, who showed that every algebraic equation has a corresponding group of
+substitutions in which the equation's essential characteristics are reflected.
+In algebra, group theory had previously been the subject of many investigations,
+mostly by Cauchy, who had already introduced certain elements of classification.
+Galois's study of the theory of equations showed him the importance of the
+notion of an \Example{44}invariant subgroup of a given group. He was thus led to divide
+groups into \Example{22}simple and composite groups, a fundamental distinction which in
+fact extends far beyond algebra to the concept of groups of operations in its
+broadest sense.
+
+For general theories to acquire in science a
+\NFolio{G}{viii}permanent right of citizenship, they usually need to be illustrated by
+particular applications. In several fields such applications are not always
+easy to find, and one could cite more than one theory in modern mathematics
+confined, if I may say so, within its excessive generality. From the artistic
+point of view, which plays a vital role in pure mathematics, nothing is more
+satisfying than the development of these great theories; nevertheless,
+thoughtful minds regret this tendency, which may have its dangers. No such
+regret can be expressed in Galois's case. From the beginning, the algebraic
+solution of equations provided him with a particular field of application in
+which many geometers later followed him, foremost among them M.~Camille Jordan.
+
+Galois's work on algebraic equations made his name famous, but he appears to
+have made discoveries in analysis that were at least as important. In his
+letter to Auguste Chevalier, written on the eve of his death and constituting a
+kind of scientific testament, Galois speaks of a memoir that could be composed
+from his researches on integrals. We know of those researches only what he
+says in this letter. Several points in some of Galois's statements remain
+obscure; nevertheless, one can form an exact idea of some of the results he
+had reached in the theory of integrals of algebraic functions. One thereby
+becomes convinced that he possessed the most essential results concerning
+\Example{26}Abelian integrals that Riemann was to obtain twenty-five years later. It is
+with astonishment that we see Galois speak of the \Example{35}periods of an Abelian
+integral associated with an arbitrary algebraic function. For hyperelliptic
+integrals we have no difficulty understanding what he means by \emph{period},
+but the general case is different, and
+\NFolio{G}{ix}one is almost tempted to suppose that Galois had at least glimpsed certain
+notions concerning functions of a complex variable that were not to be
+developed until several years after his death. The statements are precise:
+the illustrious author classifies Abelian integrals into three kinds and
+asserts that, if $n$ denotes the number of linearly independent \Example{27}integrals of
+the first kind, there will be $2n$ periods. The theorem on \Example{29}the interchange
+of parameter and argument in \Example{28}integrals of the third kind is clearly
+indicated, as are the relations among the periods of Abelian integrals. Galois
+also speaks of a generalization of Legendre's classical equation involving
+the periods of elliptic integrals, a generalization that had probably led him
+to the important relations since discovered by Weierstrass and M.~Fuchs. We
+have said enough to show the scope of Galois's discoveries in analysis. Had a
+few more years been granted him to develop his ideas in this direction, he
+would have been Abel's glorious successor and would have constructed, in its
+essential parts, the theory of algebraic functions of one variable as we know
+it today. Galois's reflections extended still farther. He ends his letter by
+speaking of applying the \Example{49}theory of ambiguity to transcendental analysis. One
+can roughly guess what he means, and in this field, which, as he says, is
+immense, many discoveries still remain to be made even today.
+
+It is not without emotion that one finishes reading the scientific testament
+of this twenty-year-old, written on the eve of the day when he was to disappear
+in an obscure quarrel. His death was an immense loss to science. Had Galois
+lived, his influence would have greatly modi\NFolio{G}{x}fied the direction of mathematical research in our country. I shall not risk
+hazardous comparisons: Galois undoubtedly has equals among the great
+mathematicians of this century; none surpasses him in the originality and
+depth of his conceptions.
+
+\Signed{\textsc{Émile Picard,}\\ President of the Mathematical Society of France.}
+
+\Orn
+
+\WorkHead{\NFolio{G}{1}}{Mathematical}{works}{of Évariste Galois.}
+\Division{I. --- Articles published by Galois.}{}
+\PaperStart{3}{2}{Proof of a Theorem on Periodic Continued Fractions}
+\PTitle{Proof of a Theorem on Periodic Continued Fractions}{Volume XIX of M.~Gergonne's \emph{Annales de Mathématiques}, page 294 (1828--1829). Galois was then a pupil at the Collège Louis-le-Grand. \textsc{(J.~Liouville.)}}{}
+
+It is known that if, by Lagrange's method, one expands one root of a quadratic
+equation as a continued fraction, that \Example{17}continued fraction will be periodic.
+The same is true of one root of an equation of arbitrary degree if that root
+is a root of a rational quadratic factor of the left-hand side of the given
+equation; in that case the equation will have at least one other root that is
+also periodic. In either case the continued fraction may \Example{24}be immediately
+periodic or not imme\NFolio{G}{2}diately periodic; but in the latter case there will at least be one \Example{50}transformed
+equation having a root that is immediately periodic.
+
+Now, when an equation has two periodic roots belonging to the same rational
+quadratic factor, and one of them is immediately periodic, there is a rather
+singular relation between these two roots which appears not to have been
+noticed before and which may be expressed by the following theorem:
+
+\textsc{Theorem.} --- \emph{If one root of an equation of arbitrary
+degree is an immediately periodic continued fraction, the equation must have
+another root, likewise periodic, obtained by dividing negative unity by the
+same periodic continued fraction written in reverse order.}
+
+\emph{Proof.} --- To fix ideas, let us take \Example{34}periods of only four terms,
+for the uniform course of the calculation shows that the same would hold if
+we admitted a larger number. Let one root of an equation of arbitrary degree
+be expressed as follows:
+\[
+x=a+\Kp{b,c,d,a,b,c,d}{;}
+\]
+the quadratic equation to which this root belongs, and which consequently
+contains its conjugate, will be
+\[
+x=a+\Kf{b,c,d}{x}{;}
+\]
+\NFolio{G}{3}and from this we successively obtain
+\begin{align*}
+a-x&=-\Kf{b,c,d}{x}{,}&\qquad\frac{1}{a-x}&=-b+\Kf{c,d}{x}{,}\\
+b+\frac{1}{a-x}&=-\Kf{c,d}{x}{,}&\Kf{b}{a-x}{}&=-c+\Kf{d}{x}{,}\\
+c+\Kf{b}{a-x}{}&=-\Kf{d}{x}{,}&\Kf{c,b}{a-x}{}&=-d+\frac{1}{x},\\
+d+\Kf{c,b}{a-x}{}&=-\frac{1}{x};&\Kf{d,c,b}{a-x}{}&=-x,
+\end{align*}
+that is,
+\[
+x=-\Kf{d,c,b}{a-x}{;}
+\]
+this is therefore still the quadratic equation that gives the two roots in question.
+But by repeatedly substituting for $x$ on its right-hand side that same
+right-hand side, which is indeed its value, it gives
+\[
+x=-\Kp{d,c,b,a,d,c,b,a}{;}
+\]
+this is therefore the other value of $x$ given by the equation; as one sees,
+it equals $-1$ divided by the first value written in reverse order.
+
+\NFolio{G}{4}In the preceding argument we supposed that the given root was greater than
+unity; but if we had
+\[
+x=\Kp{a,b,c,d,a,b,c,d}{,}
+\]
+we would conclude, for one value of $\dfrac{1}{x}$,
+\[
+\frac{1}{x}=a+\Kp{b,c,d,a,b,c,d}{;}
+\]
+the other value of $\dfrac{1}{x}$ would therefore, by the preceding argument, be
+\[
+\frac{1}{x}=-\Kp{d,c,b,a,d,c,b,a}{,}
+\]
+whence, for the other value of $x$, we would obtain
+\[
+x=-d+\Kp{c,b,a,d,c,b,a}{}
+\]
+\NFolio{G}{5}or
+\[
+x=-1:\Kp{d,c,b,a,d,c,b,a}{;}
+\]
+which falls exactly under our theorem.
+
+Let $A$ be any immediately periodic continued fraction, and let $B$ be the
+continued fraction obtained by reversing its period; we see that, if one root of an equation
+is $x=A$, it must have another root $x=-\dfrac{1}{B}$. Now, if $A$ is positive
+and greater than unity, $-\dfrac{1}{B}$ will be negative and lie between $0$
+and $-1$; conversely, if $A$ is negative and lies between $0$ and $-1$,
+$-\dfrac{1}{B}$ will be positive and greater than unity. Thus, when one root
+of a quadratic equation is an immediately periodic continued fraction greater
+than unity, the other must lie between $0$ and $-1$; conversely, if one lies
+between $0$ and $-1$, the other must be positive and greater than unity.
+
+Conversely, one can prove that if one of the two roots of a quadratic equation
+is positive and greater than unity while the other lies between $0$ and $-1$,
+then those roots can be expressed as immediately periodic continued fractions.
+Indeed, continue to let $A$ be any positive immediately periodic continued
+fraction greater than unity, and let $B$ be the immediately periodic continued
+fraction obtained by reversing its period; like $A$, it too will be positive
+and greater than unity. The first root of the given equation cannot have the form
+\[
+  x = p + \frac{1}{A},
+\]
+\NFolio{G}{6}for then, by our theorem, the second would have to be
+\[
+  x = a\Sic{ap} + \frac{1}{-\dfrac{1}{B}}
+    = a\Sic{ap} - B;
+\]
+now $a\Sic{ap} - B$ could not lie between $0$ and
+$1\Sic{moins1}$ unless the integer part of $B$ were equal to
+$p$, in which case the first value would be immediately periodic. Nor could
+the first value of $x$ be $x=p+\dfrac{1}{q+\dfrac{1}{A}}$, for then the other
+would be
+\[
+  x = p + \frac{1}{q - B} \qquad \text{or} \qquad
+  x = p - \frac{1}{B - q};
+\]
+now, for this value to lie between $0$ and $-1$, it would first be necessary
+that $\dfrac{1}{B-q}$ equal $p$ plus a fraction. Hence $B-q$ would have to be
+less than unity, requiring $B$ to equal $q$ plus a fraction. Thus $q$ and $p$
+would have to equal, respectively, the first two terms of the period belonging
+to $B$, or the last two terms of the period belonging to $A$. Contrary to the
+hypothesis, the value $x=p+\dfrac{1}{q+\dfrac{1}{A}}$ would therefore be
+immediately periodic. An analogous argument would prove that the periods
+cannot be preceded by a larger number of terms not belonging to them.
+
+Thus, when treating a \Example{11}numerical equation by Lagrange's method, we may be sure
+that no periodic roots are to be expected until we encounter a transformed
+equation having at least one positive root greater than unity and another
+lying between $0$ and $-1$. If the root being pursued is indeed periodic,
+its period will begin no later than at this transformed equation.
+
+If one root of a quadratic equation is not only immediately periodic but also
+symmetric---that is, if terms equally distant from the ends of the period are
+equal---then $B=A$; consequently the two roots
+\NFolio{G}{7}will be $A$ and $-\dfrac{1}{A}$, and the equation will therefore be
+\[
+Ax^{2} - (A^{2}-1)x - A = 0.
+\]
+Conversely, every quadratic equation of the form
+\[
+ax^{2} - bx - a = 0
+\]
+has roots that are both immediately periodic and symmetric. Indeed, substituting
+in turn infinity and $-1$ for $x$ gives positive results, whereas substituting
+$x=1$ and $x=0$ gives negative results. We first see that the equation has one
+positive root greater than unity and one negative root between $0$ and $-1$,
+and hence that these roots are immediately periodic. Moreover, the equation
+does not change when $x$ is replaced by $-\dfrac{1}{x}$. Thus, if $A$ is one
+of its roots, the other is $-\dfrac{1}{A}$, so in this case $B=A$.
+
+Let us apply these general results to the quadratic equation
+\[
+3x^{2} - 16x + 18 = 0;
+\]
+we first find that it has a positive root between $3$ and $4$. Setting
+\[
+x = 3 + \frac{1}{y},
+\]
+we obtain the transformed equation
+\[
+3y^{2} - 2y - 3 = 0,
+\]
+whose form tells us that the values of $y$ are both immediately periodic and
+symmetric. Indeed, setting successively
+\[
+y = 1 + \frac{1}{z}, \qquad
+z = 2 + \frac{1}{t}, \qquad
+t = 1 + \frac{1}{u},
+\]
+we obtain the transformed equations
+\[
+2z^{2} - 4z - 3 = 0, \qquad
+3t^{2} - 4t - 2 = 0, \qquad
+3u^{2} - 2u - 3 = 0.
+\]
+The identity of the equations in $u$ and $y$ proves that the positive value
+\NFolio{G}{8}of $y$ is
+\[
+y=1+\Kp{2,1,1,2,1}{;}
+\]
+its negative value will therefore be
+\[
+y=-\Kp{1,2,1,1,2,1}{;}
+\]
+the two values of $x$ will therefore be
+\[
+x=3+\Kp{1,2,1,1,2,1}{,}\qquad
+x=3-\Sic{x3}\Kp{1,2,1,1,2,1}{,}
+\]
+the latter of which, by the familiar formula
+\[
+p-\frac{1}{q}=p-1+\Kf{1}{q-1}{,}
+\]
+becomes
+\[
+x=1+\Kp{1,1,1,1,2,1,1,2,1}{.}
+\]
+\Orn
+
+\PaperStart{4}{2}{Notes on Some Points in Analysis}
+\NFolio{G}{9}\PTitle{Notes on Some Points in Analysis}{M.~Gergonne's \emph{Annales de Mathématiques}, volume XXI, page 182 (1830--1831). Owing to a printing error, it reads \emph{Galais, student at the École Normale}, instead of \emph{Galois}. \textsc{(J.~Liouville.)}}{}
+
+\HEAD{§~I. --- Proof of a theorem of analysis.}
+
+\textsc{Theorem.} --- \emph{Let $Fx$ and $\mathrm{f}x$ be any two given functions;
+for all $x$ and $h$ we shall have}
+\[
+\frac{F(x+h)-Fx}{\mathrm{f}(x+h)-\mathrm{f}x}=\varphi(k),
+\]
+\emph{where $\varphi$ is a determinate function and $k$ is a quantity between
+$x$ and $x+h$.}
+
+\emph{Proof.} --- Indeed, set
+\[
+\frac{F(x+h)-Fx}{\mathrm{f}(x+h)-\mathrm{f}x}=P;
+\]
+from which we obtain
+\[
+F(x+h)-P\mathrm{f}(x+h)=Fx-P\mathrm{f}x;
+\]
+which shows that the function $Fx-P\mathrm{f}x$ does not change when $x$ is replaced by
+$x+h$. It follows that, unless it remains constant between these limits---which
+could occur only in special cases---this function will have one or more maxima
+and minima between $x$ and $x+h$. Let $k$ be the
+value of $x$ corresponding to one of them. We shall plainly have
+$k=\psi(P)$, where $\psi$ is a determinate function; hence we must also have
+$P=\varphi(k)$, where $\varphi$ is another likewise determinate function;
+this proves the theorem.
+
+From this we may conclude, as a corollary, that the quantity
+\[
+\operatorname{lim.}\frac{F(x+h)-Fx}{\mathrm{f}(x+h)-\mathrm{f}x}=\varphi(x),
+\]
+for $h=0$, is necessarily a function of $x$, which
+proves, \emph{a priori}, the existence of derived functions.
+
+\HEAD{\NFolio{G}{10}§~II. --- Radius of curvature of curves in space.}
+
+The radius of curvature of a curve at any one of its points $M$ is the
+perpendicular drawn from that point to the intersection of the normal plane at
+$M$ with the consecutive normal plane, as is readily verified by geometric
+considerations.
+
+This being granted, let $(x,y,z)$ be a point of the curve; it is known that the
+normal plane at this point has the equation
+\[
+\tag{N}
+(X-x)\dfrac{dx}{ds}+(Y-y)\dfrac{dy}{ds}+(Z-z)\dfrac{dz}{ds}=0,
+\]
+where $X$, $Y$, and $Z$ denote the running coordinates. The intersection of
+this normal plane with the consecutive normal plane is given by this equation
+together with the following one:
+\[
+\tag{I}
+(X-x)\dfrac{d.\left(\dfrac{dx}{ds}\right)}{ds}
+ +(Y-y)\dfrac{d.\left(\dfrac{dy}{ds}\right)}{ds}
+ +(Z-z)\dfrac{d.\left(\dfrac{dz}{ds}\right)}{ds}=1,
+\]
+since
+\[
+\left(\frac{dx}{ds}\right)^2+
+\left(\frac{dy}{ds}\right)^2+
+\left(\frac{dz}{ds}\right)^2=1.
+\]
+Now it is easy to see that plane (I) is perpendicular to plane (N), because
+\[
+\frac{dx}{ds}\,d.\left(\frac{dx}{ds}\right)+
+\frac{dy}{ds}\,d.\left(\frac{dy}{ds}\right)+
+\frac{dz}{ds}\,d.\left(\frac{dz}{ds}\right)=0;
+\]
+hence the perpendicular drawn from $(x,y,z)$ to the intersection of planes
+(N) and (I) is simply the perpendicular drawn from the same point to plane
+(I). The radius of curvature is therefore the perpendicular drawn from
+$(x,y,z)$ to plane (I). This observation yields, very simply, the known
+theorems concerning the radii of curvature of curves in space.
+
+\Orn
+
+\PaperStart{5}{2}{Analysis of a Memoir on the Algebraic Solution of Equations}
+\NFolio{G}{11}\PTitle{Analysis of a Memoir on the Algebraic Solution of Equations}{M.~Férussac's \emph{Bulletin des Sciences mathématiques}, vol.~XIII, p.~271 (1830, April issue). \textsc{(J.~Liouville.)}}{}
+
+\Example{10}Equations are called nonprimitive when, being, for example, of
+degree $mn$, they decompose into $m$ factors of degree $n$ by means
+of a single equation of degree $m$. These are M.~Gauss's equations.
+Primitive equations are those that admit no such simplification. With
+regard to primitive equations, I have obtained the following results:
+
+\Ord{1} For an equation of prime degree \Example{43}to be solvable by
+radicals, it is necessary and sufficient that, once any two of its roots
+are known, the others can be deduced rationally from them.
+
+\Ord{2} For \Example{12}a primitive equation of degree $m$ to be solvable
+by radicals, it is necessary that $m=p^{\nu}$, where $p$ is a prime number.
+
+\Ord{3} Apart from the cases mentioned below, for a
+primitive equation of degree $p^{\nu}$ to be solvable by radicals, it is
+necessary that, once any two of its roots are known, the others can be
+deduced rationally from them.
+
+The following very special cases escape the preceding rule:
+
+\Ord{1} The case $m=p^{\nu}=9$, $=25$;
+
+\Ord{2} The case $m=p^{\nu}=4$, and generally the case in which,
+with $a^{\alpha}$ a divisor of $\dfrac{p^{\nu}-1}{p-1}$, $a$ is prime and one has
+\[
+\frac{p^{\nu}-1}{a^{\alpha}(p-1)}\,\nu=p\quad(\mathrm{mod.}\ a^{\alpha}).
+\]
+These cases nevertheless depart very little from the general rule.
+
+When $m=9$, $=25$, the equation must be of the type of those that
+determine the trisection and quintisection of elliptic functions.
+
+\NFolio{G}{12}In the second case it will always be necessary that, once two of the
+roots are known, the others can be deduced from them, at least by means
+of as many radicals of degree $p$ as there are divisors $a^{\alpha}$ of
+$\dfrac{p^{\nu}-1}{p-1}$ that satisfy
+\[
+\frac{p^{\nu}-1}{a^{\alpha}(p-1)}\,\nu=p\quad(\mathrm{mod.}\ a^{\alpha}),\qquad a\text{ prime}.
+\]
+
+All these propositions were deduced from the theory of permutations.
+
+Here are further results that follow from my theory.
+
+\Ord{1} Let $k$ be \Example{32}the modulus of an elliptic function and $p$ a
+given prime number $>3$. For the equation of degree $p+1$ that gives the
+various moduli of the functions transformed with respect to the number
+$p$ to be solvable by radicals, \emph{it is necessary} that one of two things
+hold: either one of the roots is known rationally, or all the roots are
+rational functions of one another. It is of course understood that
+only particular values of the modulus $k$ are at issue here. It is clear
+that this does not hold in general. This rule does not hold for $p=5$.
+
+\Ord{2} It is remarkable that the general modular equation of
+the sixth degree corresponding to the number $5$ can be reduced to one
+of the fifth degree of which it is \Example{40}the reduced equation.
+By contrast, in higher degrees the modular equations cannot
+be reduced in degree\Fn{This assertion is not entirely accurate, as Galois himself warns
+in his Letter to M.~Auguste Chevalier, which appears below. Speaking generally
+of the article reproduced here, he says: ``The condition I gave in the
+\emph{Bulletin de Férussac} for solvability by radicals is too restrictive;
+there are few exceptions, but there are some.'' As for modular equations in
+particular, he declares that the reduction from degree $p+1$ to degree $p$ is
+possible not only for $p=5$, but also for $p=7$ and $p=11$; he nevertheless
+maintains its impossibility for $p>11$. \textsc{(J.~Liouville.)}}.
+
+\Orn
+
+\PaperStart{6}{2}{Note on the Solution of Numerical Equations}
+\NFolio{G}{13}\PTitle{Note on the Solution of Numerical Equations}{M.~Férussac's \emph{Bulletin des Sciences mathématiques}, vol.~XIII, p.~413 (1830, June issue). \textsc{(J.~Liouville.)}}{}
+
+M.~Legendre was the first to observe that, when an algebraic equation
+was put in the form
+\[
+\varphi x=x,
+\]
+where $\varphi x$ is a function of $x$ that increases continually with
+$x$, it was easy to find the root of this equation immediately below
+a given number $a$ if $\varphi a<a$, and the root immediately above $a$
+if $\varphi a>a$.
+
+To prove this, construct the curve $y=\varphi x$ and the line $y=x$.
+Take an abscissa equal to $a$, and suppose, to fix ideas, that
+$\varphi a>a$. I say that it will be easy to obtain the root immediately
+above $a$. Indeed, the roots of the equation $\varphi x=x$ are simply
+the abscissas of the points where the line and the curve intersect, and
+it is clear that one will approach the nearest point of intersection by
+replacing the abscissa $a$ with the abscissa $\varphi a$. A still closer
+value will be obtained by taking $\varphi\varphi a$, then
+$\varphi\varphi\varphi a$, and so on.
+
+Let $Fx=0$ be a given equation of degree $n$, and let $Fx=X-Y$,
+where $X$ and $Y$ contain only positive terms. Legendre successively
+puts the equation into these two forms:
+\[
+x=\varphi x=\sqrt[n]{\frac{X}{\left(\dfrac{Y}{x^n}\right)}},
+\qquad
+x=\psi x=\sqrt[n]{\frac{X}{\left(\dfrac{x^n}{Y}\right)}}\Sic{psi13};
+\]
+the two functions $\varphi x$ and $\psi x$ are always, as one sees,
+one greater and the other less than $x$. Thus, with the aid of these two
+functions, one can obtain the two roots of the equation nearest to a
+given number $a$, one above and the other below it.
+
+\NFolio{G}{14}But this method has the disadvantage of requiring the extraction of an
+$n$th root at each operation. Here are two more convenient forms. Let us
+seek a number $k$ such that the function
+\[
+x+\frac{Fx}{kx^n}
+\]
+increases with $x$ when $x>1$. (It is enough, in fact, to know how to
+find the roots of an equation that are greater than unity.)
+
+For the proposed condition we shall have
+\[
+1+\frac{d\,\dfrac{X-Y}{kx^n}}{dx}>0,
+\qquad\text{or}\qquad
+1-\frac{nX-xX'}{kx^{n+1}}+\frac{nY-xY'}{kx^{n+1}}>0;
+\]
+but identically we have
+\[
+nX-xX'>0,\qquad nY-xY'>0;
+\]
+it is therefore enough to set
+\[
+\frac{nX-xX'}{kx^{n+1}}<1\qquad\text{for}\qquad x>1,
+\]
+and for this it is enough to take as $k$ the value of the function
+$nX-xX'$ corresponding to $x=1$.
+
+One similarly finds a number $h$ such that the function
+\[
+x-\frac{Fx}{hx^n}
+\]
+will increase with $x$ when $x>1$, by replacing $Y$ with $X$.
+
+Thus the given equation can be put into either of the forms
+\[
+x=x+\frac{Fx}{kx^n},
+\qquad
+x=x-\frac{Fx}{hx^n},
+\]
+both of which are rational and provide an easy method of solution.
+
+\Orn
+
+\PaperStart{7}{2}{On the Theory of Numbers}
+\NFolio{G}{15}\PTitle{On the Theory of Numbers}{M.~Férussac's \emph{Bulletin des Sciences mathématiques}, vol.~XIII, p.~428 (1830, June issue), with the following note: ``This Memoir forms part of M.~Galois's research on the theory of permutations and algebraic equations.'' \textsc{(J.~Liouville.)}}{}
+
+When one agrees to regard as zero all quantities that, in algebraic
+calculations, are found multiplied by a given prime number $p$, and,
+under this convention, seeks the solutions of an algebraic equation
+$Fx=0$, which M.~Gauss denotes by $Fx\equiv0$, it is customary to
+consider only the integral solutions of such questions. Having been led
+by particular investigations to consider \Example{25}incommensurable solutions, I
+have obtained some results that I believe to be new.
+
+Let there be such an equation or congruence, $Fx=0$, \Example{31}with modulus $p$.
+Suppose first, for greater simplicity, that the congruence in question
+admits no commensurable factor; that is, that one cannot find three
+functions $\varphi x$, $\psi x$, and $\chi x$ such that
+\[
+\varphi x.\psi x=Fx+p.\chi x.
+\]
+In this case the congruence will therefore admit no integral root, nor
+even any incommensurable root of lower degree. The roots of this
+congruence must therefore be regarded as a kind of imaginary symbol,
+since they do not satisfy questions concerning the integers; the use of
+these symbols in calculation will often be as useful as that of the
+imaginary $\sqrt{-1}$ in ordinary analysis.
+
+We shall be concerned with \Example{23}classifying these imaginaries and reducing
+them to the smallest possible number.
+
+Call $i$ one of the roots of the congruence $Fx=0$, which we suppose
+to have degree $\nu$.
+
+Consider the general expression
+\[
+\tag{A}
+a+a_1i+a_2i^2+\ldots+a_{\nu-1}i^{\nu-1},
+\]
+\NFolio{G}{16}where $a$, $a_1$, $a_2$, \ldots, $a_{\nu-1}$ represent integers. When
+these numbers are given all possible values, expression (A) takes
+$p^\nu$ values, which, as I shall show, possess the same properties as
+the natural numbers in the \emph{\Example{42}theory of power residues}.
+
+Of the expressions (A), take only the $p^\nu-1$ values for which $a$,
+$a_1$, $a_2$, \ldots, $a_{\nu-1}$ are not all zero; let $\alpha$ be one
+of these expressions.
+
+If $\alpha$ is raised successively to the second, third, \ldots,
+powers, one obtains a sequence of quantities of the same form [because
+every function of $i$ can be reduced to degree $\nu-1$]. Thus one must
+have $\alpha^n=1$ for some number $n$; let $n$ be the least number for
+which $\alpha^n=1$. There will be a set of $n$ mutually distinct
+expressions,
+\[
+1,\ \alpha,\ \alpha^2,\ \alpha^3,\ \ldots,\ \alpha^{n-1}.
+\]
+Multiply these $n$ quantities by another expression $\beta$ of the same
+form. We obtain another new group of quantities, all different from the
+first and from one another. If the quantities (A) have not been
+exhausted, multiply the powers of $\alpha$ again by a new expression
+$\gamma$, and so on. One thus sees that the number $n$ must divide the
+total number of quantities (A). Since this number is $p^\nu-1$, one sees
+that $n$ divides $p^\nu-1$. It follows further that
+\[
+\alpha^{p^\nu-1}=1,\qquad\text{or}\qquad \alpha^{p^\nu}=\alpha.
+\]
+
+Next one proves, as in the theory of numbers, that there are \Example{38}primitive
+roots $\alpha$ for which precisely $p^\nu-1=n$, and which consequently
+reproduce, on being raised to powers, the entire sequence of the other
+roots.
+
+And any one of these primitive roots will depend only on a congruence
+of degree $\nu$, \Example{3}an \emph{irreducible} congruence; otherwise the equation
+in $i$ would not be irreducible either, because the roots of the
+congruence in $i$ are all powers of the primitive root.
+
+We see here the remarkable consequence that all algebraic quantities
+that can arise in the theory are roots of equations of the form
+\[
+x^{p^\nu}=x.
+\]
+
+\NFolio{G}{17}Stated algebraically, this proposition is as follows: given a function
+$Fx$ and a prime number $p$, one can write
+\[
+fx.Fx=x^{p^\nu}-x+p\varphi x,
+\]
+where $fx$ and $\varphi x$ are \Example{13}rational integral functions, whenever the
+congruence $Fx=0\ (\mathrm{mod.}\ p)$ is irreducible.
+
+If one wishes to obtain all the roots of such a congruence from a single
+one, it is enough to observe that, in general,
+\[
+(Fx)^{p^n}=F\bigl(x^{p^n}\bigr)
+\]
+and consequently, if one root is $x$, the others will be
+\[
+x^p,\ x^{p^2},\ \ldots,\ x^{p^{\nu-1}}\Fm.
+\]
+\Ft{From the fact that the roots of the irreducible congruence of degree $\nu$
+\[
+Fx=0
+\]
+are expressed by the sequence
+\[
+x,\ x^p,\ x^{p^2},\ \ldots,\ x^{p^{\nu-1}},
+\]
+it would be wrong to conclude that these roots are always quantities
+expressible by radicals. Here is an example to the contrary:
+
+The irreducible congruence
+\[
+x^2+x+1=0\pmod 2
+\]
+gives
+\[
+x=\frac{-1+\sqrt{-3}}{2},
+\]
+which reduces to
+\[
+\frac{0}{0}\pmod 2,
+\]
+a formula that tells us nothing.}
+
+It remains to show that, conversely to what we have just said, all the
+roots of the equation or congruence $x^{p^\nu}=x$ depend on a single
+congruence of degree $\nu$.
+
+Indeed, let $i$ be a root of an irreducible congruence such that all the
+roots of the congruence $x^{p^\nu}=x$ are rational functions of $i$ (it
+is clear that this property holds here as it does for ordinary
+equations)\Fn{The general proposition in question can be stated as follows: given an
+algebraic equation, one can find a rational function $\theta$ of all its
+roots such that, conversely, each root is expressed rationally in terms of
+$\theta$. This theorem was known to Abel, as may be seen from the first Part
+of the Memoir left by that celebrated geometer on elliptic functions.}.
+
+\NFolio{G}{18}It is first evident that the degree $\mu$ of the congruence in $i$ cannot
+be less than $\nu$, for otherwise the congruence
+\[
+\tag{$\nu$}
+x^{p^\nu-1}-1=0
+\]
+would have all its roots in common with the congruence
+\[
+x^{p^\mu-1}-1=0,
+\]
+which is absurd, since congruence $(\nu)$ has no equal roots, as one sees
+by taking the derivative of its left-hand side. I now say that $\mu$
+cannot be greater than $\nu$ either.
+
+Indeed, if that were so, all the roots of the congruence
+\[
+x^{p^\mu}=x
+\]
+would have to depend rationally on those of the congruence
+\[
+x^{p^\nu}=x.
+\]
+But it is easy to see that, if
+\[
+i^{p^\nu}=i,
+\]
+every rational function $h=fi$ will also give
+\[
+(fi)^{p^\nu}=f\bigl(i^{p^\nu}\bigr)=fi,\qquad\text{whence}\qquad h^{p^\nu}=h.
+\]
+
+Thus all the roots of the congruence $x^{p^\mu}=x$ would be common
+to it and to the equation $x^{p^\nu}=x$, which is absurd.
+
+We now know, therefore, that all the roots of the equation or
+congruence $x^{p^\nu}=x$ necessarily depend on a \emph{single
+irreducible} congruence of degree $\nu$.
+
+Now, to obtain this irreducible congruence on which the roots of the
+congruence $x^{p^\nu}=x$ depend, the most general method will be first
+to free this congruence of all factors it may have in common with
+congruences of lower degree and of the form
+\[
+x^{p^\mu}=x.
+\]
+
+One will thereby obtain a congruence that must split into irreducible
+congruences of degree $\nu$. And since one knows how to express all the
+roots of each of these irreducible congruences in terms of a single one,
+\NFolio{G}{19}it will be easy to obtain them all by M.~Gauss's method.
+
+Most often, however, it will be easy by trial to find an irreducible
+congruence of a given degree $\nu$, and all the others should be deduced
+from it.
+
+As an example, let $p=7$, $\nu=3$. Let us seek the roots of the
+congruence
+\[
+\tag{1}
+x^{7^3}=x\pmod 7.
+\]
+I observe that the congruence
+\[
+\tag{2}
+i^3=2\pmod 7
+\]
+is irreducible and of degree $3$, and all the roots of congruence (1)
+therefore depend rationally on those of congruence (2), so that all the
+roots of (1) are of the form
+\[
+\tag{3}
+a+a_1i+a_2i^2\qquad\text{or}\qquad
+a+a_1\sqrt[3]{2}+a_2\sqrt[3]{4}.
+\]
+
+We must now find a primitive root; that is, a form of expression (3)
+which, when raised to all powers, gives all the roots of the congruence
+\[
+x^{7^3-1}=1,\qquad\text{namely}\qquad
+x^{2^1.3^2.19}=1\pmod 7,
+\]
+and for this we need only obtain a primitive root of each congruence
+\[
+x^2=1,\qquad x^{3^2}=1,\qquad x^{19}=1.
+\]
+
+The primitive root of the first is $-1$; those of $x^{3^2}-1=0$ are
+given by the equations
+\[
+x^3=2,\qquad x^3=4,
+\]
+so that $i$ is a primitive root of $x^{3^2}=1$.
+
+It remains only to find a root of $x^{19}-1=0$, or rather of
+\[
+\frac{x^{19}-1}{x-1}=0,
+\]
+and for this let us try whether the question can be satisfied
+\NFolio{G}{20}by simply setting $x=a+a_1i$ instead of $a+a_1i+a_2i^2$. We must have
+\[
+(a+a_1i)^{19}=1,
+\]
+which, on expanding by Newton's formula and reducing the powers of
+$a$, $a_1$, and $i$ by the formulas
+\[
+a^{m(p-1)}=1,\qquad a_1^{m(p-1)}=1,
+\qquad i^3=2,
+\]
+reduces to
+\[
+3\bigl[a-a^4a_1^3+(a^5a_1^2+a^2a_1^5)i^2\bigr]=1,
+\]
+whence, on separating,
+\[
+3a-3a^4a_1^3=1,\qquad a^5a_1^2+a^2a_1^5=0.
+\]
+
+These last two equations are satisfied by setting $a=-1$, $a_1=1$.
+Thus
+\[
+-1+i
+\]
+is a primitive root of $x^{19}=1$. Above we found the values $-1$ and
+$i$ as primitive roots of $x^2=1$ and $x^{3^2}=1$; it remains only to
+multiply together the three quantities
+\[
+-1,\qquad i,\qquad -1+i,
+\]
+and the product $i-i^2$ will be a primitive root of the congruence
+\[
+x^{7^3-1}=1.
+\]
+
+Thus here the expression $i-i^2$ has the property that, by raising it
+to all powers, one obtains $7^3-1$ distinct expressions of the form
+\[
+a+a_1i+a_2i^2.
+\]
+
+If we wish to obtain the congruence of least degree on which our
+primitive root depends, we must eliminate $i$ between the two equations
+\[
+i^3=2,\qquad \alpha=i-i^2.
+\]
+We thereby obtain
+\[
+\alpha^3-\alpha+2=0.
+\]
+
+It will be convenient to take as a basis for the imaginaries, and to
+represent by $i$, the root of this equation, so that
+\[
+\tag{$i$}
+i^3-i+2=0,
+\]
+\NFolio{G}{21}and all the imaginaries of the form
+\[
+a+a_1i+a_2i^2,
+\]
+will be obtained by raising $i$ to all powers and reducing by equation
+$(i)$.
+
+The principal advantage of the new theory just presented is that it
+restores to congruences the property (so useful for ordinary equations)
+of admitting exactly as many roots as their degree.
+
+The method for obtaining all these roots will be very simple. First,
+one can always prepare the given congruence $Fx=0$ so
+that it no longer has equal roots, or, in other words, so that it no
+longer has a common factor with $F'x=0$, and the means of doing this is
+evidently the same as for ordinary equations.
+
+Next, to obtain the integral solutions, it will be enough, as M.~Libri
+appears to have been the first to observe, to seek the greatest common
+factor of $Fx=0$ and
+$x^{p-1}=1$.
+
+If one now wishes to obtain the imaginary solutions of the second
+degree, one seeks the greatest common factor of $Fx=0$ and
+$x^{p^2-1}=1$; in general, the solutions of order $\nu$ will be given by the
+greatest common divisor of $Fx=0$ and
+$x^{p^\nu-1}=1$.
+
+It is above all in the theory of permutations, where one constantly
+needs to vary the form of the indices, that consideration of the
+imaginary roots of congruences appears indispensable. It provides a
+simple and easy means of recognizing when a primitive equation is
+solvable by radicals, as I shall try to indicate briefly.
+
+Let $fx=0$ be an algebraic equation of degree $p^\nu$; suppose that the
+$p^\nu$ roots are denoted by $x_k$, with the index $k$ taking the
+$p^\nu$ values determined by the congruence $k^{p^\nu}=k\pmod p$.
+
+Take any rational function $V$ of the $p^\nu$ roots $x_k$. Transform this
+function by replacing the index $k$ everywhere with the index
+$(ak+b)^{p^r}$, where $a$, $b$, and $r$ are arbitrary constants satisfying
+$a^{p^\nu-1}=1$, $b^{p^\nu}=b\pmod p$, and $r$ is an integer.
+
+By giving the constants $a$, $b$, and $r$ all their possible values, one
+obtains in all $p^\nu(p^\nu-1)\nu$ ways of
+\NFolio{G}{22}permuting the roots among themselves by substitutions of the form
+$[x_k,x_{(ak+b)^{p^r}}]$, and under these substitutions the function $V$
+will in general take $p^\nu(p^\nu-1)\nu$ different forms.
+
+Now suppose that the proposed equation $fx=0$ is such that every
+function of the roots \Example{15}invariant under the $p^\nu(p^\nu-1)\nu$
+permutations just constructed thereby has a rational numerical value.
+
+One notes that, under these circumstances, the equation $fx=0$ will be
+solvable by radicals; to reach this conclusion, it is enough to observe
+that the value substituted for $k$ in each index can be written in the
+three forms
+\[
+(ak+b)^{p^r}
+=\bigl[a(k+b^{1}\Sic{b1})\bigr]^{p^r}
+=a'k^{p^r}+b''
+=a'(k+b')^{p^r}.
+\]
+
+Those accustomed to the theory of equations will see this without
+difficulty.
+
+This observation would be of little importance had I not succeeded in
+proving that, conversely, a primitive equation cannot be solvable by
+radicals unless it satisfies the conditions just stated. (I except
+equations of the ninth and twenty-fifth degrees.)
+
+Thus, for each number of the form $p^\nu$, one can form a group of
+permutations such that every function of the roots invariant under these
+permutations must have a rational value whenever the equation of degree
+$p^\nu$ is primitive and solvable by radicals.
+
+Moreover, only equations of such a degree $p^\nu$ are both primitive
+and solvable by radicals.
+
+The general theorem just stated makes precise and develops the
+conditions I gave in the April issue of the \emph{Bulletin}. It gives a
+means of forming a function of the roots whose value will be rational
+whenever the primitive equation of degree $p^\nu$ is solvable by
+radicals, and consequently leads to criteria for the solvability of
+these equations by calculations which, if not practicable, are at least
+possible in theory.
+
+It should be noted that, when $\nu=1$, the various values of $k$ are
+nothing other than the sequence of integers. The
+\NFolio{G}{23}substitutions of the form $(x_k,x_{ak+b})$ will number $p(p-1)$.
+
+The function that, in the case of equations solvable by radicals, must
+have a rational value will in general depend on an equation of degree
+$1.2.3\ldots(p-2)$, to which the rational-root
+method must consequently be applied.
+
+\Orn
+
+\Division{II. --- Posthumous works.}{\NFolio{G}{25}}
+\PaperStart{8}{2}{Letter to Auguste Chevalier}
+\PTitle{Letter to Auguste Chevalier}{Written on the eve of the author's death. (Published in 1832 in the \emph{Revue encyclopédique}, September issue, page 568.) \textsc{(J.~Liouville.)}}{}
+
+My dear friend,
+
+I have done several new things in analysis.
+
+Some concern the theory of equations; others, \Example{14}integral functions.
+
+In the theory of equations, I investigated the cases in which equations
+are solvable by radicals. This gave me occasion to study the theory more
+deeply and to describe all possible transformations of an equation,
+even when it is not solvable by radicals.
+
+Three Memoirs can be made from all this.
+
+The first is written, and, despite what Poisson said of it, I stand by
+it, with the corrections I have made.
+
+The second contains some rather curious applications of the theory of
+equations. Here is a summary of the most important things:
+
+\Ord{1} From Propositions II and III of the first Memoir,
+one sees a great difference between adjoining to an equation one root
+of an auxiliary equation and adjoining all its roots.
+
+In both cases, \Example{2}upon adjunction the \Example{19}group of the equation splits into
+groups such that one passes from one to another by the same
+substitution; but the condition that these groups have the same
+substitutions certainly holds only in the second case. This is called
+\emph{\Example{4}proper decomposition}.
+
+In other words, when a group $G$ contains another group $H$,
+\NFolio{G}{26}the group $G$ can be split into groups, each obtained by applying the
+same substitution to the permutations of $H$, so that
+\[
+G=H+HS+HS'+\ldots.
+\]
+And it can also be divided into groups that all have the same
+substitutions, so that
+\[
+G=H+TH+T'H+\ldots.
+\]
+
+These two kinds of decomposition do not ordinarily coincide. When they
+do coincide, the decomposition is called \emph{proper}.
+
+It is easy to see that, when the group of an equation admits no proper
+decomposition, no matter how the equation is transformed, the groups
+of the transformed equations will always have the same number of
+permutations.
+
+By contrast, when the group of an equation admits a proper
+decomposition, so that it splits into $M$ groups of $N$ permutations,
+one can solve the given equation by means of two equations: one will
+have a group of $M$ permutations, the other one of $N$ permutations.
+
+Thus, when one has exhausted on the group of an equation all possible
+proper decompositions of that group, one arrives at groups that can be
+transformed but whose permutations will always remain equal in number.
+
+If these groups each have a prime number of permutations, the equation
+will be solvable by radicals; otherwise, it will not.
+
+The smallest number of permutations that an \Example{20}indecomposable group can
+have, when this number is not prime, is $5.4.3$.
+
+\Ord{2} The simplest decompositions are those obtained by
+M.~Gauss's method.
+
+Since these decompositions are evident even in the present form of the
+group of the equation, it is unnecessary to dwell long on this subject.
+
+What decompositions can be carried out on an equation that is not
+simplified by M.~Gauss's method?
+
+I have called \emph{primitive} the equations that cannot be simplified
+by M.~Gauss's method; not that these equations are
+\NFolio{G}{27}actually indecomposable, since they may even be solvable by radicals.
+
+As a lemma for the theory of primitive equations solvable by radicals,
+I published in June 1830, in the
+\emph{Bulletin de Férussac}, an analysis
+of the imaginaries in the theory of numbers.
+
+In the attached material\Fn{Galois is speaking of the hitherto unpublished manuscripts that we are
+publishing. \textsc{(J.~Liouville.)}}
+one will find the proof of the following theorems:
+
+\Ord{1} For a primitive equation to be solvable by
+radicals, it must have degree $p^{\nu}$,
+where $p$ is prime.
+
+\Ord{2} All the permutations of such an equation are of
+the form
+\[
+x_{k,l,m,\ldots}\ \big|\
+x_{ak+bl+cm+\ldots+h,\;a'k+b'l+c'm+\ldots+h',\;a''k+\ldots,\ldots},
+\]
+where $k$, $l$, $m$, \ldots\ are $\nu$ indices which, each taking $p$
+values, designate all the roots. The indices are taken modulo $p$; that
+is, the root will be the same when a multiple of $p$ is added to one of
+the indices.
+
+The group obtained by performing all substitutions of this linear form
+contains in all
+\[
+p^{\nu}(p^{\nu}-1)(p^{\nu}-p)\ldots(p^{\nu}-p^{\nu-1})\text{ permutations.}
+\]
+
+It is far from being the case that, in this generality, the corresponding
+equations are solvable by radicals.
+
+The condition I gave in the \emph{Bulletin de Férussac} for an equation
+to be solvable by radicals is too restrictive; there are few exceptions,
+but there are some.
+
+The last application of the theory of equations concerns the \Example{9}modular
+equations of elliptic functions.
+
+It is known that the group of the equation whose roots are the sines of
+the amplitudes of the $p^2-1$ divisions of a period is
+\[
+x_{k,l},\qquad x_{ak+bl,\;ck+dl};
+\]
+consequently, the corresponding modular equation will have the group
+\[
+x_{\frac{k}{l}},\qquad x_{\frac{ak+bl}{ck+dl}},
+\]
+\NFolio{G}{28}in which $\dfrac{k}{l}$ can take the $p+1$ values
+\[
+\infty,\ 0,\ 1,\ 2,\ \ldots,\ p-1.
+\]
+Thus, agreeing that $k$ may be infinite, one can simply write
+\[
+x_k,\qquad x_{\frac{ak+b}{ck+d}}.
+\]
+
+By giving $a$, $b$, $c$, and $d$ all possible values, one obtains
+\[
+(p+1)p(p-1)\text{ permutations.}
+\]
+
+Now this group decomposes \emph{properly} into two groups whose
+substitutions are
+\[
+x_k,\qquad x_{\frac{ak+b}{ck+d}},
+\]
+where $ad-bc$ is a \Example{41}quadratic residue of $p$.
+
+The group thus simplified has
+\[
+(p+1)p\frac{p-1}{2}\text{ permutations.}
+\]
+
+But it is easy to see that it is no longer properly decomposable unless
+$p=2$ or $p=3$.
+
+Thus, however one transforms the equation, its group will always have
+the same number of permutations.
+
+But it is interesting to know whether the degree can be lowered.
+
+First, it cannot be lowered below $p$, since an equation of degree less
+than $p$ cannot have $p$ as a factor in the number of permutations of
+its group.
+
+Let us therefore see whether the equation of degree $p+1$, whose roots
+$x_k$ are designated by giving $k$ all values including infinity, and
+whose group has substitutions
+\[
+x_k,\qquad x_{\frac{ak+b}{ck+d}},
+\]
+with $ad-bc$ a square, can be lowered to degree $p$.
+
+For this, the group must decompose (improperly, of course) into $p$
+groups of $(p+1)\dfrac{p-1}{2}$ permutations each.
+
+\NFolio{G}{29}Let $0$ and $\infty$ be \Example{30}two associated letters in one of these groups.
+The substitutions that leave $0$ and $\infty$ in their places will be of
+the form
+\[
+x_k,\qquad x_{m^2k}.
+\]
+
+Thus, if $M$ is the letter associated with $1$, the letter associated
+with $m^2$ will be $m^2M$. When $M$ is a square, we shall therefore have
+$M^2=1$. But this simplification can occur only for $p=5$.
+
+For $p=7$ one finds a group of $(p+1)\dfrac{p-1}{2}$ permutations in
+which
+\[
+\infty,\ 1,\ 2,\ 4
+\]
+have respectively as their associated letters
+\[
+0,\ 3,\ 6,\ 5.
+\]
+This group has substitutions of the form
+\[
+x_k,\qquad x_{a\frac{k-b}{k-c}},
+\]
+where $b$ is the letter associated with $c$, and $a$ is a letter that is
+a residue or a nonresidue at the same time as $c$.
+
+For $p=11$, the same substitutions hold with the same notation,
+\[
+\infty,\ 1,\ 3,\ 5\Sic{p29five},\ 5,\ 9
+\]
+having respectively as their associated letters
+\[
+0,\ 2,\ 6,\ 8,\ 10,\ 7.
+\]
+
+Thus, for $p=5$, $7$, and $11$, the modular equation is lowered to
+degree $p$.
+
+Strictly speaking, this equation\Sic{p29eq} is not
+possible in the higher cases.
+
+The third Memoir concerns integrals.
+
+It is known that a sum of terms of the same elliptic function always
+reduces to a single term, together with algebraic or logarithmic
+quantities.
+
+There are no other functions for which this property holds.
+
+But entirely similar properties take its place for all integrals of
+algebraic functions.
+
+\NFolio{G}{30}One treats simultaneously all integrals whose differential is a
+function of the variable and of the same irrational function of the
+variable, whether that irrational function is or is not a radical, and
+whether it can or cannot be expressed by radicals.
+
+One finds that the number of distinct periods of the most general
+integral relative to a given irrational function is always even.
+
+Let this number be $2n$; then one has the following theorem:
+
+Any sum of terms reduces to $n$ terms, together with algebraic and
+logarithmic quantities.
+
+Functions of the first kind are those for which the algebraic and
+logarithmic part is zero.
+
+There are $n$ distinct such functions.
+
+Functions of the second kind are those for which the complementary part
+is purely algebraic.
+
+There are $n$ distinct such functions.
+
+One may suppose that the differentials of the other functions are never
+infinite except once, at $x=a$, and, moreover, that their complementary
+part reduces to a single logarithm, $\log P$, where $P$ is an algebraic
+quantity. Denoting these functions by $\Pi(x,a)$, one has the theorem
+\[
+\Pi(x,a)-\Pi(a,x)=\sum \varphi a.\psi x,
+\]
+where $\varphi a$ and $\psi x$ are functions of the first and second kinds.
+
+Calling $\Pi(a)$ and $\psi$ the periods of $\Pi(x,a)$ and $\psi x$
+corresponding to the same circuit of $x$, one deduces
+\[
+\Pi(a)=\sum\psi\times\varphi a.
+\]
+Thus the periods of functions of the third kind are always expressed in
+terms of functions of the first and second kinds.
+
+One may also deduce theorems analogous to Legendre's theorem
+\[
+FE'+EF'-FF'=\frac{\pi}{2}.
+\]
+
+The reduction of functions of the third kind to definite integrals,
+which is M.~Jacobi's finest discovery, is not practicable outside the
+case of elliptic functions.
+
+The multiplication of integral functions by an integer
+\NFolio{G}{31}is always possible, like addition, by means of an equation of degree
+$n$ whose roots are the values to be substituted in the integral to
+obtain the reduced terms.
+
+The equation that gives the division of the periods into $p$ equal
+parts has degree $p^{2n}-1$. Its group has in all
+\[
+(p^{2n}-1)(p^{2n}-p)\ldots(p^{2n}-p^{2n-1})\text{ permutations.}
+\]
+
+The equation that gives the division of a sum of $n$ terms into $p$
+equal parts has degree $p^{2n}$. It is solvable by radicals.
+
+\emph{On transformation.} --- First, by following arguments analogous
+to those Abel recorded in his last Memoir, one can prove that if, in
+the same relation between integrals, one has the two functions
+\[
+\int \Phi(x,X)\,dx,\qquad \int \Psi(y,Y)\,dy,
+\]
+the latter integral having $2n$ periods, one may suppose that $y$ and
+$Y$ are expressed, by means of a single equation of degree $n$, as
+functions of $x$ and $X$.
+
+Accordingly, one may suppose that transformations always take place
+between only two integrals, since, on taking any rational function of
+$y$ and $Y$, one will evidently have
+\[
+\sum\!\int f(y,Y)\,dy=\int F(x,X)\,dx+\text{ an alg. and log. quantity}
+\]
+
+There would be evident reductions in this equation if the integrals on
+the two sides did not both have the same number of periods.
+
+Thus we need compare only integrals that both have the same number of
+periods.
+
+It will be proved that the least degree of irrationality of two such
+integrals cannot be greater for one than for the other.
+
+It will then be shown that one can always transform a given integral
+into another in which one period of the first is divided by the prime
+number $p$, while the other $2n-1$ periods remain the same.
+
+\NFolio{G}{32}It will therefore remain only to compare integrals whose periods are
+the same on both sides and such, consequently, that $n$ terms of one
+are expressed, without any equation other than a single one of degree
+$n$, in terms of those of the other, and conversely. Here we know
+nothing.
+
+You know, my dear Auguste, that these subjects are not the only ones I
+have explored. For some time my principal meditations have been directed
+toward applying the theory of ambiguity to transcendental analysis. The
+question was to see \emph{a priori}, in a relation among transcendental
+quantities or functions, what interchanges could be made, what quantities
+could be substituted for the given quantities, without the relation
+ceasing to hold. This immediately reveals the impossibility of many
+expressions one might seek. But I do not have the time, and my ideas are not yet
+well developed in this immense field.
+
+You will have this Letter printed in the \emph{Revue encyclopédique}.
+
+I have often ventured in my life to put forward propositions of which I
+was not certain; but everything I have written here has been in my mind
+for nearly a year, and it is too much in my interest not to be mistaken
+for anyone to suspect me of stating theorems of which I did not have a
+complete proof.
+
+You will publicly ask Jacobi or Gauss to give their opinion, not on the
+truth, but on the importance of the theorems.
+
+After that, I hope there will be people who find it profitable to
+decipher all this mess.
+
+I embrace you warmly.
+
+\Signed{\textsc{E.~Galois.}}
+
+\Dated{29 May 1832.}
+
+\Orn
+
+\PaperStart{9}{2}{Memoir on the Conditions for the Solvability of Equations by Radicals}
+\NFolio{G}{33}\PTitle{Memoir on the Conditions for the Solvability of Equations by Radicals}{This Memoir and the one following it were found among Galois's papers and
+were first published in 1846 by Liouville, who prefaced them with the following
+note:
+
+``When they inserted in their periodical the letter just read, the editors of the
+\emph{Revue encyclopédique} announced that they would soon publish the manuscripts
+left by Galois. But this promise was not kept. M.~Auguste Chevalier
+had nevertheless prepared the work. He has given it to us, and in the sheets that
+follow one will find:
+
+``\Ord{1} A complete Memoir on the conditions for the solvability of equations by
+radicals, with the application to equations of prime degree;
+
+``\Ord{2} A fragment of a second Memoir in which Galois treats the general theory
+of equations that he calls \emph{primitive}.
+
+``We have retained most of the notes that M.~Auguste Chevalier appended to the
+Memoirs just mentioned. These notes are all marked with the initials A.~Ch. The
+unsigned notes are by Galois himself.
+
+``We shall complete this publication with a few other pieces extracted from
+Galois's papers which, though not of great importance, may nevertheless still
+be read with interest by geometers.''
+
+The extracts mentioned by Liouville in the last sentence of this note were never
+published.}{}
+
+The accompanying Memoir\Fn{I thought it appropriate to place at the head of this Memoir the preface about to
+be read, although I found it crossed out in the manuscript. \textsc{(A.~Ch.)}} is extracted from a work that I had
+the honor of presenting to the Academy a year ago. Since that work was not
+understood and the propositions it contains were called into question, I have
+had to content myself with giving, in synthetic form, the general principles
+and a \emph{single} application of my theory. I beg my judges at least to read
+these few pages attentively.
+
+Here one will find a general \emph{condition satisfied by every equation solvable
+by radicals}, and which, conversely, guarantees solvability. It is applied only to
+\NFolio{G}{34}equations whose degree is a prime number. Here is the theorem yielded by our
+analysis:
+
+\emph{For an equation of prime degree having no commensurable divisors to be
+solvable by radicals, it is \emph{necessary} and \emph{sufficient} that all its roots be
+rational functions of any two of them.}
+
+The other applications of the theory each constitute a separate special
+theory. They also require the use of number theory and of a particular
+algorithm; we reserve them for another occasion. They concern in part the
+modular equations of the theory of elliptic functions, which we prove cannot
+be solved by radicals.
+
+\Dated{16 January 1831.}
+
+\Signed{\textsc{E.~Galois.}}
+
+\HEAD{Principles.}
+
+I shall begin by establishing a few definitions and a sequence of lemmas, all
+of which are known.
+
+\emph{Definitions.} --- An equation is called \emph{reducible} when it has rational
+divisors, and \emph{irreducible} otherwise.
+
+Here it is necessary to explain what is meant by the word \emph{rational}, since
+it will occur often.
+
+When the equation has \emph{all} its coefficients numerical and rational, this
+means simply that the equation can be decomposed into factors whose
+coefficients are numerical and rational.
+
+But when the coefficients of an equation are \emph{not all} numerical and
+rational, a rational divisor must then be understood to mean a divisor whose
+coefficients can be expressed as rational functions of the coefficients of the
+given equation.\Sic{p34two}
+
+There is more: one may agree to regard as rational every rational function of
+a certain number of specified quantities assumed to be known \emph{a priori}.
+For example, one may
+\NFolio{G}{35}choose a particular root of an integer and regard every rational function of
+that radical as rational.
+
+When we agree in this way to regard certain quantities as known, we shall say
+that \Example{1}we \emph{adjoin} them to the equation to be solved. We shall say that these
+quantities are \emph{adjoined} to the equation.
+
+This being established, we shall call \emph{rational} every quantity that can be
+expressed as a rational function of the coefficients of the equation and of a
+certain number of quantities \emph{adjoined} to the equation and chosen
+arbitrarily.
+
+When we use \Example{6}auxiliary equations, they will be rational if their coefficients
+are rational in our sense.
+
+It is clear, moreover, that the properties and difficulties of an equation may
+be entirely different according to the quantities adjoined to it. For example,
+adjoining one quantity may make an irreducible equation reducible.
+
+Thus, when one adjoins to the equation
+\[
+\frac{x^{n}-1}{x-1}=0,
+\]
+where $n$ is prime, a root of one of M.~Gauss's auxiliary equations, the
+equation decomposes into factors and consequently becomes reducible.
+
+\Example{45}Substitutions are the \Example{36}passage from one permutation to another.
+
+The permutation from which one starts in order to specify the substitutions is
+entirely arbitrary when functions are concerned, for there is no reason that,
+in a function of several letters, one letter should occupy one position rather
+than another.
+
+Nevertheless, because it is difficult to form the idea of a substitution
+without also forming that of a permutation, we shall frequently use
+permutations in our terminology and shall regard substitutions only as the
+passage from one permutation to another.
+
+When we wish to group substitutions, we shall make them all arise from the same
+permutation.
+
+Since it is always a matter of questions in which the original arrangement of the
+letters has no influence on the groups that we shall consider, one must have the
+same substitutions, whatever
+\NFolio{G}{36}the permutation from which one starts. Thus, if such a group contains the
+substitutions $S$ and $T$, it certainly contains the substitution $ST$.
+
+These are the definitions we thought it necessary to recall.
+
+\textsc{Lemma I.} --- \emph{\Example{8}An irreducible equation cannot have a root in
+common with a rational equation without dividing it.}
+
+For the greatest common divisor of the irreducible equation and the other
+equation will itself be rational; hence, etc.
+
+\textsc{Lemma II.} --- \emph{Given any equation without repeated roots,
+whose roots are $a,b,c,\ldots$, one can always form a function $V$ of the roots
+such that no two values obtained by permuting the roots in
+this function in every possible way are equal.}
+
+For example, one may take
+\[
+V=Aa+Bb+Cc+\ldots,
+\]
+where $A,B,C$ are suitably chosen integers.
+
+\textsc{Lemma III.} --- \emph{When the function $V$ has been chosen as
+indicated in the preceding article, it will have the property that all the
+roots of the given equation can be expressed rationally as functions of $V$.}
+
+Indeed, let
+\[
+V=\varphi(a,b,c,d,\ldots),
+\]
+or
+\[
+V-\varphi(a,b,c,d,\ldots)=0.
+\]
+Multiply together all similar equations obtained by permuting all the letters
+in these equations while leaving only the first fixed; the following
+expression results:
+\[
+\begin{split}
+&[V-\varphi(a,b,c,d,\ldots)]
+[V-\varphi(a,c,b,d,\ldots)]\\
+&\qquad [V-\varphi(a,b,d,c,\ldots)]\ldots,
+\end{split}
+\]
+which is symmetric in $b,c,d,\ldots$ and can therefore be written as a function of
+$a$. We shall thus have an equation of the form
+\[
+F(V,a)=0.
+\]
+\NFolio{G}{37}I now say that the value of $a$ can be obtained from this equation. For this it
+is enough to seek the common solution of this equation and the given equation.
+That solution is their only common one, for one cannot have, for example,
+\[
+F(V,b)=0,
+\]
+with this equation having a common factor with the similar equation; otherwise
+one of the functions $\varphi(a,\ldots)$ would equal one of the functions
+$\varphi(b,\ldots)$, contrary to the hypothesis.
+
+It follows that $a$ can be expressed as a rational function of $V$, and the
+same is true of the other roots.
+
+This proposition\Fn{It is remarkable that this proposition implies that every equation depends on
+an auxiliary equation whose roots are all rational functions of one another,
+for the auxiliary equation in $V$ is such an equation.
+
+This observation is, however, merely curious. An equation having this property
+is not in general easier to solve than any other.} is cited without proof by Abel in the
+posthumous Memoir on elliptic functions.
+
+\textsc{Lemma IV.} --- \emph{Suppose that the equation in $V$ has been
+formed and one of its irreducible factors has been selected, so that $V$ is a
+root of an irreducible equation. Let $V,V',V'',\ldots$ be the roots of this
+irreducible equation. If $a=f(V)$ is one root of the given equation, then
+$f(V')$ will likewise be a root of the given equation.}
+
+Indeed, multiplying together all factors of the form
+$V-\varphi(a,b,c,\ldots,d)$ obtained by making all possible permutations of the
+letters gives a rational equation in $V$, which is necessarily divisible by
+the equation in question; hence $V'$ must be obtained by exchanging the
+letters in the function $V$. Let $F(V,a)=0$ be the equation obtained by
+permuting in $V$ all the letters except the first. We shall then have
+$F(V',b)=0$, where $b$ may equal $a$ but is certainly one of the roots of the
+given equation. Just as the given equation together with $F(V,a)=0$ yielded
+$a=f(V)$, so the given equation together with $F(V',b)=0$ yields $b=f(V')$.
+\HEAD{\NFolio{G}{38}Proposition I.}
+
+\textsc{Theorem.} --- \ItEmph{Let an equation be given whose $m$ roots are
+$a,b,c,\ldots$. There will always be a group of permutations of the letters
+$a,b,c,\ldots$ having the following property:\par
+
+\Ord{1} Every function of the roots invariant\Fn{Here we call invariant not only a function whose form is invariant under
+substitutions of the roots among themselves, but also one whose numerical value
+does not vary under those substitutions. For example, if $Fx=0$ is an equation,
+$Fx$ is a function of the roots that varies under no permutation.
+
+When we say that a function is \Example{39}rationally known, we mean that its numerical
+value can be expressed as a rational function of the coefficients of the
+equation and of the adjoined quantities.} under the substitutions
+of this group is rationally known;\par
+
+\Ord{2} Conversely, every function of the roots that is rationally
+determinable is invariant under the substitutions.\par}
+
+(For algebraic equations, this group is nothing other than the set of the
+$1.2.3\ldots m$ possible permutations of the $m$ letters, since in that case
+only \Example{16}symmetric functions are rationally determinable.)
+
+(For the equation $\dfrac{x^{n}-1}{x-1}=0$, if one sets $a=r$, $b=r^{g}$,
+$c=r^{g^{2}},\ldots$, where $g$ is a primitive root, the group of permutations
+is simply the following:
+\[
+\begin{array}{c}
+abcd\ldots k,\\
+bcd\ldots ka,\\
+cd\ldots kab,\\
+\ldots\ldots\ldots\\
+kabc\ldots i;
+\end{array}
+\]
+in this special case the number of permutations equals the degree of the
+equation, and the same would hold for equations whose roots are all rational
+functions of one another.)
+
+\emph{Proof.} --- Whatever equation is given, one can find a rational function
+$V$ of the roots such that all
+\NFolio{G}{39}the roots are rational functions of $V$. This being established, consider the
+irreducible equation of which $V$ is a root (Lemmas III and IV). Let
+$V,V',V'',\ldots,V^{(n-1)}$ be the roots of this equation.
+
+Let $\varphi V,\varphi_{1}V,\varphi_{2}V,\ldots,\varphi_{m-1}V$ be the roots of
+the given equation.
+
+Write the following $n$ permutations of the roots:
+\[
+\begin{array}{c@{\quad}ccccc}
+(V)&\varphi V&\varphi_{1}V&\varphi_{2}V&\ldots&\varphi_{m-1}V,\\
+(V')&\varphi V'&\varphi_{1}V'&\varphi_{2}V'&\ldots&\varphi_{m-1}V',\\
+(V'')&\varphi V''&\varphi_{1}V''&\varphi_{2}V''&\ldots&\varphi_{m-1}V'',\\
+\ldots&\ldots&\ldots&\ldots&\ldots&\ldots,\\
+(V^{(n-1)})&\varphi V^{(n-1)}&\varphi_{1}V^{(n-1)}&\varphi_{2}V^{(n-1)}&\ldots&\varphi_{m-1}V^{(n-1)}:
+\end{array}
+\]
+I say that this group of permutations has the stated property.
+
+Indeed:
+
+\Ord{1} Every function $F$ of the roots invariant under the
+substitutions of this group can be written $F=\psi V$, and we shall have
+\[
+\psi V=\psi V'=\psi V''=\ldots=\psi V^{(n-1)}.
+\]
+The value of $F$ can therefore be determined rationally.
+
+\Ord{2} Conversely, if a function $F$ is rationally determinable and
+we set $F=\psi V$, we must have
+\[
+\psi V=\psi V'=\psi V''=\ldots=\psi V^{(n-1)},
+\]
+since the equation in $V$ has no commensurable divisor and $V$ satisfies the
+equation $F=\psi V$, with $F$ a rational quantity. Thus the function $F$ will
+necessarily be invariant under the substitutions of the group written above.
+
+Hence this group has the twofold property stated in the proposed theorem. The
+theorem is therefore proved.
+
+We shall call the group in question the \emph{group of the equation}.
+
+\emph{Scholium I.} --- It is clear that, in the group of permutations considered
+here, the arrangement of the letters is immaterial; only the substitutions of
+letters by which one passes from one permutation to another are to be
+considered.
+
+Thus one may choose a first permutation arbitrarily, provided that all the
+other permutations are always derived from it by the same substitutions of
+letters. The new group so formed will plainly have the same properties as the
+first,
+\NFolio{G}{40}since the preceding theorem concerns only the substitutions that can be made
+in the functions.
+
+\emph{Scholium II.} --- The substitutions are independent even of the number of
+roots.
+
+\HEAD{Proposition II.}
+
+\textsc{Theorem}\Fn{In the statement of the theorem, after the words \emph{the root $r$ of an
+irreducible auxiliary equation}, Galois first wrote \emph{of prime degree $p$},
+which he later erased. Likewise, in the proof, instead of $r,r',r'',\ldots$
+\emph{being other values of} $r$, the original wording read $r,r',r'',\ldots$
+\emph{being the various values of} $r$. Finally, the following note by the author is
+found in the margin of the manuscript:
+
+``There is something to complete in this proof. I do not have the time.''
+
+This line was dashed onto the paper very rapidly; that circumstance, together
+with the words ``I do not have the time,'' makes me think that Galois reread his
+Memoir to correct it before going to the dueling ground. \textsc{(A.~Ch.)}}. --- \emph{If one adjoins to a given equation the
+root $r$ of an irreducible auxiliary equation, \Ord{1} one of two things will
+happen: either the group of the equation will remain unchanged, or it will
+split into $p$ groups belonging respectively to the given equation when each
+root of the auxiliary equation is adjoined; \Ord{2} these groups will have the
+remarkable property that one passes from one to another by making the same
+substitution of letters in every permutation of the first.}
+
+\Ord{1} If, after $r$ is adjoined, the equation in $V$ considered above
+remains irreducible, it is clear that the group of the equation will remain
+unchanged. If, on the contrary, it becomes reducible, the equation in $V$ will
+then decompose into $p$ factors, all of the same degree and of the form
+\[
+f(V,r)\times f(V,r')\times f(V,r'')\times\ldots,
+\]
+where $r,r',r'',\ldots$ are other values of $r$. Thus the group of the given
+equation will also decompose into groups, each containing the same number of
+permutations, since each value of $V$ corresponds to a permutation. These
+groups will be respectively
+\NFolio{G}{41}those of the given equation when $r,r',r'',\ldots$ are adjoined successively.
+
+\Ord{2} We saw above that all the values of $V$ were rational functions
+of one another. Accordingly, suppose that, when $V$ is a root of $f(V,r)=0$,
+$F(V)$ is another root; it is clear that, likewise, if $V'$ is a root of
+$f(V,r')=0$, then $F(V')$ will be another, for we shall have
+\[
+f[F(V),r]=\text{a function divisible by }f(V,r).
+\]
+
+Therefore (\emph{Lemma}~1)
+\[
+f[F(V'),r']=\text{a function divisible by }f(V',r').
+\]
+
+This being established, I say that the group relative to $r'$ is obtained by
+making everywhere in the group relative to $r$ one and the same substitution
+of letters.
+
+Indeed, if, for example, we have
+\[
+\varphi_{\mu}F(V)=\varphi_{\nu}(V),
+\]
+then we shall also have (\emph{Lemma I})
+\[
+\varphi_{\mu}F(V')=\varphi_{\nu}(V').
+\]
+Thus, to pass from the permutation $[F(V)]$ to the permutation $[F(V')]$, one
+must make the same substitution as is made in passing from the permutation
+$(V)$ to the permutation $(V')$.
+
+The theorem is therefore proved.
+
+\HEAD{Proposition III.}
+
+\textsc{Theorem.} --- \emph{If \emph{all} the roots of an auxiliary equation are
+adjoined to an equation, the groups considered in Theorem II will have in
+addition the property that the substitutions are the same in each group.}
+
+The proof will be found\Fn{In the manuscript, the statement of the theorem just read is in the margin and
+replaces another that Galois had written with its proof under the same title,
+\emph{Proposition III}. Here is the original text: \textsc{Theorem.} --- \emph{If the equation in $r$ is of the form $r^{p}=A$, and if the $p$th roots of unity are among
+the quantities previously adjoined, the $p$ groups considered in Theorem II
+will have, in addition, this property that the substitutions of letters by
+which one passes from one permutation to another in each group are the same
+for all the groups.} Indeed, in this case it is immaterial whether one adjoins
+this or that value of $r$ to the equation. Consequently, its properties must be
+the same after this or that value is adjoined. Thus its group must be the same
+with respect to substitutions (Proposition I, Scholium). Hence, etc.
+
+All this is carefully erased; the new statement bears the date 1832 and shows,
+by the way it is written, that the author was in an extreme hurry, which
+confirms the assertion I made in the preceding Note. \textsc{(A.~Ch.)}}.
+\NFolio{G}{42}
+
+\HEAD{Proposition IV.}
+
+\textsc{Theorem.} --- \emph{If the \emph{numerical} value of a certain function of
+the roots is adjoined to an equation, the group of the equation will be reduced
+so that it contains only those permutations under which that function is
+invariant.}
+
+Indeed, by Proposition I, every known function must be invariant under the
+permutations of the group of the equation.
+
+\HEAD{Proposition V.}
+
+\textsc{Problem.} --- \emph{In what case is an equation solvable by
+simple radicals?}
+
+I shall first observe that, to solve an equation, its group must successively
+be reduced until it contains only one permutation. For when an equation is
+solved, every function of its roots is known, even when it is invariant under
+no permutation.
+
+This being established, let us seek the condition that the group of an equation
+must satisfy in order that it may be reduced in this way by adjoining radical
+quantities.
+
+Let us follow the sequence of possible operations in this solution, treating
+the extraction of each root of prime degree as a distinct operation.
+
+\NFolio{G}{43}Adjoin to the equation the first radical extracted in the solution. Two cases
+may occur: either adjoining this radical diminishes the group of permutations
+of the equation, or, the extraction being merely preparatory, the group remains
+the same.
+
+In any event, after some \emph{finite} number of root extractions the group must
+be diminished, for otherwise the equation would not be solvable.
+
+If, upon reaching this point, there were several ways to diminish the group of
+the given equation by a single root extraction, then, for what we are about to
+say, one should consider only a radical of the lowest possible degree among all
+the simple radicals that are such that the knowledge of each of them diminishes
+the group of the equation.
+
+Let $p$ therefore be the prime number representing this minimum degree, so that
+the group of the equation is diminished by extracting a root of degree $p$.
+
+We may always suppose, at least as far as the group of the equation is
+concerned, that a $p$th \Example{37}root of unity, $\alpha$, is among the quantities
+previously adjoined to the equation. Since this expression is obtained by
+extractions of roots of degree less than $p$, knowing it will not alter the
+group of the equation in any way.
+
+Consequently, by Theorems II and III, the group of the equation must decompose
+into $p$ groups having, relative to one another, this twofold property:
+\Ord{1} one passes from one to another by one and the same substitution;
+\Ord{2} all contain the same substitutions.
+
+Conversely, I say that if the group of the equation can be divided into $p$
+groups having this twofold property, then by one extraction of a $p$th root and
+the adjunction of that $p$th root the group of the equation can be reduced to
+one of these \Example{21}partial groups.
+
+Indeed, take a function of the roots that is invariant under every substitution
+of one partial group and varies under every other substitution. (For this it is
+enough to choose a function symmetric in the various values taken, under all
+the
+\NFolio{G}{44}permutations of one partial group, by a function invariant under no
+substitution.)
+
+Let $\theta$ be this function of the roots.
+
+Apply to $\theta$ one of the substitutions of the total group that is not common
+to the partial groups. Let $\theta_{1}$ be the result. Apply the same substitution
+to $\theta_{1}$ and let $\theta_{2}$ be the result, and so on.
+
+Since $p$ is prime, this sequence cannot stop before the term
+$\theta_{p-1}$; after that we shall have $\theta_{p}=\theta_{1}\Sic{theta}$, $\theta_{p+1}=\theta_{1}$, and so on.
+
+This being established, it is clear that the function
+
+\[
+\bigl(\theta+\alpha\theta_{1}
+        +\alpha^{2}\theta_{2}+\ldots
+        +\alpha^{p-1}\theta_{p-1}\bigr)^{p}
+\]
+will be invariant under all permutations of the total group and consequently
+will now be known.
+
+If the $p$th root of this function is extracted and adjoined to the equation,
+then, by Proposition IV, the group of the equation will contain no substitutions
+other than those of the partial groups.
+
+Thus the condition above is necessary and sufficient for the group of an
+equation to be reducible by a single root extraction.
+
+Adjoin the radical in question to the equation; we can now reason about the new
+group as about the preceding one, and it must itself decompose in the indicated
+way, and so on, until a group is reached that contains only one permutation.
+
+\emph{Scholium.} --- This procedure is readily observed in the known solution of
+general equations of the fourth degree. Indeed, these equations are solved by
+means of an equation of the third degree, which itself requires the extraction
+of a square root. In the natural order of ideas, one must therefore begin with
+this square root. On adjoining this square root to the equation of the fourth
+degree, the group of the equation, which contained twenty-four substitutions
+in all, decomposes into two groups containing only twelve. Denoting the roots
+by $a,b,c,d$,
+\NFolio{G}{45}here is one of these groups:
+\[
+\begin{array}{ccc}
+  abcd, & acdb, & adbc,  \\
+  badc, & cabd, & dacb,  \\
+  cdab, & dbac, & bcad,  \\
+  dcba, & bdca, & cbda.
+\end{array}
+\]
+This group now divides in turn into three groups, as indicated in Theorems II
+and III. Thus, after extracting a single radical of the third degree, there
+remains simply the group
+\[
+\begin{array}{l}
+  abcd,  \\
+  badc,  \\
+  cdab,  \\
+  dcba:
+\end{array}
+\]
+this group divides again into two groups:
+\[
+\begin{array}{ll}
+  abcd, & cdab,  \\
+  badc, & dcba.
+\end{array}
+\]
+Thus, after a single extraction of a square root, there remains
+\[
+\begin{array}{l}
+  abcd,  \\
+  badc;
+\end{array}
+\]
+which is finally solved by a single extraction of a square root.
+
+One thus obtains either Descartes's solution or Euler's; for although, after
+solving the auxiliary equation of the third degree, Euler extracts three square
+roots, it is known that two suffice, since the third follows rationally from
+them.
+
+We shall now apply this condition to irreducible equations of prime degree.
+
+\HEAD{\NFolio{G}{46}Application to irreducible equations of prime degree.}
+
+\HEAD{Proposition VI.}
+
+\textsc{Lemma.} --- \ItEmph{An irreducible equation of prime degree cannot
+become reducible by adjoining a radical whose index differs from the degree of
+the equation itself.}
+
+For if $r,r',r'',\ldots$ are the various values of the radical and $Fx=0$ is
+the given equation, then $Fx$ would have to divide into factors
+\[
+f(x,r)\times f(x,r')\times\ldots,
+\]
+all of the same degree, which is impossible unless $f(x,r)$ is of the first
+degree in $x$.
+
+Thus an irreducible equation of prime degree cannot become reducible unless
+its group is reduced to a single permutation.
+
+\HEAD{Proposition VII.}
+
+\textsc{Problem.} --- \ItEmph{What is the group of an irreducible equation
+of prime degree $n$ that is solvable by radicals?}
+
+By the preceding proposition, the smallest possible group before the group
+containing only one permutation will contain $n$ permutations. Now,
+a group of permutations of a prime number $n$ of letters cannot be
+reduced to $n$ permutations unless one of these permutations is obtained from
+another by a \Example{33}\Example{46}cyclic substitution of order $n$. (\emph{See} M.~Cauchy's Memoir,
+\emph{Journal de l'École Polytechnique}, 17th issue.) Thus the
+penultimate group will be
+\[
+\tag{G}
+\left\{
+\begin{array}{cccccccc}
+x_{0},    &x_{1}, &x_{2}, &x_{3}, &\ldots, &x_{n-3}, &x_{n-2}, &x_{n-1}, \\
+x_{1},    &x_{2}, &x_{3}, &x_{4}, &\ldots, &x_{n-2}, &x_{n-1}, &x_{0}, \\
+x_{2},    &x_{3}, &\ldots, &\ldots, &\ldots, &x_{n-1}, &x_{0}, &x_{1}, \\
+\ldots,  &\ldots, &\ldots, &\ldots, &\ldots, &\ldots, &\ldots, &\ldots, \\
+x_{n-1}, &x_{0}, &x_{1}, &\ldots, &\ldots, &x_{n-4}, &x_{n-3}, &x_{n-2}.
+\end{array}
+\right.
+\]
+where $x_{0},x_{1},x_{2},\ldots,x_{n-1}$ are the roots.
+
+\NFolio{G}{47}The group immediately preceding this one in the order of decompositions must
+now consist of a certain number of groups all having the same substitutions as
+this one. I observe that these substitutions may be expressed as follows (set,
+in general, $x_{n}=x_{0}$, $x_{n+1}=x_{1}$, $\ldots$; it is clear that each
+substitution of group (G) is obtained by replacing $x_{k}$ everywhere by
+$x_{k+c}$, where $c$ is a constant).
+
+Consider any one of the groups similar to group (G). By Theorem II, it must be
+obtained by making one and the same substitution everywhere in this group; for
+example, by replacing $x_{k}$ everywhere in group (G) by $x_{f(k)}$, where $f$
+is a certain function.
+
+Since the substitutions of these new groups must be the same as those of group
+(G), we must have
+\[
+f(k+c)=f(k)+C,
+\]
+where $C$ is independent of $k$.
+
+Therefore
+\[
+\begin{aligned}
+f(k+2c)&=f(k)+2C,\\
+&\hspace{-4.4em}\RowDots{9.6em},\\
+f(k+mc)&=f(k)+mC.
+\end{aligned}
+\]
+If $c=1$ and $k=0$, we find
+\[
+f(m)=am+b,
+\]
+or
+\[
+f(k)=ak+b,
+\]
+where $a$ and $b$ are constants.
+
+Thus the group immediately preceding group (G) can contain only substitutions
+such as
+\[
+x_{k},\qquad x_{ak+b},
+\]
+and consequently will contain no cyclic substitution other than that of group
+(G).
+
+\NFolio{G}{48}One reasons about this group as about the preceding one, and it follows that the
+first group in the order of decompositions---that is, the \emph{present} group of
+the equation---can contain only substitutions of the form
+\[
+x_{k},\qquad x_{ak+b}.
+\]
+
+Thus, \ItEmph{if an irreducible equation of prime degree is solvable by
+radicals, the group of that equation can contain only substitutions of the form
+\[
+x_{k},\qquad x_{ak+b},
+\]
+where $a$ and $b$ are constants.}
+
+Conversely, if this condition holds, I say that the equation will be solvable by
+radicals. Indeed, consider the functions
+\[
+\begin{aligned}
+&(x_{0}+\alpha x_{1}+\alpha^{2}x_{2}+\ldots+\alpha^{n-1}x_{n-1})^{n}=X_{1},\\
+&(x_{0}+\alpha x_{a}+\alpha^{2}x_{2a}+\ldots+\alpha^{n-1}x_{(n-1)a})^{n}=X_{a},\\
+&(x_{0}+\alpha x_{a^{2}}+\alpha^{2}x_{2a^{2}}+\ldots+\alpha^{n-1}x_{(n-1)a^{2}})^{n}=X_{a^{2}},\\
+&\RowDots{24em},
+\end{aligned}
+\]
+where $\alpha$ is an $n$th root of unity and $a$ is a primitive root modulo $n$.
+
+It is clear that every function invariant under cyclic substitutions of the
+quantities $X_{1},X_{a},X_{a^{2}},\ldots$ will in this case be immediately known.
+Thus one can find $X_{1},X_{a},X_{a^{2}},\ldots$ by M.~Gauss's method for
+\Example{7}binomial equations. Hence, etc.
+
+Therefore, for an irreducible equation of prime degree to be solvable by
+radicals, it is \emph{necessary} and \emph{sufficient} that every function invariant
+under the substitutions
+\[
+x_{k},\qquad x_{ak+b}
+\]
+be rationally known.
+
+Thus the function
+\[
+(X_{1}-X)(X_{a}-X)(X_{a^{2}}-X)\ldots
+\]
+must be known for every $X$.
+
+\NFolio{G}{49}It is therefore \emph{necessary} and \emph{sufficient} that the equation giving this
+function of the roots have a rational value for every $X$.
+
+If the given equation has all its coefficients rational, the auxiliary equation
+giving this function will likewise have all its coefficients rational, and it
+will suffice to determine whether this auxiliary equation of degree
+$1.2.3\ldots(n-2)$ has a rational root, which one knows how
+to do.
+
+This is the method that should be used in practice. But we shall present the
+theorem in another form.
+
+\HEAD{Proposition VIII.}
+
+\textsc{Theorem.} --- \ItEmph{For an irreducible equation of prime
+degree to be solvable by radicals, it is \emph{necessary} and \emph{sufficient}
+that, when any two roots are known, all the others follow rationally from them.}
+
+First, it is necessary, for the substitution
+\[
+x_{k},\qquad x_{ak+b}
+\]
+never leaving two letters in the same place, it is clear that, after two roots
+are adjoined to the equation, Proposition IV requires its group to reduce to a
+single permutation.
+
+Second, it is sufficient; for in this case no substitution of the group will
+leave two letters in the same places. Consequently, the group will contain at
+most $n(n-1)$ permutations. Thus it will contain only one cyclic substitution
+(otherwise there would be at least $n^{2}$ permutations). Hence every
+substitution of the group, $x_{k}$, $x_{fk}$, must satisfy the condition
+\[
+f(k+c)=f(k)+C.
+\]
+Hence, etc.
+
+The theorem is therefore proved.
+
+\HEAD{\NFolio{G}{50}Example of Theorem~VII.}
+
+Let $n=5$; the group will be as follows:
+\[
+\begin{array}{l}
+  abcde \\
+  bcdea \\
+  cdeab \\
+  deabc \\
+  eabcd \\[1.2ex]
+  acebd \\
+  cebda \\
+  ebdac \\
+  bdace \\
+  daceb \\[1.2ex]
+  aedcb \\
+  edcba \\
+  dcbae \\
+  cbaed \\
+  baedc \\[1.2ex]
+  adbec \\
+  dbeca \\
+  becad \\
+  ecadb \\
+  cadbe
+\end{array}
+\]
+
+\Orn
+
+\PaperStart{10}{2}{On Primitive Equations That Are Solvable by Radicals}
+\NFolio{G}{51}\PTitle{On Primitive Equations That Are Solvable by Radicals}{\emph{See} \RefP{33}{Note 1 on page 33}.}{(Fragment.)}
+
+Let us seek, in general, the circumstances in which a primitive equation is
+solvable by radicals. We can at once establish a general characteristic based
+on the degree of such equations. It is this: \ItEmph{For a primitive equation
+to be solvable by radicals, its degree must have the form $p^{\nu}$, where $p$
+is prime.} It follows immediately that when an irreducible equation whose
+degree has unequal prime factors is to be solved by radicals, this can be done
+only by the decomposition method due to M.~Gauss; otherwise the equation will
+be insoluble.
+
+To establish the general property just stated for primitive equations solvable
+by radicals, we may suppose that the equation to be solved is primitive but
+ceases to be so upon adjoining a single radical. In other words, we may suppose
+that, with $n$ prime, the group of the equation divides into $n$ \Example{18}conjugate
+irreducible but nonprimitive groups. For, unless the degree of the equation is
+prime, such a group will always occur in the sequence of decompositions.
+
+Let $N$ be the degree of the equation, and suppose that after extracting a root
+of prime degree $n$, it becomes nonprimitive and divides into $Q$ primitive
+equations of degree $P$ by means of a single equation of degree $Q$.
+
+If we call the group of the equation $G$, this group must divide into $n$
+conjugate nonprimitive groups in which the letters are arranged in systems,
+each consisting of $P$ associated letters. Let us see in how many ways this can
+be done.
+
+Let $H$ be one of the conjugate nonprimitive groups. It is easy to
+\NFolio{G}{52}see that in this group any two letters chosen at will belong to some system of
+$P$ associated letters, and belong to only one such system.
+
+For, in the first place, if there were two letters that
+could not belong to the same system
+of $P$ associated letters, the group $G$---which is such that any one of its
+substitutions transforms all the substitutions of $H$ into one another---would
+be nonprimitive, contrary to the hypothesis.
+
+Second, if two letters belonged to several different systems, it would follow
+that the groups corresponding to the various systems of $P$ associated letters
+were not primitive, again contrary to the hypothesis.
+
+Accordingly, let
+\[
+\begin{array}{*{5}{l}}
+a_{0}, & a_{1}, & a_{2}, & \ldots, & a_{P-1}, \\
+b_{0}, & b_{1}, & b_{2}, & \ldots, & b_{P-1}, \\
+c_{0}, & c_{1}, & c_{2}, & \ldots, & c_{P-1}
+\end{array}
+\]
+be the $N$ letters; suppose that each horizontal row represents a system of
+associated letters. Let
+\[
+a_{0}\Sic{a00},\quad a_{0,1}, \quad a_{0,2}, \ \ldots, \quad a_{0,P-1}
+\]
+be $P$ associated letters, all situated in the first vertical column. (It is
+clear that we may arrange this by interchanging the order of the horizontal
+rows.)
+
+Likewise, let
+\[
+a_{1,0}, \quad a_{1,1}, \quad a_{1,2}, \quad a_{1,3}, \ \ldots, \quad a_{1,P-1}
+\]
+be $P$ associated letters, all situated in the second vertical column, so that
+\[
+a_{1,0}, \quad a_{1,1}, \quad a_{1,2}, \quad a_{1,3}, \ \ldots, \quad a_{1,P-1}
+\]
+respectively belong to the same horizontal rows as
+\[
+a_{0,0}, \quad a_{0,1}, \quad a_{0,2}, \quad a_{0,3}, \ \ldots, \quad a_{0,P-1};
+\]
+and similarly let the systems of associated letters be
+\[
+\begin{array}{*{6}{l}}
+a_{2,0}, &a_{2,1}, &a_{2,2}, &a_{2,3}, & \ldots, &a_{2,P-1}, \\
+a_{3,0}, &a_{3,1}, &a_{3,2}, &a_{3,3}, & \ldots, &a_{3,P-1}, \\
+\ldots,  & \ldots,  & \ldots, & \ldots, & \ldots, & \dotfill,
+\end{array}
+\]
+\NFolio{G}{53}we thereby obtain $P^{2}$ letters in all. If the total number of letters is not
+exhausted, we introduce a third index, so that
+\[
+a_{m,n,0}, \quad a_{m,n,1}, \quad a_{m,n,2}, \quad a_{m,n,3},\ \ldots, \quad a_{m,n,P-1}
+\]
+is in general a system of associated letters. We thereby reach the conclusion
+that $N=P^{\mu}$, where $\mu$ is the number of distinct indices required. The
+general form of the letters will be
+\[
+a_{k_{1}, k_{3}, k_{3}, \ldots, k_{\mu}}\Sic{k133},
+\]
+where $k_{1},k_{2},k_{3},\dots,k_{\mu}$ are indices, each of which may take the
+$P$ values $0,1,2,3,\dots,P-1$.
+
+The manner in which we proceeded also shows that every substitution in the
+group $H$ has the form
+\[
+\bigl[a_{k_{1}, k_{2}, k_{3} \ldots k_{\mu}}, \quad
+      a_{\varphi(k_{1}), \psi(k)_{2}, \chi(k_{3}) \ldots, \sigma(k_{\mu})}\Sic{psi}
+\bigr],
+\]
+because each index corresponds to a system of associated letters.
+
+If $P$ is not prime, we reason about the permutation group of any one of the
+systems of associated letters as we did about $G$, replacing each index by a
+certain number of new indices. We find $P=R^{\alpha}$, and so on; ultimately
+$N=p^{\nu}$, where $p$ is prime.
+
+\HEAD{On primitive equations of degree $p^{2}$.}
+
+Let us pause to treat at once the primitive equations of degree $p^{2}$, where
+$p$ is an odd prime. (The case $p=2$ has been examined.) If an equation of
+degree $p^{2}$ is solvable by radicals, suppose first that it becomes
+nonprimitive upon extracting a radical.
+
+Let $G$, then, be a primitive group on $p^{2}$ letters which divides into $n$
+nonprimitive groups conjugate to $H$.
+
+The letters in $H$ must necessarily be arranged
+\NFolio{G}{54}as follows:
+\[
+\begin{array}{*{6}{l}}
+  a_{0,0}, & a_{0,1}, & a_{0,2}, & a_{0,3}, & \ldots, & a_{0,p-1},\\
+  a_{1,0}, & a_{1,1}, & a_{1,2}, & a_{1,3}, & \ldots, & a_{1,p-1},\\
+  a_{2,0}, & a_{2,1}, & a_{2,2}, & a_{2,3}, & \ldots, & a_{2,p-1},\\
+  \ldots,  & \ldots,  & \ldots,  & \ldots,  & \ldots, & \dotfill, \\
+  a_{p-1,0}, & a_{p-1,1}, & a_{p-1,2}, & a_{p-1,3}, & \ldots, & \rlap{$a_{p-1,p-1},$}
+\end{array}
+\]
+each horizontal row and each vertical column being a system of associated letters.
+
+If the horizontal rows are permuted among themselves, the group obtained,
+being primitive and of prime degree, must contain only substitutions of the form
+\[
+(a_{k_{1},k_{2}},\ a_{mk_{1}+n k_{2}})\Sic{nk},
+\]
+the indices being taken modulo $p$.
+
+The same will hold for the lines\Sic{vertic}, which can yield only substitutions of the form
+\[
+(a_{k_{1},k_{2}},\ a_{k_{1}, qk_{2}+r}).
+\]
+Thus, finally, every substitution in $H$ has the form
+\[
+(a_{k_{2},k_{3}},\ a_{m_{1} k_{1}+n_{1}, m_{2} k_{2}+n_{2}})\Sic{k23}.
+\]
+If a group $G$ divides into $n$ groups conjugate to the one just described,
+every substitution in $G$ must transform into one another the cyclic
+substitutions of $H$, all written as follows:
+\[
+\tag{$a$}
+(a_{k_{1},k_{2}},\ \ldots,\ a_{k_{1}+\alpha_{1}, k_{2}+\alpha_{2}},\ \dots).
+\]
+Suppose, then, that one substitution of $G$ is formed by replacing, respectively,
+\[
+\begin{array}{c}
+k_{1}\quad\text{by}\quad \varphi_{1} (k_{1}, k_{2}),\\
+k_{2}\quad\text{by}\quad \varphi_{2} (k_{1}, k_{2}).
+\end{array}
+\]
+If in $\varphi_{1},\varphi_{2}$ we substitute $k_{1}+\alpha_{1}$ and
+$k_{2}+\alpha_{2}$ for $k_{1},k_{2}$, the results must have the form
+\[
+\varphi_{1} + \beta_{1},\quad \varphi_{2} + \beta_{2},
+\]
+\NFolio{G}{55}and from this it is easy to conclude immediately that all substitutions of $G$
+must be included in the formula
+\[
+\tag{A}
+(a_{k_{1}, k_{2}},\ a_{m_{1} k_{1} + n_{1} k + \alpha_{1} m_{2} k_{1} + n_{2} k_{2} + \alpha_{2}})\Sic{nkA},
+\]
+Now we know, from no.\ \Fn{This memoir follows a work of Galois that I do
+not possess; it is therefore impossible for me to identify the memoir cited
+here and below. \textsc{(A.~Ch.)}}, that the substitutions of
+$G$ can involve only $p^{2}-1$ or $p^{2}-p$ letters. It cannot be $p^{2}-p$,
+since in that case $G$ would be nonprimitive. Thus, if in $G$ we consider only
+the permutations in which, for example, the letter $a_{0,0}$ always retains
+the same place, we have only substitutions of order $p^{2}-1$ among the other
+$p^{2}-1$ letters.
+
+But let us recall that it was merely for purposes of the proof that we supposed
+the primitive group $G$ to divide into conjugate nonprimitive groups. Since
+this condition is by no means necessary, the groups will often be much more
+composite.
+
+We must therefore determine when these groups can admit substitutions in which
+only $p^{2}-p$ letters vary, and this investigation will occupy us for some time.
+
+Let $G$ be a group containing some substitution of order $p^{2}-p$. I first
+assert that every substitution in this group \Example{47}is linear, that is, of form (A).
+
+This is known to be true for substitutions of order $p^{2}-1$; it remains only
+to prove it for those of order $p^{2}-p$. Consider, then, a group in which all
+the substitutions are $m$\Sic{p55m} of order $p^{2}$ or order $p^{2}-p$. (\emph{See}
+the passage cited.)
+
+The $p$ letters that remain fixed in a substitution of order $p^{2}-p$ must
+then be associated letters.
+
+Suppose these associated letters are
+\[
+a_{0,0},\quad a_{0,1},\quad a_{0,2},\quad \ldots, \quad a_{0,p-1}.
+\]
+We may derive all substitutions in which these $p$ letters do not change place
+from substitutions
+\NFolio{G}{56}of the form
+\[
+(a_{k_{1},k_{2}},\ a_{k_{1},\varphi k_{2}})
+\]
+and from substitutions of order $p^{2}-p$ whose period has $p$ terms.
+(\emph{See} again the passage cited.)
+
+For the group to have the desired property, the former must necessarily reduce
+to the form
+\[
+(a_{k_{1},k_{2}},\ a_{k_{1},m k_{2}}),
+\]
+by what was seen for equations of degree $p$.
+
+As for substitutions whose period has $p$ terms, since they are conjugate to
+the preceding ones, we may suppose a group containing them but not the former.
+They must therefore transform the cyclic substitutions ($a$) into one another,
+and hence they too are linear.
+
+We have thus reached the conclusion that the primitive permutation group on
+$p^{2}$ letters must contain only substitutions of form (A).
+
+Now take the full group obtained by applying to the expression
+\[
+a_{k_{1},k_{2}}
+\]
+all possible linear substitutions, and seek \Example{5}the divisors of this group that
+can have the property required for solvability of equations.
+
+What, to begin with, is the total number of linear substitutions? First, it is clear that not
+every transformation of the form
+\[
+k_{1},\ k_{2},\quad m_{1}k_{1} + n_{1}k_{2} + \alpha_{1},\ m_{2}k_{1} + n_{2}k_{2} + \alpha_{2}
+\]
+is thereby a substitution; in a substitution, each letter of the first
+permutation must correspond to exactly one letter of the second, and conversely.
+
+Thus, if we take any letter $a_{l_{1},l_{2}}$ of the second permutation and
+trace it back to the corresponding letter in the first, we must find a letter
+$a_{k_{1},k_{2}}$ whose indices $k_{1},k_{2}$ are completely determined.
+Hence, for arbitrary $l_{1},l_{2}$, the two equations
+\[
+m_{1}k_{1} + n_{1}k_{2} + \alpha_{1} = l_{1}, \quad
+m_{2}k_{1} + n_{2}k_{2} + \alpha_{2} = l_{2},
+\]
+\NFolio{G}{57}must yield finite and determinate values of $k_{1},k_{2}$. The condition for
+such a transformation actually to be a substitution
+is therefore that
+$m_{1}n_{2}-m_{2}n_{1}$ be neither zero nor divisible by the modulus $p$,
+which is the same thing.
+
+I now assert that although, as we shall see, this linear substitution group
+does not always belong to equations solvable by radicals, it nevertheless has
+the following property: if any one of its substitutions has $n$ fixed letters,
+then $n$ divides the number of letters. Indeed, whatever the number of letters
+remaining fixed, this condition can be expressed by linear equations giving
+all the indices of one fixed letter in terms of some number of them. Giving
+each index that remains arbitrary its $p$ values yields $p^{m}$ systems of
+values, where $m$ is some number. In the case before us,
+$m$ is necessarily $<2$ and is consequently $0$ or $1$. Therefore
+the number of substitutions cannot exceed
+\[
+p^{2}(p^{2} - 1)(p^{2} - p).
+\]
+
+Now consider only the linear substitutions in which the letter $a_{0,0}$ does not vary.
+If in this case we find the total number of permutations in the group
+containing all possible linear substitutions, it will suffice to multiply
+this number by $p^{2}$.
+
+First, by substituting $p$\Sic{p57p} for the index $k_{2}$, all substitutions of the form
+\[
+(a_{k_{1}, k_{2}},\ a_{m_{1}k_{1}, k_{2}})
+\]
+give $p-1$ substitutions in all. We obtain $p^{2}-p$ of them by adding the
+term $m_{2}k_{1}$ to $k_{2}$, as follows:
+\[
+\tag{$m'$}
+(k_{1},\ k_{2},\ m_{1}k_{1},\ m_{2}k_{1} + k_{2}).
+\]
+
+On the other hand, it is easy to find a linear group of $p^{2}-1$ permutations
+such that in each substitution all letters except $a_{0,0}$ vary. For, replacing
+the double index $k_{1},k_{2}$ by the single index $k_{1}+ik_{2}$,
+\NFolio{G}{58}where $i$ is a primitive root of
+\[
+x^{p^{2}-1} - 1 = 0\quad(\mathrm{mod}\ p),
+\]
+it is clear that every substitution of the form
+\[
+[a_{k_{1}+k_{2} i},\ a_{(m_{1}+m_{2}i)(k_{1}+k_{2}i)}]
+\]
+is linear; but in these substitutions no letter remains in the
+same place, and there are $p^{2}-1$ of them.
+
+We therefore have a system of $p^{2}-1$ permutations such that in each
+substitution all letters except $a_{0,0}$ vary. Combining these substitutions
+with the $p^{2}-p$ mentioned above gives
+\[
+(p^{2} - 1)(p^{2} - p) \text{ substitutions}.
+\]
+
+Now we saw \emph{a priori} that the number of substitutions in which
+$a_{0,0}$ remains fixed could not exceed $(p^{2}-1)(p^{2}-p)$. It is therefore
+exactly $(p^{2}-1)(p^{2}-p)$, and the full linear group has altogether
+\[
+p^{2}(p^{2} - 1)(p^{2} - p) \text{ permutations}.
+\]
+
+It remains to seek the divisors of this group that can have the property of being
+solvable by radicals. For this purpose we shall make a transformation aimed
+at lowering as far as possible the general equations of degree $p^{2}$ whose
+group is linear.
+
+First, since the cyclic substitutions of such a group are transformed into
+one another by every other substitution of the group, we may lower the degree
+of the equation by one and consider an equation of degree $p^{2}-1$ whose
+group has only substitutions of the form
+\[
+(b_{k_{1}, k_{2}},\ b_{m_{1}k_{1}+n_{1}k_{2},\: m_{2}k_{1}+n_{2}k_{2}}),
+\]
+the $p^{2}-1$ letters being
+\[
+\begin{array}{*{5}{l}}
+         &b_{0,1}, &b_{0,2}, &b_{0,3}, &\ldots,\\
+b_{1,0}, &b_{1,1}, &b_{1,2}, &b_{1,3}, &\ldots,\\
+b_{2,0}, &b_{2,1}, &b_{2,2}, &b_{2,3}, &\ldots,\\
+\ldots,  &\ldots,  &\ldots,  &\ldots,  &\ldots.
+\end{array}
+\]
+
+\NFolio{G}{59}I now observe that this group is nonprimitive, so all letters for which the
+ratio of the two indices is the same are associated letters. Replacing each
+system of associated letters by a single letter gives a group whose
+substitutions all have the form
+\[
+\biggl(b_{\frac{k_{1}}{k_{2}}},\
+      b_{\frac{m_{1} k_{1} + n_{1} k_{2}}{m_{2} k_{1} + n_{2} k_{2}}}\biggr),
+\]
+where $\dfrac{k_{1}}{k_{2}}$ are the new indices. Replacing this ratio by one
+index $k$, we see that the $p+1$ letters are
+\[
+b_{0}, \quad b_{1}, \quad b_{2}, \quad b_{3}, \quad \ldots, \quad b_{p-1}, \quad b_{\frac{1}{0}},
+\]
+and the substitutions have the form
+\[
+\biggl(k,\ \frac{mk + n}{rk + s}\biggr).
+\]
+
+Let us determine how many letters remain fixed in each of these substitutions;
+for this we must solve the equation
+\[
+(rk + s)k - m(mk + n) = 0\Sic{p59m},
+\]
+which has two, one, or no roots according as $(m-s)^{2}+4nr$ is a quadratic
+residue, zero, or a quadratic nonresidue. In these three cases respectively,
+the substitution has order $p-1$, $p$, or $p+1$.
+
+As a type for the first two cases we may take substitutions of the form
+\[
+(k,\ mk + n),
+\]
+in which only the letter $b_{\frac{1}{0}}$ does not vary. It follows that the
+total number of substitutions in the reduced group is
+\[
+(p + 1)p(p - 1).
+\]
+
+Having reduced this group in this way, we shall now treat it generally. We
+shall first determine when a divisor of this group containing substitutions of order $p$
+could belong to an equation solvable by radicals.
+
+In this case the equation would be primitive and could not be
+\NFolio{G}{60}solvable by radicals unless $p+1=2^{n}$ for some $n$.
+
+We may suppose that the group contains only substitutions of order $p$ and
+order $p+1$. Consequently all substitutions of order $p+1$ \Example{48}are similar and
+have a period of two terms.
+
+Take the expression
+\[
+\biggl(k,\ \frac{mk + n}{rk + s}\biggr),
+\]
+and determine when this substitution can have a period of two terms. For this,
+the inverse substitution must coincide with it. The inverse substitution is
+\[
+\biggl(k,\ \frac{-sk + n}{rk - m}\biggr).
+\]
+
+Thus $m=-s$, and all substitutions in question are
+\[
+\biggl(k,\ \frac{mk + n}{k - m}\biggr),
+\]
+or equivalently
+\[
+k,\ m + \frac{N}{k - m},
+\]
+where $N$ is some number, the same for every substitution, since these
+substitutions must be transformed into one another by all substitutions of
+order $p$, $(k,k+m)$. Moreover, these substitutions must be conjugate to one
+another. Thus, if
+\[
+\biggl(k,\ m + \frac{N}{k - m}\biggr), \qquad
+\biggl(k,\ n + \frac{N}{k - n}\biggr)
+\]
+are two such substitutions, we must have
+\[
+n + \frac{N}{\dfrac{N}{k-m} + m - n} =
+m + \frac{N}{\dfrac{N}{k-n} + n - m},
+\]
+namely,
+\[
+(m - n)^{2} = 2N.
+\]
+
+Thus the difference between two values of $m$ can assume
+\NFolio{G}{61}only two distinct values; hence $m$ can have no more than three values, and
+therefore $p=3$. Thus only in this case can the reduced group contain
+substitutions of order $p$.
+
+Indeed, the reduced equation is then of the fourth degree and is consequently
+solvable by radicals.
+
+We therefore know that, in general, the substitutions of our reduced group
+must include none of order $p$. Can there be any of order $p-1$? This is what
+I shall investigate\Fn{I searched Galois's papers in vain for the
+continuation of what has just been read. \textsc{(A.~Ch.)}}.
+
+\Dotted
+
+\Fine{End.}
+
+\PaperStart{11}{1}{Table of contents}
+\NFolio{G}{63}\TocHead{Table of contents.}{Pages.}
+\TocEntry{2}{v}{\textsc{Introduction.}}{1\Sic{intro1}}
+\TocDivision{1}{I. --- Articles published by Galois.}
+\TocEntry{3}{1}{Proof of a Theorem on Periodic Continued Fractions}{1}
+\TocEntry{4}{9}{Notes on Some Points in Analysis}{9}
+\TocEntry{5}{11}{Analysis of a Memoir on the Algebraic Solution of Equations}{11}
+\TocEntry{6}{13}{Note on the Solution of Numerical Equations}{13}
+\TocEntry{7}{15}{On the Theory of Numbers}{15}
+\TocDivision{2}{II. --- Posthumous works.}
+\TocEntry{8}{25}{Letter to Auguste Chevalier}{25}
+\TocEntry{9}{33}{Memoir on the Conditions for the Solvability of Equations by Radicals}{33}
+\TocEntry{10}{51}{On Primitive Equations That Are Solvable by Radicals (fragment)}{51}
+\TocPlate{\emph{Plate.} --- Portrait of Galois}{(frontispiece).}
+\Fine{End of the Table of contents.}
+
+\NFolio{G}{64}\PrinterLine{24572}{Paris. --- Printing House of GAUTHIER-VILLARS ET FILS,}{55, quai des Grands-Augustins.}

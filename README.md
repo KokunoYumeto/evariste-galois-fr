@@ -1,51 +1,47 @@
-# Évariste Galois, *Œuvres mathématiques* (1897) : transcription diplomatique et notes critiques
+# Évariste Galois, *Œuvres mathématiques* (1897) : texte français et traduction anglaise
 
-Une transcription diplomatique en LaTeX des *Œuvres mathématiques* d'Évariste Galois dans l'édition de 1897 (Paris,
-Gauthier-Villars, avec une introduction d'Émile Picard), complète : pages de titre et portraits, introduction,
-mémoires, notes, lettre à Auguste Chevalier et fragment « Des équations primitives qui sont solubles par radicaux ». Elle est accompagnée de notes critiques qui expliquent les erreurs du
-texte imprimé, complètent des démonstrations et comparent d'autres témoins.
+Le volume publié en 1897 par la Société mathématique de France (Paris, Gauthier-Villars, avec une introduction d'Émile Picard), complet, dans une édition produite par IA : le texte français et une traduction anglaise dans un même lecteur, reliés page par page.
+
+**Lecteur français et anglais, 22 décembre 2026 :** [PDF](reader_french_english/Galois_Oeuvres_1897_French_English_Reader.pdf) (85 pages) · [sources LaTeX](reader_french_english/source/)
+
+Il contient l'introduction de Picard, les cinq articles publiés par Galois, la lettre à Auguste Chevalier, le mémoire sur les conditions de résolubilité des équations par radicaux et le fragment sur les équations primitives. La table, les numéros de page de l'imprimé dans la marge et les lettres en tête de chaque page relient les deux textes. L'appendice, en anglais, donne un glossaire français-anglais avec ses sources, un guide des notations et la liste des 23 fautes de l'imprimé.
+
+- Le texte français garde l'orthographe, les notations et les fautes de l'imprimé. Un petit cercle signale une faute et renvoie à la liste.
+- Le texte français a été relu en entier sur l'imprimé, et la traduction en entier sur le français ([compte rendu de la relecture](https://github.com/KokunoYumeto/evariste-galois-en/blob/main/proofreading/README.md), en anglais).
+- Les autres manuscrits de Galois, publiés par Jules Tannery en 1908, n'y figurent pas.
+
+## Notes critiques
+
+Les [notes critiques](https://github.com/KokunoYumeto/evariste-galois-en/blob/main/critical_notes/Galois_1897_Critical_Notes.pdf) (6 pages, en anglais) indiquent où un énoncé ou une démonstration de Galois demande une condition ou une étape qui n'est pas imprimée, et ce qui en résulte. Elles sont rédigées par IA et ne font pas partie du lecteur. Elles remplacent les notes d'août 2026. Certaines de celles-ci étaient fausses ; la dernière section des nouvelles notes dit lesquelles.
+
+## Fichiers antérieurs
+
+Le lecteur d'août 2026 reste dans [reader](reader), avec ses sources et ses pièces dans [source](source), [build](build) et [evidence](evidence). **Le texte du nouveau lecteur le remplace** ; l'ancien n'a pas les corrections du 22 décembre 2026.
 
 ## Réalisation
 
-La transcription et l'édition sont produites par IA (OpenAI Codex, reasoning effort ultra) d'après l'exemplaire numérisé de l'Internet Archive
-(`uvresmathmatiqu00frangoog`) ; le texte diplomatique reproduit l'édition de 1897 sans corrections silencieuses. Les
-notes critiques sont séparées : la recherche critique et le dossier documentaire sont d'OpenAI GPT-5.6 Sol en mode Pro ;
-l'intégration dans les lecteurs français et anglais et le contrôle qualité sont d'OpenAI GPT-5.6 Sol avec reasoning effort ultra. Les
-78 pages diplomatiques du lecteur ont été comparées avec la version contrôlée précédente (flux de contenu, texte
-extrait, boîtes de page et rendu pixel par pixel).
+OpenAI Codex, avec reasoning effort ultra, a transcrit le volume d'après les numérisations en août 2026. **Une grande partie du LaTeX a été reprise de l'[édition du Projet Gutenberg](https://www.gutenberg.org/ebooks/40213) (2012), réalisée par Andrew D. Hwang, K. F. Greiner, Paul Murray et l'équipe Online Distributed Proofreading Team** : la plus grande partie de l'article sur les fractions continues et du fragment sur les équations primitives, et des passages des autres articles. Jusqu'au 22 décembre 2026, ce dépôt ne le disait pas.
 
-## État
+OpenAI GPT-5.6 Sol avec reasoning effort ultra a traduit le texte en anglais en août 2026 ; en mode Pro, il a rédigé la première version des notes critiques. Floris Alderliefste a coordonné l'édition.
 
-Les [mentions du portrait et la devise de l’éditeur](evidence/PORTRAIT_ET_DEVISE.md) se lisent grâce à deux autres exemplaires de 1897. L’origine de la seconde image du portrait, à la vue 21, demeure incertaine. Les deux vues sont conservées.
+Le 22 décembre 2026, Claude Opus 5.6 (Anthropic) avec effort max a comparé tout le texte français avec l'imprimé, relu l'anglais en entier sur le français, corrigé les deux textes, établi le glossaire, le guide des notations et la liste des fautes, composé le lecteur, et vérifié et récrit les notes critiques.
 
-## Traduction anglaise
-
-[evariste-galois-en](https://github.com/KokunoYumeto/evariste-galois-en) : traduction anglaise de la même édition,
-avec les mêmes notes critiques.
-
-## Contenu
-
-- [Lecteur PDF](reader/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf) : quatre pages de présentation, la transcription
-  diplomatique de 78 pages, puis les notes critiques.
-- [source/diplomatic](source/diplomatic/README.md) : les sources LaTeX de la transcription, page par page, avec les
-  figures.
-- [source/critical](source/critical) : le relevé des erreurs de l'imprimé et des points non résolus, les variantes des
-  témoins et le rapport critique.
-- [evidence](evidence) : l'identité des sources, la couverture par pièce
-  ([COMPONENT_COVERAGE.tsv](evidence/COMPONENT_COVERAGE.tsv)) et les contrôles du lecteur.
-- [build](build) et [BUILD_INSTRUCTIONS.md](BUILD_INSTRUCTIONS.md) : la construction reproductible du lecteur
-  (Python 3 avec `reportlab`, `pypdf` et `Pillow`, et `pdftoppm`).
+Il peut rester des erreurs. Les corrections sont les bienvenues sur la [page des issues](https://github.com/KokunoYumeto/evariste-galois-fr/issues).
 
 ## Sources
 
-- Évariste Galois, *Œuvres mathématiques*, publiées sous les auspices de la Société mathématique de France, avec une
-  introduction d'Émile Picard, Paris, Gauthier-Villars, 1897. Exemplaire numérisé :
-  [Internet Archive](https://archive.org/details/uvresmathmatiqu00frangoog) ; les autres témoins sont identifiés dans
-  [evidence/SOURCE_AUTHORITY.json](evidence/SOURCE_AUTHORITY.json).
+- Le volume de 1897 : la numérisation d'un exemplaire par Google, [uvresmathmatiqu00frangoog](https://archive.org/details/uvresmathmatiqu00frangoog), et celle de l'exemplaire de l'Institut de mathématiques de l'Académie polonaise des sciences, dans le [dépôt numérique RCIN](https://rcin.org.pl/Content/71219/PDF/WA35_13871_5162_Aeuvres.pdf), d'où vient le portrait.
+- L'édition de 1846 : *Journal de Mathématiques pures et appliquées*, tome XI, p. 381-444, par Joseph Liouville.
+- Jules Tannery, *Manuscrits de Évariste Galois*, Paris, Gauthier-Villars, 1908.
+
+## Construire le lecteur
+
+Lancer `pdflatex main.tex` dans `reader_french_english/source/` jusqu'à ce que les renvois soient stables (trois passages).
 
 ## Droits
 
-L'œuvre de 1897 est dans le domaine public. Dans la mesure où le projet détient des droits sur la composition
-moderne, l'apparat critique, les métadonnées, les scripts et les pièces justificatives, ils sont dédiés au domaine
-public sous [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.fr) ; les numérisations et notices de
-catalogue de tiers gardent leur propre statut. Voir [LICENSE](LICENSE).
+Évariste Galois est mort en 1832, Joseph Liouville en 1882 et Émile Picard en 1941, et le volume a paru en 1897. Il est dans le domaine public dans l'Union européenne et aux États-Unis. Le projet dédie ses droits sur la transcription, la traduction, les notes et la composition produites par IA au domaine public sous [CC0 1.0](LICENSE). Les numérisations, notices de catalogue et autres pièces de tiers dans [evidence](evidence) gardent leur propre statut.
+
+---
+
+[Soutenir ce travail](https://github.com/sponsors/KokunoYumeto)

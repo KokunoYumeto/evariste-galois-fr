@@ -1,23 +1,34 @@
 cff-version: 1.2.0
 message: "Citer l'œuvre de Galois et cette édition avec sa version."
-title: "Évariste Galois — Œuvres mathématiques (1897) : transcription diplomatique, corrections et notes critiques"
-type: book
+title: "Évariste Galois, Œuvres mathématiques (1897) : texte français et traduction anglaise"
+type: dataset
 authors:
   - family-names: "Galois"
     given-names: "Évariste"
   - name: "Manuscript Typesetting Project"
+abstract: "AI transcription (OpenAI Codex, reasoning effort ultra) and AI translation (OpenAI GPT-5.6 Sol, reasoning effort ultra) of the volume of 1897; compared with the print, corrected and set by Claude Opus 5.6 at effort max."
 url: "https://github.com/KokunoYumeto/evariste-galois-fr"
 repository-code: "https://github.com/KokunoYumeto/evariste-galois-fr"
-version: "2026-08-14 r2"
-date-released: "2026-08-14"
+version: "2026-12-22"
+date-released: "2026-12-22"
 license: CC0-1.0
-preferred-citation:
-  type: book
-  title: "Évariste Galois — Œuvres mathématiques (1897) : transcription diplomatique, corrections et notes critiques"
-  authors:
-    - family-names: "Galois"
-      given-names: "Évariste"
-    - name: "Manuscript Typesetting Project"
-  version: "2026-08-14 r2"
-  year: 2026
-  url: "https://github.com/KokunoYumeto/evariste-galois-fr"
+references:
+  - type: book
+    title: "Œuvres mathématiques d'Évariste Galois"
+    authors:
+      - family-names: "Galois"
+        given-names: "Évariste"
+    publisher:
+      name: "Gauthier-Villars et fils"
+    year: 1897
+    notes: "Published under the auspices of the Société mathématique de France, with an introduction by Émile Picard."
+  - type: book
+    title: "Œuvres mathématiques d'Évariste Galois (Project Gutenberg eBook 40213)"
+    authors:
+      - family-names: "Galois"
+        given-names: "Évariste"
+    publisher:
+      name: "Project Gutenberg"
+    year: 2012
+    url: "https://www.gutenberg.org/ebooks/40213"
+    notes: "LaTeX edition produced by Andrew D. Hwang, K. F. Greiner, Paul Murray and the Online Distributed Proofreading Team. Much of the French LaTeX of this edition was taken over from it."

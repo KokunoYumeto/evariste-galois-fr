@@ -1,0 +1,40 @@
+% Évariste Galois, Œuvres mathématiques, 1897. Compile main.tex with pdfLaTeX until the references settle.
+% AI transcription and AI translation; the makers are named at the head of french.tex and english.tex and in the appendix. CC0 1.0.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=19.5mm,right=19.5mm,top=21.5mm,bottom=20.5mm,headheight=16pt,headsep=11pt,footskip=25pt]{geometry}
+\usepackage{cmap}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[french,english]{babel}
+\frenchsetup{StandardLayout=true,AutoSpaceFootnotes=false}
+\babelhyphenation{Floris Alderliefste}
+\usepackage[leqno]{amsmath}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\microtypesetup{letterspace=150}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,linkcolor={blue!50!black},urlcolor={blue!50!black},bookmarksnumbered=false,bookmarksopen=true,bookmarksopenlevel=0,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage[user,abspage,lastpage]{zref}
+\input{glyphtounicode}\pdfgentounicode=1
+\input{style}
+\begin{document}
+\input{cover}
+\input{contents}
+\pagestyle{reading}
+\begingroup\EnterLanguage{fr}{en}{French}{English}
+\bookmark[dest=Galois-1897-fr-1,level=0]{AI-transcribed original text}
+\input{french}
+\clearpage\endgroup
+\begingroup\EnterLanguage{en}{fr}{English}{French}
+\bookmark[dest=Galois-1897-en-1,level=0]{English AI translation}
+\input{english}
+\clearpage\endgroup
+\pagestyle{guide}
+\input{appendix}
+\end{document}
