@@ -1,16 +1,16 @@
 cff-version: 1.2.0
 message: "Citer l'œuvre de Galois et cette édition avec sa version."
-title: "Évariste Galois, Œuvres mathématiques (1897) : texte français et traduction anglaise"
+title: "Évariste Galois, Œuvres mathématiques (1897) et Manuscrits (1908) : texte français et traduction anglaise"
 type: dataset
 authors:
   - family-names: "Galois"
     given-names: "Évariste"
   - name: "Manuscript Typesetting Project"
-abstract: "AI transcription (OpenAI Codex, reasoning effort ultra) and AI translation (OpenAI GPT-5.6 Sol, reasoning effort ultra) of the volume of 1897; compared with the print, corrected and set by Claude Opus 5.6 at effort max."
+abstract: "The volumes of 1897 and 1908 in French and English. AI transcription of 1897 by OpenAI Codex (reasoning effort ultra), of 1908 by Claude Opus 5.6 and Claude Sonnet 5.6 (effort low); AI translation of both by OpenAI GPT-6.2 Sol (reasoning effort max); compared with the prints, corrected and set by Claude Opus 5.6 at effort max."
 url: "https://github.com/KokunoYumeto/evariste-galois-fr"
 repository-code: "https://github.com/KokunoYumeto/evariste-galois-fr"
-version: "2026-12-22"
-date-released: "2026-12-22"
+version: "2026-12-23"
+date-released: "2026-12-23"
 license: CC0-1.0
 references:
   - type: book
@@ -23,6 +23,17 @@ references:
     year: 1897
     notes: "Published under the auspices of the Société mathématique de France, with an introduction by Émile Picard."
   - type: book
+    title: "Manuscrits de Évariste Galois"
+    authors:
+      - family-names: "Galois"
+        given-names: "Évariste"
+    editors:
+      - family-names: "Tannery"
+        given-names: "Jules"
+    publisher:
+      name: "Gauthier-Villars"
+    year: 1908
+  - type: book
     title: "Œuvres mathématiques d'Évariste Galois (Project Gutenberg eBook 40213)"
     authors:
       - family-names: "Galois"
@@ -31,4 +42,4 @@ references:
       name: "Project Gutenberg"
     year: 2012
     url: "https://www.gutenberg.org/ebooks/40213"
-    notes: "LaTeX edition produced by Andrew D. Hwang, K. F. Greiner, Paul Murray and the Online Distributed Proofreading Team. Much of the French LaTeX of this edition was taken over from it."
+    notes: "LaTeX edition produced by Andrew D. Hwang, K. F. Greiner, Paul Murray and the Online Distributed Proofreading Team. Much of the French LaTeX of the volume of 1897 in this edition was taken over from it."

@@ -30,16 +30,18 @@
 % ---- parts of the book: \UnitName{language}{number}{short name for the header}
 \newcommand{\UnitName}[3]{\@namedef{U@#1@#2}{#3}}
 \newcommand{\UName}[1]{\@nameuse{U@\Here @#1}}
+\newif\ifAfterWorkHead
 \newcommand{\PaperStart}[3]{% number, level of the bookmark, title
- \par\ifnum#1<3 \clearpage\else\ifnum#1=11 \addvspace{26pt plus 3pt minus 3pt}\Needspace{.6\textheight}\else\addvspace{26pt plus 3pt minus 3pt}\Needspace{15\baselineskip}\fi\fi
+ \par\global\AfterWorkHeadfalse
+ \ifnum#1<3 \clearpage\else\ifnum#1=12 \clearpage\setcounter{footnote}{0}\else\ifnum#1=11 \addvspace{26pt plus 3pt minus 3pt}\Needspace{.6\textheight}\else\ifnum#1=36 \clearpage\else
+ \ifnum#1>17 \addvspace{34pt plus 4pt minus 4pt}\Needspace{12\baselineskip}\else\addvspace{26pt plus 3pt minus 3pt}\Needspace{15\baselineskip}\fi\fi\fi\fi\fi
  \marks\PaperMarks{#1}\nobreak
  \Drop{\Here-#1}{#2}{#3}\nobreak
  \noindent\hbox to\linewidth{\sffamily\small\color{Ochre}\bfseries \UName{#1}\hfil
  \normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}\par\nobreak
- \vskip 4pt\Rule\nobreak\ignorespaces}
+ \vskip 4pt\Rule\nobreak\ifnum#1>16\ifnum#1<36 \vskip 8pt\nobreak\fi\fi\ignorespaces}
 % the heading of page 1 and the two divisions of the print
 \newcommand{\WorkHead}[4]{\clearpage#1\vspace*{9pt}\begingroup\centering\color{Ink}{\Large\MakeUppercase{#2}\par}\vskip 4pt{\small\MakeUppercase{#3}\par}\vskip 6pt{\LARGE\MakeUppercase{#4}\par}\vskip 10pt{\color{Hairline}\rule{.72\linewidth}{.5pt}\par}\endgroup\global\AfterWorkHeadtrue}
-\newif\ifAfterWorkHead
 \newcommand{\Division}[2]{\ifAfterWorkHead\global\AfterWorkHeadfalse\vskip 14pt\else\par\addvspace{44pt plus 4pt minus 6pt}\Needspace{20\baselineskip}\vspace*{6pt}\fi#2\stepcounter{Division}%
  \begingroup\centering\color{Ink}\AtKey{\Here-div-\arabic{Division}}\bookmark[dest=Galois-1897-\Here-div-\arabic{Division},level=1]{\@nameuse{D@\Here @\arabic{Division}}}{\Large #1\par}\endgroup\nobreak\vskip 16pt\nobreak}
 \newcounter{Division}
@@ -83,8 +85,30 @@
 \hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}\par\vfil\Rule}
 \newcommand{\DRow}[3]{\par\vfil\noindent\hbox to\linewidth{{\sffamily\small\bfseries\color{Ochre}\Go{fr-div-#1}{\textcolor{Ochre}{#2}}\enspace/\enspace\Go{en-div-#1}{\textcolor{Ochre}{#3}}}\hfil}\par\vfil\Rule}
 % ---- notation: \KSym{page of the print}{sign}{explanation}
-\newcommand{\KSym}[3]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
- \noindent{\color{Ink}\large #2}\hfill{\sffamily\small p.~#1\quad\Go{fr-f-G-#1}{French}\quad\Go{en-f-G-#1}{English}}\par\smallskip #3\par\vskip 6pt\Rule\end{minipage}\par}
+\newcommand{\KSym}[3]{\par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #2}\hfill{\sffamily\small p.~#1\quad\Go{fr-f-G-#1}{French}\quad\Go{en-f-G-#1}{English}}\par\smallskip #3\par\vskip 3.5pt\Rule\end{minipage}\par}
 % ---- misprints: \Mis{mark}{page}{print}{read}{note}
-\newcommand{\Mis}[5]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{sic-#1}\parbox[t]{.075\linewidth}{\sffamily\Go{fr-f-G-#2}{p.~#2}}\parbox[t]{.29\linewidth}{\raggedright\strut #3\strut}\hspace{.01\linewidth}\parbox[t]{.31\linewidth}{\raggedright\strut #4\strut}\hfill\parbox[t]{.30\linewidth}{\raggedright\footnotesize\strut #5\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip\Rule}
+\ExplSyntaxOn\cs_new_protected:Npn\MisEnd#1{\tl_if_in:nnT{#1}{\dfrac}{\par\vskip3.2pt\relax}}\ExplSyntaxOff % a row that ends in a fraction gets a little room above the rule
+\newcommand{\Mis}[5]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{sic-#1}\parbox[t]{.075\linewidth}{\sffamily\Go{fr-f-G-#2}{p.~#2}}\parbox[t]{.29\linewidth}{\raggedright\strut #3\strut\MisEnd{#3}}\hspace{.01\linewidth}\parbox[t]{.31\linewidth}{\raggedright\strut #4\strut\MisEnd{#4}}\hfill\parbox[t]{.30\linewidth}{\raggedright\footnotesize\strut #5\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip\Rule}
+\newcommand{\MisM}[5]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{sic-#1}\parbox[t]{.075\linewidth}{\sffamily\Go{fr-f-M-#2}{p.~#2}}\parbox[t]{.29\linewidth}{\raggedright\strut #3\strut\MisEnd{#3}}\hspace{.01\linewidth}\parbox[t]{.31\linewidth}{\raggedright\strut #4\strut\MisEnd{#4}}\hfill\parbox[t]{.30\linewidth}{\raggedright\footnotesize\strut #5\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip\Rule}
+% ---- the Manuscrits of 1908
+\DeclareTextCommand{\GrPhi}{PU}{\83\306}% the letter phi in a bookmark
+% a reference to a page of the Manuscrits; the letter of a piece, at the left as in the print, with its note
+\newcommand{\RefM}[2]{\Go{\Here-f-M-#1}{#2}}
+\newcommand{\MMark}[3]{\par\noindent#1{\large\color{Ink}#2}\if\relax\detokenize{#3}\relax\else\Fn{#3}\fi\par\nobreak\vskip 2pt\nobreak}
+\newcommand{\MHead}[1]{\par\addvspace{14pt plus 3pt}\Needspace{5\baselineskip}{\centering\interlinepenalty=10000\normalfont\large\color{Ink}#1\par}\nobreak\vskip 6pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\MCenter}[1]{\par\addvspace{9pt plus 2pt}\Needspace{4\baselineskip}{\centering#1\par}\nobreak\vskip 5pt\nobreak}
+\newcommand{\MRight}[1]{\par\nobreak\vskip 3pt{\raggedleft#1\hspace*{9mm}\par}\vskip 2pt}
+% lines set as Galois wrote them: \MLine{words}{words after a gap}
+\newcommand{\MLine}[3][.36\linewidth]{\par{\raggedright\hangindent=6.6em\hangafter=1\noindent\hspace*{4em}\if\relax\detokenize{#3}\relax#2\else\makebox[#1][l]{#2}#3\fi\par}}
+% what Tannery sets in small type: the words of Galois, Chevalier and Liouville
+\newenvironment{MQuote}{\par\addvspace{6pt plus 2pt}\begingroup\small\leftskip=1.6em\rightskip=.6em\relax}{\par\endgroup\addvspace{6pt plus 2pt}}
+\newcounter{MDot}
+\newcommand{\MDots}[1]{\setcounter{MDot}{0}\@whilenum\value{MDot}<#1\do{.\kern.12em\stepcounter{MDot}}}
+\newcommand{\MTitlePage}[7]{\clearpage\vspace*{18mm}\begingroup\centering\color{Ink}{\fontsize{24}{29}\selectfont #1\par}\vskip 14pt{\small #2\par}\vskip 14pt{\fontsize{29}{35}\selectfont #3\par}\vskip 32pt{\small #4\par}\vskip 14pt{\Large #5\par}\vskip 92pt{\large #6\par}\vskip 14pt{\large #7\par}\endgroup}
+\newcommand{\TocTitle}[1]{\par\vskip 10pt{\centering\color{Ink}#1\par}\vskip 5pt}
+\newcommand{\TocEntryM}[4]{\TocLine{\Go{\Here-#1}{#3}}{2.4em}{\Go{\Here-f-M-#2}{#4}}}
+\newcommand{\BRow}[3]{\par\vfil\noindent\hbox to\linewidth{{\large\color{Ink}\Go{fr-#1}{\textcolor{Ink}{#2}}\enspace/\enspace\Go{en-#1}{\textcolor{Ink}{\itshape #3}}}\hfil}\par\vfil\Rule}
+\newcommand{\KSymM}[3]{\par\addvspace{4pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #2}\hfill{\sffamily\small 1908, p.~#1\quad\Go{fr-f-M-#1}{French}\quad\Go{en-f-M-#1}{English}}\par\smallskip #3\par\vskip 3.5pt\Rule\end{minipage}\par}
 \makeatother
